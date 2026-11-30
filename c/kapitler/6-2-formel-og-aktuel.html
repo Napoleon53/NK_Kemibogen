@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-8a0eebcb199ec4a22442342b3bfdbf55.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-51894692e760c9fc7bc9321e55191123.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -93,6 +93,10 @@ window.MathJax = {
   }
 };
 </script>
+<!-- Besøgstæller GoatCounter (Niels 22. nov. 2026): ingen cookies, så intet cookiebanner. Én konto (napoleon53) tæller
+     både kemibogen.dk og kemiformler.dk, så domænet sættes foran siden. Tæller ikke på localhost og file://. -->
+<script>window.goatcounter = {path: function (p) { return location.host + p; }};</script>
+<script data-goatcounter="https://napoleon53.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -129,8 +133,6 @@ window.Quarto = {
 <meta property="og:image" content="https://kemibogen.dk/c/ikon/delingsbillede.png">
 <meta property="og:site_name" content="Kemibogen C">
 <meta property="og:locale" content="da_DK">
-<script>window.goatcounter = {path: function (p) { return location.host + p; }};</script>
-<script data-goatcounter="https://napoleon53.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 
 <body class="nav-sidebar docked quarto-light">
@@ -1838,7 +1840,7 @@ Figur&nbsp;6.3: Efter opløsningen er der to chloridioner for hver calciumion og
 </figcaption>
 </figure>
 </div>
-<p>I figuren opløses 0,20 <span class="fagord-peg" data-fagord="mol">mol</span> calciumchlorid, så <span class="fagord-peg" data-fagord="opløsning">opløsningen</span> fylder 1,0 L, og den <span class="fagord-peg" data-fagord="formel koncentration">formelle koncentration</span> er derfor <em>c</em>(CaCl<sub>2</sub>)&nbsp;=&nbsp;0,20&nbsp;M. De to lupper viser lige meget væske, og hver <span class="fagord-peg" data-fagord="formelenhed">formelenhed</span> eller <span class="fagord-peg" data-fagord="ion">ion</span> i en lup svarer til 0,10 M, altså ét stykke af en søjle. Før <span class="fagord-peg" data-fagord="salt">saltet</span> opløses, er der 2 <span class="fagord-peg" data-fagord="formelenhed">formelenheder</span> i luppen. Efter er de brudt op til 2 calciumioner og 4 chloridioner, så [Ca<sup>2+</sup>]&nbsp;=&nbsp;0,20&nbsp;M og [Cl<sup>−</sup>]&nbsp;=&nbsp;0,40&nbsp;M. Der er ingen hele <span class="fagord-peg" data-fagord="formelenhed">formelenheder</span> tilbage, og derfor er [CaCl<sub>2</sub>]&nbsp;=&nbsp;0&nbsp;M.</p>
+<p>I figuren opløses 0,20 <span class="fagord-peg" data-fagord="mol">mol</span> calciumchlorid, så <span class="fagord-peg" data-fagord="opløsning">opløsningen</span> fylder 1,0 L, og den <span class="fagord-peg" data-fagord="formel koncentration">formelle koncentration</span> er derfor <em>c</em>(CaCl<sub>2</sub>)&nbsp;=&nbsp;0,20&nbsp;M. Hver <span class="fagord-peg" data-fagord="formelenhed">formelenhed</span> eller <span class="fagord-peg" data-fagord="ion">ion</span>, der er tegnet i et bægerglas, svarer til 0,10 M, altså ét stykke af en søjle. Før <span class="fagord-peg" data-fagord="salt">saltet</span> opløses, er der 2 <span class="fagord-peg" data-fagord="formelenhed">formelenheder</span> i bægerglasset. Efter er de brudt op til 2 calciumioner og 4 chloridioner, så [Ca<sup>2+</sup>]&nbsp;=&nbsp;0,20&nbsp;M og [Cl<sup>−</sup>]&nbsp;=&nbsp;0,40&nbsp;M. Der er ingen hele <span class="fagord-peg" data-fagord="formelenhed">formelenheder</span> tilbage, og derfor er [CaCl<sub>2</sub>]&nbsp;=&nbsp;0&nbsp;M.</p>
 </section>
 <section id="forholdet-mellem-salt-og-ioner" class="level2">
 <h2 class="anchored" data-anchor-id="forholdet-mellem-salt-og-ioner">Forholdet mellem salt og ioner</h2>
@@ -1895,6 +1897,59 @@ c(\mathrm{C_{12}H_{22}O_{11}}) = [\mathrm{C_{12}H_{22}O_{11}}]
 </section>
 
 </main> <!-- /main -->
+<script>
+// Søg i de andre bøger (Niels 23. nov. 2026: når søgningen giver "ingen resultater", bør man kunne søge i en
+// anden bog). Scriptet holder øje med søgefeltets besked om ingen resultater og sætter links ind under den.
+// Et link åbner den anden bogs forside med søgningen åben og søgeordet skrevet ind (Quartos egne ?q= og
+// ?show-results=1). C- og B-bogen linker kun til hinanden, fordi A-bogen er skjult; A-bogen linker til C og B.
+document.addEventListener("DOMContentLoaded", function () {
+  var maal = { c: [["b", "Kemi B"]], b: [["c", "Kemi C"]], a: [["c", "Kemi C"], ["b", "Kemi B"]] };
+  var meta = document.querySelector('meta[name="quarto:offset"]');
+  if (!meta) return;
+  var rod = new URL(meta.getAttribute("content"), window.location.href);
+  var bog = rod.pathname.replace(/\/$/, "").split("/").pop();
+  if (!maal[bog]) return;
+
+  function soegeord() {
+    var felt = document.querySelector(".aa-Input");
+    return felt ? felt.value.trim() : "";
+  }
+
+  function tilfoej(boks) {
+    var ord = soegeord();
+    var gammel = boks.querySelector(".soeg-andre");
+    if (gammel) gammel.remove();
+    if (!ord) return;
+    var linje = document.createElement("div");
+    linje.className = "soeg-andre";
+    linje.appendChild(document.createTextNode("Søg i stedet i "));
+    maal[bog].forEach(function (m, i) {
+      if (i > 0) linje.appendChild(document.createTextNode(" eller "));
+      var a = document.createElement("a");
+      var url = new URL("../" + m[0] + "/index.html", rod);
+      url.searchParams.set("q", ord);
+      url.searchParams.set("show-results", "1");
+      a.href = url.toString();
+      a.textContent = m[1];
+      linje.appendChild(a);
+    });
+    linje.appendChild(document.createTextNode("."));
+    boks.appendChild(linje);
+  }
+
+  new MutationObserver(function () {
+    document.querySelectorAll(".quarto-search-no-results:not(.no-query)").forEach(function (boks) {
+      var ord = soegeord();
+      if (boks.getAttribute("data-soegeord") === ord) return;
+      boks.setAttribute("data-soegeord", ord);
+      tilfoej(boks);
+    });
+  }).observe(document.body, { childList: true, subtree: true });
+});
+</script>
+<style>
+.quarto-search-no-results .soeg-andre { margin-top: 0.5rem; }
+</style>
 <script>
 // Temaopgaver kan klappes sammen.
 //
@@ -2150,9 +2205,13 @@ document.addEventListener("DOMContentLoaded", function () {
     var ramme = boks.closest(".callout-body-container") || boks.closest(".callout-body");
     var opgave = null, mellem = [];
     if (ramme) {
-      for (var el = ramme.firstElementChild; el && !el.contains(boks); el = el.nextElementSibling) {
-        if (el.classList.contains("opgavetekst")) opgave = el;
-        else if (opgave) mellem.push(el);
+      // Opgaveteksten er den sidste .opgavetekst før tavlen i eksemplet; den kan også stå inde i en boks, der kun
+      // vises på hjemmesiden (4.3). Mellem er det, der står efter den og før tavlen.
+      Array.prototype.forEach.call(ramme.querySelectorAll(".opgavetekst"), function (o) {
+        if (!boks.contains(o) && (o.compareDocumentPosition(boks) & Node.DOCUMENT_POSITION_FOLLOWING)) opgave = o;
+      });
+      if (opgave) {
+        for (var el = opgave.nextElementSibling; el && !el.contains(boks) && el !== boks; el = el.nextElementSibling) mellem.push(el);
       }
     }
     var fraOpgaven = !!opgave;
@@ -2933,22 +2992,37 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 </script>
 <script>
-// Øvelser med to udgaver.
+// Øvelser med flere udgaver.
 //
-// I en øvelse kan en del af teksten stå i to udgaver, hver i sin boks: "::: {.udgave .lukket}" og
-// "::: {.udgave .aaben}". Dette script sætter to knapper under øvelsens overskrift og viser kun den valgte
-// udgave. Knappernes navne kommer fra boksenes navn="..." (ellers Trin for trin og Åben), og den lukkede
-// udgave vises fra start. Sættes "#aaben" efter sidens adresse, vises den åbne udgave.
-// Uden JavaScript står begge udgaver under hinanden med deres navn over (se stil/kemibogen.scss).
-// Kompendierne vælger udgaven for sig, se noter/kompendier.md.
+// I en øvelse kan en del af teksten stå i flere udgaver, hver i sin boks: "::: {.udgave .lukket}",
+// "::: {.udgave .video}" og "::: {.udgave .aaben}". Dette script sætter en knap pr. udgave under øvelsens overskrift
+// (i rækkefølgen lukket, video, aaben) og viser kun bokse, der hører til den valgte udgave. En boks kan høre til
+// flere udgaver: "::: {.udgave .lukket .video}" vises både under lukket og video (Øvelse B4.5, 23. nov. 2026: Journal,
+// Journal + video og Åben). Knappernes navne kommer fra navn="..." på den boks, hvis første udgave det er (ellers
+// Trin for trin, Video og Åben), og den første udgave vises fra start. Sættes "#aaben" eller "#video" efter sidens
+// adresse, vises den udgave. Uden JavaScript står alle udgaver under hinanden med deres navn over
+// (se stil/kemibogen.scss). Kompendierne vælger udgaven for sig, se noter/kompendier.md.
 document.addEventListener("DOMContentLoaded", function () {
-  if (!document.querySelector("main .udgave")) return;
+  var bokse = Array.prototype.slice.call(document.querySelectorAll("main .udgave"));
+  if (!bokse.length) return;
 
-  function navn(slags, standard) {
-    var boks = document.querySelector("main .udgave." + slags + "[data-navn]");
-    return boks ? boks.getAttribute("data-navn") : standard;
+  var RAEKKE = ["lukket", "video", "aaben"];
+  var STANDARD = { lukket: "Trin for trin", video: "Video", aaben: "Åben" };
+  function boksensUdgaver(boks) {
+    var u = RAEKKE.filter(function (s) { return boks.classList.contains(s); });
+    return u.length ? u : ["lukket"];
   }
-  var navne = { lukket: navn("lukket", "Trin for trin"), aaben: navn("aaben", "Åben") };
+  var navne = {};
+  bokse.forEach(function (boks) {
+    var foerste = boksensUdgaver(boks)[0];
+    if (!navne[foerste] || (boks.hasAttribute("data-navn") && navne[foerste] === STANDARD[foerste])) {
+      navne[foerste] = boks.getAttribute("data-navn") || STANDARD[foerste];
+    }
+  });
+  bokse.forEach(function (boks) {
+    boksensUdgaver(boks).forEach(function (s) { if (!navne[s]) navne[s] = STANDARD[s]; });
+  });
+  var udgaver = RAEKKE.filter(function (s) { return navne[s]; });
 
   var valg = document.createElement("div");
   valg.className = "udgavevalg";
@@ -2960,15 +3034,19 @@ document.addEventListener("DOMContentLoaded", function () {
 
   var knapper = {};
   function vis(slags, ret_adresse) {
+    // body.udgave-aaben bruges også af knappen Hent som PDF (stil/oevelsepdf.html).
     document.body.classList.toggle("udgave-aaben", slags === "aaben");
+    bokse.forEach(function (boks) {
+      boks.classList.toggle("udgave-skjult", boksensUdgaver(boks).indexOf(slags) < 0);
+    });
     Object.keys(knapper).forEach(function (s) {
       knapper[s].setAttribute("aria-pressed", s === slags ? "true" : "false");
     });
     if (ret_adresse && history.replaceState) {
-      history.replaceState(null, "", location.pathname + location.search + (slags === "aaben" ? "#aaben" : ""));
+      history.replaceState(null, "", location.pathname + location.search + (slags === udgaver[0] ? "" : "#" + slags));
     }
   }
-  ["lukket", "aaben"].forEach(function (slags) {
+  udgaver.forEach(function (slags) {
     var knap = document.createElement("button");
     knap.type = "button";
     knap.textContent = navne[slags];
@@ -2983,21 +3061,30 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // Et link til et anker inde i en udgave (fx #videoaflevering i Øvelse B4.5) viser den udgave, ankeret står i
   // (18. nov. 2026). Quarto fanger selv klik på links på samme side uden en hashchange, så klikket fanges også her,
-  // før Quarto ruller hen til ankeret.
+  // før Quarto ruller hen til ankeret. Står ankeret i en boks, der hører til flere udgaver, og er en af dem
+  // valgt, bliver den valgte.
   function anker(hash) {
     try { return document.getElementById(decodeURIComponent(hash.slice(1))); } catch (e) { return null; }
   }
+  function valgt() {
+    return Object.keys(knapper).filter(function (s) { return knapper[s].getAttribute("aria-pressed") === "true"; })[0];
+  }
   function ankeretsUdgave(maal) {
     var boks = maal && maal.closest(".udgave");
-    return boks ? (boks.classList.contains("aaben") ? "aaben" : "lukket") : null;
+    if (!boks) return null;
+    var u = boksensUdgaver(boks);
+    return u.indexOf(valgt()) >= 0 ? valgt() : u[0];
   }
-  vis(location.hash === "#aaben" ? "aaben" : (ankeretsUdgave(anker(location.hash)) || "lukket"), false);
+  var fraAdresse = location.hash.slice(1);
+  vis(udgaver.indexOf(fraAdresse) >= 0 ? fraAdresse : (ankeretsUdgave(anker(location.hash)) || udgaver[0]), false);
   document.addEventListener("click", function (e) {
     var link = e.target.closest && e.target.closest('a[href^="#"]');
     var slags = link && ankeretsUdgave(anker(link.getAttribute("href")));
     if (slags) vis(slags, true);
   }, true);
   window.addEventListener("hashchange", function () {
+    var h = location.hash.slice(1);
+    if (udgaver.indexOf(h) >= 0) { vis(h, false); return; }
     var maal = anker(location.hash), slags = ankeretsUdgave(maal);
     if (!slags) return;
     vis(slags, false);
@@ -3198,7 +3285,7 @@ document.addEventListener("DOMContentLoaded", function () {
     "B7": [
       { tekst: "Slides", sti: "slides/kapitel-b7.html", ikon: "slides" }
     ],
-    // Slides til kapitel B8 (22. okt. 2026, B8.6 TLC), fra 17. nov. 2026 hele kapitlet (B8.1 til B8.7).
+    // Slides til kapitel B8 (22. okt. 2026, B8.5 TLC), fra 17. nov. 2026 hele kapitlet (B8.1 til B8.6).
     "B8": [
       { tekst: "Slides", sti: "slides/kapitel-b8.html", ikon: "slides" }
     ]
