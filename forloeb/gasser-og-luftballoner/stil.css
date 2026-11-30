@@ -74,10 +74,8 @@ h2.lille { font-size: 1rem; margin: 0 0 4px; }
 .etiket.fysik { color: var(--fysik); } .etiket.kemi { color: var(--kemi); } .etiket.mat { color: var(--mat); } .etiket.faelles { color: var(--faelles); }
 
 /* modulets forside */
-.lektier { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .lektier > div { background: var(--felt); border: 1px solid var(--streg); border-radius: 8px; padding: 12px 16px; }
 .lektier p { margin: 0; }
-@media (max-width: 600px) { .lektier { grid-template-columns: 1fr; } }
 ol.forloeb { padding-left: 1.5em; } ol.forloeb li { margin: 7px 0; padding-left: 4px; }
 ol.forloeb li::marker { color: var(--accent); font-weight: 700; }
 .kortgitter { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
@@ -141,7 +139,6 @@ table { border-collapse: collapse; }
 .figur { margin: 14px 0; background: #fff; border-radius: 8px; padding: 8px; border: 1px solid var(--streg); }
 .figur img { display: block; width: 100%; height: auto; }
 ol.trin { padding-left: 1.6em; } ol.trin li { margin: 4px 0; }
-.lektie { margin-top: 26px; padding-top: 10px; border-top: 1px solid var(--streg); }
 .faner { display: flex; gap: 8px; margin: 0 0 6px; }
 .faner button[aria-pressed="true"] { background: var(--accent); color: #fff; border-color: var(--accent); }
 .bladr { display: flex; justify-content: space-between; gap: 16px; margin-top: 44px; padding-top: 14px; border-top: 1px solid var(--streg); font-weight: 600; }
