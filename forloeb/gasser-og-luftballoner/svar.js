@@ -1,4 +1,4 @@
-// Gemmer elevens svar i denne browser (kun til elevens egen brug), styrer fanerne i øvelsen,
+// Gemmer elevens svar i denne browser (kun til elevens egen brug), styrer fanerne med beregninger i modul 5,
 // menuen på telefonen og listen "På denne side".
 (function () {
   var side = document.body.getAttribute('data-side');
