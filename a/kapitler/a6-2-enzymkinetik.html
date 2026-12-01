@@ -1376,6 +1376,24 @@ Figur&nbsp;A6.11: En kompetitiv inhibitor gør <em>K</em><sub>M</sub> større, m
 </tr>
 </tbody>
 </table>
+<section id="inhibitorer-i-et-lineweaver-burk-plot" class="level3">
+<h3 class="anchored" data-anchor-id="inhibitorer-i-et-lineweaver-burk-plot">Inhibitorer i et Lineweaver-Burk-plot</h3>
+<p>I et Lineweaver-Burk-plot er det endnu lettere at se forskel på inhibitorerne, fordi graferne er rette linjer. Linjens skæring med <em>y</em>-aksen viser <em>v</em><sub>max</sub>, og dens skæring med <em>x</em>-aksen viser <em>K</em><sub>M</sub>:</p>
+<p><span class="math display">\[
+\text{skæring med } y\text{-aksen} = \frac{1}{v_\mathrm{max}} \qquad\qquad \text{skæring med } x\text{-aksen} = -\frac{1}{K_\mathrm{M}}
+\]</span></p>
+<p>Skæringen med <em>x</em>-aksen findes ved at sætte <em>y</em> = 0 i det lineære udtryk. Den ligger ved en negativ værdi, som ikke kan måles. Derfor forlænges linjen til venstre for <em>y</em>-aksen, og forlængelsen er stiplet i figuren.</p>
+<div id="fig-a6-lineweaver-inhibitor" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-a6-lineweaver-inhibitor-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../figurer/a6-lineweaver-inhibitor.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Figur&nbsp;A6.12: Linjerne mødes på y-aksen, mødes på x-aksen eller er parallelle."><img src="../figurer/a6-lineweaver-inhibitor.svg" class="img-fluid figure-img"></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-a6-lineweaver-inhibitor-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figur&nbsp;A6.12: Linjerne mødes på <em>y</em>-aksen, mødes på <em>x</em>-aksen eller er parallelle.
+</figcaption>
+</figure>
+</div>
+<p>Figuren viser også en tredje slags inhibitor. En <span id="ord-ukompetitiv-inhibitor" class="fagord-anker"><strong>ukompetitiv inhibitor</strong></span> bindes kun til enzym-substrat-komplekset og ikke til det frie enzym. Inhibitoren gør komplekset inaktivt, så <em>v</em><sub>max</sub> bliver mindre. Samtidig fjerner den noget af det aktive kompleks, så ligevægten forskydes mod dannelse af mere kompleks. Substratet bindes derfor stærkere, og <em>K</em><sub>M</sub> bliver mindre. De to konstanter bliver lige mange gange mindre, så linjens hældning er uændret.</p>
 <div class="til-proeven callout callout-style-default callout-important callout-titled" title="Til den skriftlige prøve">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1411,7 +1429,8 @@ Figur&nbsp;A6.11: En kompetitiv inhibitor gør <em>K</em><sub>M</sub> større, m
 <li><em>K</em><sub>M</sub> er den koncentration af substrat, der giver halvdelen af <em>v</em><sub>max</sub>.</li>
 <li>Ved lav [S] er reaktionen af første orden, og ved høj [S] er den af nulte orden.</li>
 <li><em>v</em><sub>max</sub> og <em>K</em><sub>M</sub> bestemmes med et CAS-værktøj eller ud fra en ret linje for 1/<em>v</em> som funktion af 1/[S].</li>
-<li>En kompetitiv inhibitor gør <em>K</em><sub>M</sub> større, og en non-kompetitiv inhibitor gør <em>v</em><sub>max</sub> mindre.</li>
+<li>En kompetitiv inhibitor gør <em>K</em><sub>M</sub> større, og en non-kompetitiv inhibitor gør <em>v</em><sub>max</sub> mindre. En ukompetitiv inhibitor gør begge mindre.</li>
+<li>I et Lineweaver-Burk-plot skærer linjerne med og uden inhibitor hinanden på <em>y</em>-aksen (kompetitiv), på <em>x</em>-aksen (non-kompetitiv) eller slet ikke (ukompetitiv).</li>
 </ul>
 </div>
 </div>
@@ -1420,6 +1439,7 @@ Figur&nbsp;A6.11: En kompetitiv inhibitor gør <em>K</em><sub>M</sub> større, m
 </div>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->
@@ -2736,6 +2756,11 @@ document.addEventListener("DOMContentLoaded", function () {
     // Slides til kapitel B8 (22. okt. 2026, B8.5 TLC), fra 17. nov. 2026 hele kapitlet (B8.1 til B8.6).
     "B8": [
       { tekst: "Slides", sti: "slides/kapitel-b8.html", ikon: "slides" }
+    ],
+    // Slides til Tema 6 Fyrværkeri (Niels 1. dec. 2026: slides skal stå på deres sædvanlige sted). Temaet har opgavesiderne
+    // imellem siderne og røres ellers ikke; kun linket kommer på (se lavKapitel).
+    "T6": [
+      { tekst: "Slides", sti: "slides/tema-6.html", ikon: "slides" }
     ]
   };
 
@@ -2758,13 +2783,17 @@ document.addEventListener("DOMContentLoaded", function () {
         if (foersteOpgave < 0) foersteOpgave = i;
       }
     });
-    if (!afsnit.length || !opgaver.length || foersteOpgave < sidsteAfsnit) return;
+    if (!afsnit.length) return;
 
     // Kapitlets nummer og vejen til bogens rod tages fra første afsnit ("../kapitler/1-1-....html").
-    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1", som ikke står i EKSTRA.
+    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1". Temaerne hedder "T6.1".
     var foerste = afsnit[0].getAttribute("href");
-    var nr = (afsnit[0].textContent.trim().match(/^([AB]?\d+)\./) || [])[1];
+    var nr = (afsnit[0].textContent.trim().match(/^([ABT]?\d+)\./) || [])[1];
     var rod = foerste.slice(0, foerste.search(/(kapitler|temaer)\//));
+    if (!opgaver.length || foersteOpgave < sidsteAfsnit) {
+      if (/^T/.test(nr || "")) tilfoejEkstra(ul, nr, rod);
+      return;
+    }
 
     // Fagord, repetition og øvelser: "Fagord til kapitel 1" bliver til "Fagord". De enkelte øvelser tages ud.
     var oevelsesside = null, oevelseAktiv = false, fagordPunkt = null;
@@ -2816,6 +2845,10 @@ document.addEventListener("DOMContentLoaded", function () {
       ul.appendChild(fagordPunkt);
     }
 
+    tilfoejEkstra(ul, nr, rod);
+  }
+
+  function tilfoejEkstra(ul, nr, rod) {
     (EKSTRA[nr] || []).filter(function (e) {
       return e.ikon !== "modulplaner" || MODULPLANER_KLAR.indexOf(nr) >= 0;
     }).forEach(function (e) {

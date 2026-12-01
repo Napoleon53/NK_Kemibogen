@@ -1929,7 +1929,7 @@ Y = \frac{(0{,}30\ \mathrm{M})^{2}}{(0{,}10\ \mathrm{M})^{2} \cdot 0{,}050\ \mat
 <div class="forloebsmaerke mad">
 Velegnet til fødevareforløb
 </div>
-<p>Ved 25 °C er <em>K</em> = 4,0 for dannelsen af frugtaromaen ethylethanoat:</p>
+<p>Ved 25 °C er <em>K</em> = 4,0 for dannelsen af frugtaromaen ethyl(ethanoat):</p>
 <div class="reaktion">
 <p>CH<sub>3</sub>COOH(l) + C<sub>2</sub>H<sub>5</sub>OH(l) ⇌ C<sub>4</sub>H<sub>8</sub>O<sub>2</sub>(l) + H<sub>2</sub>O(l)</p>
 </div>
@@ -3399,6 +3399,11 @@ document.addEventListener("DOMContentLoaded", function () {
     // Slides til kapitel B8 (22. okt. 2026, B8.5 TLC), fra 17. nov. 2026 hele kapitlet (B8.1 til B8.6).
     "B8": [
       { tekst: "Slides", sti: "slides/kapitel-b8.html", ikon: "slides" }
+    ],
+    // Slides til Tema 6 Fyrværkeri (Niels 1. dec. 2026: slides skal stå på deres sædvanlige sted). Temaet har opgavesiderne
+    // imellem siderne og røres ellers ikke; kun linket kommer på (se lavKapitel).
+    "T6": [
+      { tekst: "Slides", sti: "slides/tema-6.html", ikon: "slides" }
     ]
   };
 
@@ -3421,13 +3426,17 @@ document.addEventListener("DOMContentLoaded", function () {
         if (foersteOpgave < 0) foersteOpgave = i;
       }
     });
-    if (!afsnit.length || !opgaver.length || foersteOpgave < sidsteAfsnit) return;
+    if (!afsnit.length) return;
 
     // Kapitlets nummer og vejen til bogens rod tages fra første afsnit ("../kapitler/1-1-....html").
-    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1", som ikke står i EKSTRA.
+    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1". Temaerne hedder "T6.1".
     var foerste = afsnit[0].getAttribute("href");
-    var nr = (afsnit[0].textContent.trim().match(/^([AB]?\d+)\./) || [])[1];
+    var nr = (afsnit[0].textContent.trim().match(/^([ABT]?\d+)\./) || [])[1];
     var rod = foerste.slice(0, foerste.search(/(kapitler|temaer)\//));
+    if (!opgaver.length || foersteOpgave < sidsteAfsnit) {
+      if (/^T/.test(nr || "")) tilfoejEkstra(ul, nr, rod);
+      return;
+    }
 
     // Fagord, repetition og øvelser: "Fagord til kapitel 1" bliver til "Fagord". De enkelte øvelser tages ud.
     var oevelsesside = null, oevelseAktiv = false, fagordPunkt = null;
@@ -3479,6 +3488,10 @@ document.addEventListener("DOMContentLoaded", function () {
       ul.appendChild(fagordPunkt);
     }
 
+    tilfoejEkstra(ul, nr, rod);
+  }
+
+  function tilfoejEkstra(ul, nr, rod) {
     (EKSTRA[nr] || []).filter(function (e) {
       return e.ikon !== "modulplaner" || MODULPLANER_KLAR.indexOf(nr) >= 0;
     }).forEach(function (e) {

@@ -1470,7 +1470,7 @@ window.Quarto = {
 </div>
 <div id="callout-1" class="callout-1-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Læs afsnittet <em>Fehlings væske</em> i afsnit B7.4. Fehling I indeholder ét stof, og Fehling II indeholder to.</p>
+<p>Læs afsnittet <em>Fehlings væske oxiderer aldehydgruppen</em> i afsnit B7.4. Fehling I indeholder ét stof, og Fehling II indeholder to.</p>
 </div>
 </div>
 </div>
@@ -1948,7 +1948,7 @@ Figur&nbsp;1: Fire reagensglas til opgave B7.4.2. Prøverne er varmet sammen med
 </div>
 <div id="callout-16" class="callout-16-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Se <a href="../kapitler/b7-2-ringslutning.html#mol-b7-alfa-beta">tegningen med glucosens to ringformer og den åbne kæde</a>. Le Chateliers princip står i <a href="../kapitler/b2-3-ikke-ligevaegt-og-indgreb.html">afsnit B2.3</a>: Et indgreb i en ligevægt bliver modvirket. Til spørgsmål e: Læs afsnittet <em>Fructose</em> i afsnit B7.4.</p>
+<p>Se <a href="../kapitler/b7-2-ringslutning.html#mol-b7-alfa-beta">tegningen med glucosens to ringformer og den åbne kæde</a>. Le Chateliers princip står i <a href="../kapitler/b2-3-ikke-ligevaegt-og-indgreb.html">afsnit B2.3</a>: Et indgreb i en ligevægt bliver modvirket. Til spørgsmål e: Læs afsnittet <em>Fructose giver også en positiv test</em> i afsnit B7.4.</p>
 </div>
 </div>
 </div>
@@ -3714,6 +3714,11 @@ document.addEventListener("DOMContentLoaded", function () {
     // Slides til kapitel B8 (22. okt. 2026, B8.5 TLC), fra 17. nov. 2026 hele kapitlet (B8.1 til B8.6).
     "B8": [
       { tekst: "Slides", sti: "slides/kapitel-b8.html", ikon: "slides" }
+    ],
+    // Slides til Tema 6 Fyrværkeri (Niels 1. dec. 2026: slides skal stå på deres sædvanlige sted). Temaet har opgavesiderne
+    // imellem siderne og røres ellers ikke; kun linket kommer på (se lavKapitel).
+    "T6": [
+      { tekst: "Slides", sti: "slides/tema-6.html", ikon: "slides" }
     ]
   };
 
@@ -3736,13 +3741,17 @@ document.addEventListener("DOMContentLoaded", function () {
         if (foersteOpgave < 0) foersteOpgave = i;
       }
     });
-    if (!afsnit.length || !opgaver.length || foersteOpgave < sidsteAfsnit) return;
+    if (!afsnit.length) return;
 
     // Kapitlets nummer og vejen til bogens rod tages fra første afsnit ("../kapitler/1-1-....html").
-    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1", som ikke står i EKSTRA.
+    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1". Temaerne hedder "T6.1".
     var foerste = afsnit[0].getAttribute("href");
-    var nr = (afsnit[0].textContent.trim().match(/^([AB]?\d+)\./) || [])[1];
+    var nr = (afsnit[0].textContent.trim().match(/^([ABT]?\d+)\./) || [])[1];
     var rod = foerste.slice(0, foerste.search(/(kapitler|temaer)\//));
+    if (!opgaver.length || foersteOpgave < sidsteAfsnit) {
+      if (/^T/.test(nr || "")) tilfoejEkstra(ul, nr, rod);
+      return;
+    }
 
     // Fagord, repetition og øvelser: "Fagord til kapitel 1" bliver til "Fagord". De enkelte øvelser tages ud.
     var oevelsesside = null, oevelseAktiv = false, fagordPunkt = null;
@@ -3794,6 +3803,10 @@ document.addEventListener("DOMContentLoaded", function () {
       ul.appendChild(fagordPunkt);
     }
 
+    tilfoejEkstra(ul, nr, rod);
+  }
+
+  function tilfoejEkstra(ul, nr, rod) {
     (EKSTRA[nr] || []).filter(function (e) {
       return e.ikon !== "modulplaner" || MODULPLANER_KLAR.indexOf(nr) >= 0;
     }).forEach(function (e) {

@@ -1340,10 +1340,16 @@ Figur&nbsp;2: To hydrogenkerner med mange og med få elektroner omkring sig.
 <h2 class="anchored" data-anchor-id="A4.7.3">Opgave A4.7.3: Elektronegative naboer</h2>
 <p>Fire stoffer har hver en methylgruppe. Methylgruppen er bundet til et carbonatom, et nitrogenatom, et oxygenatom eller et fluoratom. Tabellen viser atomernes elektronegativitet, som du kender fra <a href="../../c/kapitler/3-3-elektronegativitet-og-polaere-bindinger.html">afsnit 3.3</a> i bogen til C-niveau.</p>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 9%">
+<col style="width: 12%">
+<col style="width: 46%">
+<col style="width: 31%">
+</colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Stof</th>
-<th style="text-align: left;">Formel</th>
+<th style="text-align: left;">Strukturformel</th>
 <th style="text-align: left;">Methylgruppen er bundet til</th>
 <th style="text-align: center;">Elektronegativitet</th>
 </tr>
@@ -1378,7 +1384,7 @@ Figur&nbsp;2: To hydrogenkerner med mange og med få elektroner omkring sig.
 <ol type="a">
 <li>Skriv de fire stoffer i rækkefølge efter, hvor godt hydrogenkernerne i methylgruppen er skærmet. Begynd med stoffet med den bedste skærmning.</li>
 <li>Signalerne fra de fire methylgrupper ligger ved 0,9 ppm, 2,5 ppm, 3,4 ppm og 4,3 ppm. Hvilket kemisk skift hører til hvilket stof?</li>
-<li>Tegn en akse fra 5 til 0 ppm, og sæt de fire signaler ind med stoffets formel over hvert signal. Husk aksens retning.</li>
+<li>Tegn en akse fra 5 til 0 ppm, og sæt de fire signaler ind med stoffets strukturformel over hvert signal. Husk aksens retning.</li>
 <li>Forklar med ordene elektronegativitet, elektroner og skærmning, hvorfor signalet fra methylgruppen i fluormethan ligger længst til venstre.</li>
 </ol>
 <div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
@@ -1435,7 +1441,7 @@ Figur&nbsp;2: To hydrogenkerner med mange og med få elektroner omkring sig.
 <thead>
 <tr class="header">
 <th style="text-align: left;">Stof</th>
-<th style="text-align: left;">Formel</th>
+<th style="text-align: left;">Strukturformel</th>
 <th style="text-align: center;">Kemisk skift for methylgruppen / ppm</th>
 </tr>
 </thead>
@@ -2204,7 +2210,7 @@ Eksamensstil
 <div class="forloebsmaerke eksamen">
 Eksamensstil
 </div>
-<p>Dimethoxymethan, CH<sub>3</sub>−O−CH<sub>2</sub>−O−CH<sub>3</sub>, er en farveløs væske, som bruges som opløsningsmiddel, blandt andet i lim og maling. Figuren viser stoffets formel og NMR-spektrum. De to methylgrupper har de samme omgivelser og giver tilsammen ét signal. CH<sub>2</sub>-gruppen giver det andet signal. Signal A ligger ved 3,36 ppm, og signal B ligger ved 4,57 ppm.</p>
+<p>Dimethoxymethan, CH<sub>3</sub>−O−CH<sub>2</sub>−O−CH<sub>3</sub>, er en farveløs væske, som bruges som opløsningsmiddel, blandt andet i lim og maling. Figuren viser stoffets strukturformel og NMR-spektrum. De to methylgrupper har de samme omgivelser og giver tilsammen ét signal. CH<sub>2</sub>-gruppen giver det andet signal. Signal A ligger ved 3,36 ppm, og signal B ligger ved 4,57 ppm.</p>
 <div id="fig-a4-opg-7-dimethoxymethan" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-a4-opg-7-dimethoxymethan-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -3614,6 +3620,11 @@ document.addEventListener("DOMContentLoaded", function () {
     // Slides til kapitel B8 (22. okt. 2026, B8.5 TLC), fra 17. nov. 2026 hele kapitlet (B8.1 til B8.6).
     "B8": [
       { tekst: "Slides", sti: "slides/kapitel-b8.html", ikon: "slides" }
+    ],
+    // Slides til Tema 6 Fyrværkeri (Niels 1. dec. 2026: slides skal stå på deres sædvanlige sted). Temaet har opgavesiderne
+    // imellem siderne og røres ellers ikke; kun linket kommer på (se lavKapitel).
+    "T6": [
+      { tekst: "Slides", sti: "slides/tema-6.html", ikon: "slides" }
     ]
   };
 
@@ -3636,13 +3647,17 @@ document.addEventListener("DOMContentLoaded", function () {
         if (foersteOpgave < 0) foersteOpgave = i;
       }
     });
-    if (!afsnit.length || !opgaver.length || foersteOpgave < sidsteAfsnit) return;
+    if (!afsnit.length) return;
 
     // Kapitlets nummer og vejen til bogens rod tages fra første afsnit ("../kapitler/1-1-....html").
-    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1", som ikke står i EKSTRA.
+    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1". Temaerne hedder "T6.1".
     var foerste = afsnit[0].getAttribute("href");
-    var nr = (afsnit[0].textContent.trim().match(/^([AB]?\d+)\./) || [])[1];
+    var nr = (afsnit[0].textContent.trim().match(/^([ABT]?\d+)\./) || [])[1];
     var rod = foerste.slice(0, foerste.search(/(kapitler|temaer)\//));
+    if (!opgaver.length || foersteOpgave < sidsteAfsnit) {
+      if (/^T/.test(nr || "")) tilfoejEkstra(ul, nr, rod);
+      return;
+    }
 
     // Fagord, repetition og øvelser: "Fagord til kapitel 1" bliver til "Fagord". De enkelte øvelser tages ud.
     var oevelsesside = null, oevelseAktiv = false, fagordPunkt = null;
@@ -3694,6 +3709,10 @@ document.addEventListener("DOMContentLoaded", function () {
       ul.appendChild(fagordPunkt);
     }
 
+    tilfoejEkstra(ul, nr, rod);
+  }
+
+  function tilfoejEkstra(ul, nr, rod) {
     (EKSTRA[nr] || []).filter(function (e) {
       return e.ikon !== "modulplaner" || MODULPLANER_KLAR.indexOf(nr) >= 0;
     }).forEach(function (e) {

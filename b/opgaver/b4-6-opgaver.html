@@ -1860,7 +1860,7 @@ Ekstraopgave · mere træning
 <thead>
 <tr class="header">
 <th style="text-align: left;">Stof</th>
-<th style="text-align: left;">Formel</th>
+<th style="text-align: left;">Strukturformel</th>
 <th style="text-align: left;">Molarmasse / (g/mol)</th>
 <th style="text-align: left;">Kogepunkt / °C</th>
 <th style="text-align: left;">Stærkeste intermolekylære binding</th>
@@ -1869,7 +1869,7 @@ Ekstraopgave · mere træning
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">propan</td>
-<td style="text-align: left;">C<sub>3</sub>H<sub>8</sub></td>
+<td style="text-align: left;">CH<sub>3</sub>CH<sub>2</sub>CH<sub>3</sub></td>
 <td style="text-align: left;">44,1</td>
 <td style="text-align: left;">−42</td>
 <td style="text-align: left;"></td>
@@ -1953,7 +1953,7 @@ Ekstraopgave · mere træning
 <thead>
 <tr class="header">
 <th style="text-align: left;">Stof</th>
-<th style="text-align: left;">Formel</th>
+<th style="text-align: left;">Strukturformel</th>
 <th style="text-align: left;">Molarmasse / (g/mol)</th>
 <th style="text-align: left;">Kogepunkt / °C</th>
 <th style="text-align: left;">Stærkeste intermolekylære binding</th>
@@ -1962,7 +1962,7 @@ Ekstraopgave · mere træning
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">propan</td>
-<td style="text-align: left;">C<sub>3</sub>H<sub>8</sub></td>
+<td style="text-align: left;">CH<sub>3</sub>CH<sub>2</sub>CH<sub>3</sub></td>
 <td style="text-align: left;">44,1</td>
 <td style="text-align: left;">−42</td>
 <td style="text-align: left;">londonbindinger</td>
@@ -1993,7 +1993,7 @@ Ekstraopgave · mere træning
 </section>
 <section id="B4.6.6" class="level2">
 <h2 class="anchored" data-anchor-id="B4.6.6">Opgave B4.6.6: Aminer er baser</h2>
-<p>Methylamin har formlen CH<sub>3</sub>NH<sub>2</sub>.</p>
+<p>Methylamin har strukturformlen CH<sub>3</sub>NH<sub>2</sub>.</p>
 <ol type="a">
 <li><p>Skriv produkterne i reaktionsskemaet for methylamins reaktion med vand.</p>
 <div class="reaktion">
@@ -2068,7 +2068,7 @@ Ekstraopgave · udfordring
 <p>Octylamin er en amin med en kæde på otte carbonatomer. Octansyre er en carboxylsyre med otte carbonatomer. Skriv R for carbonkæden, når du svarer.</p>
 <ol type="a">
 <li>Octylamin rystes med rent vand. Forklar, hvorfor kun lidt af stoffet opløses.</li>
-<li>Der tilsættes saltsyre, og nu opløses aminen. Hvad er aminen blevet til? Skriv formlen.</li>
+<li>Der tilsættes saltsyre, og nu opløses aminen. Hvad er aminen blevet til? Skriv strukturformlen.</li>
 <li>Forklar, hvorfor stoffet fra spørgsmål b opløses meget bedre end aminen.</li>
 <li>Udfyld tabellen. Skriv, om stoffet findes på syreform eller baseform, og om opløseligheden er høj eller lav.</li>
 </ol>
@@ -3738,6 +3738,11 @@ document.addEventListener("DOMContentLoaded", function () {
     // Slides til kapitel B8 (22. okt. 2026, B8.5 TLC), fra 17. nov. 2026 hele kapitlet (B8.1 til B8.6).
     "B8": [
       { tekst: "Slides", sti: "slides/kapitel-b8.html", ikon: "slides" }
+    ],
+    // Slides til Tema 6 Fyrværkeri (Niels 1. dec. 2026: slides skal stå på deres sædvanlige sted). Temaet har opgavesiderne
+    // imellem siderne og røres ellers ikke; kun linket kommer på (se lavKapitel).
+    "T6": [
+      { tekst: "Slides", sti: "slides/tema-6.html", ikon: "slides" }
     ]
   };
 
@@ -3760,13 +3765,17 @@ document.addEventListener("DOMContentLoaded", function () {
         if (foersteOpgave < 0) foersteOpgave = i;
       }
     });
-    if (!afsnit.length || !opgaver.length || foersteOpgave < sidsteAfsnit) return;
+    if (!afsnit.length) return;
 
     // Kapitlets nummer og vejen til bogens rod tages fra første afsnit ("../kapitler/1-1-....html").
-    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1", som ikke står i EKSTRA.
+    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1". Temaerne hedder "T6.1".
     var foerste = afsnit[0].getAttribute("href");
-    var nr = (afsnit[0].textContent.trim().match(/^([AB]?\d+)\./) || [])[1];
+    var nr = (afsnit[0].textContent.trim().match(/^([ABT]?\d+)\./) || [])[1];
     var rod = foerste.slice(0, foerste.search(/(kapitler|temaer)\//));
+    if (!opgaver.length || foersteOpgave < sidsteAfsnit) {
+      if (/^T/.test(nr || "")) tilfoejEkstra(ul, nr, rod);
+      return;
+    }
 
     // Fagord, repetition og øvelser: "Fagord til kapitel 1" bliver til "Fagord". De enkelte øvelser tages ud.
     var oevelsesside = null, oevelseAktiv = false, fagordPunkt = null;
@@ -3818,6 +3827,10 @@ document.addEventListener("DOMContentLoaded", function () {
       ul.appendChild(fagordPunkt);
     }
 
+    tilfoejEkstra(ul, nr, rod);
+  }
+
+  function tilfoejEkstra(ul, nr, rod) {
     (EKSTRA[nr] || []).filter(function (e) {
       return e.ikon !== "modulplaner" || MODULPLANER_KLAR.indexOf(nr) >= 0;
     }).forEach(function (e) {

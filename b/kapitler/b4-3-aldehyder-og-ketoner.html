@@ -1391,7 +1391,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 <p><a href="../figurer/b4-carbonyl.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../figurer/b4-carbonyl.svg" id="mol-b4-carbonyl" class="img-fluid" alt="To aldehyder og to ketoner. I aldehyderne er hydrogenatomet på carbonylgruppen tegnet med."></a></p>
 <p>I et aldehyd er carbonatomet i gruppen altid nummer 1, så der står ikke noget tal i navnet. En keton med fem eller flere carbonatomer skal have et tal i navnet, for pentan-2-on og pentan-3-on er to forskellige stoffer. Propanon og butanon har intet tal, fordi carbonylgruppen kun kan sidde ét sted i kæden.</p>
-<p>Et aldehyd og en keton med lige mange carbonatomer har samme molekylformel. Propanal og propanon har for eksempel begge formlen C<sub>3</sub>H<sub>6</sub>O.</p>
+<p>Et aldehyd og en keton med lige mange carbonatomer har samme molekylformel. Propanal og propanon har for eksempel begge molekylformlen C<sub>3</sub>H<sub>6</sub>O.</p>
 <p><a href="../figurer/b4-propanal-propanon.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="../figurer/b4-propanal-propanon.svg" id="mol-b4-propanal-propanon" class="img-fluid" alt="Propanal og propanon har samme molekylformel, men carbonylgruppen sidder to forskellige steder."></a></p>
 <p>Propanal og propanon er funktionsisomerer. Molekylformlen kan derfor ikke vise, om et stof er et aldehyd eller en keton, men det kan afgøres med de to test sidst i afsnittet.</p>
 </section>
@@ -1482,10 +1482,10 @@ Figur&nbsp;B4.3: Tollens’ test. Kun aldehydet giver sølvspejl. <span class="a
 <div id="fig-b4-test-rute" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-b4-test-rute-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../figurer/b4-test-rute.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-7" title="Figur&nbsp;B4.4: To test afgør, om et ukendt stof er et aldehyd, en keton eller ingen af delene."><img src="../figurer/b4-test-rute.svg" class="img-fluid figure-img"></a>
+<a href="../figurer/b4-test-rute.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-7" title="Figur&nbsp;B4.4: To test afgør, om stoffet er et aldehyd, en keton eller ingen af delene. AI-foto"><img src="../figurer/b4-test-rute.svg" class="img-fluid figure-img"></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-b4-test-rute-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figur&nbsp;B4.4: To test afgør, om et ukendt stof er et aldehyd, en keton eller ingen af delene.
+Figur&nbsp;B4.4: To test afgør, om stoffet er et aldehyd, en keton eller ingen af delene. <span class="ai-foto">AI-foto</span>
 </figcaption>
 </figure>
 </div>
@@ -2796,6 +2796,11 @@ document.addEventListener("DOMContentLoaded", function () {
     // Slides til kapitel B8 (22. okt. 2026, B8.5 TLC), fra 17. nov. 2026 hele kapitlet (B8.1 til B8.6).
     "B8": [
       { tekst: "Slides", sti: "slides/kapitel-b8.html", ikon: "slides" }
+    ],
+    // Slides til Tema 6 Fyrværkeri (Niels 1. dec. 2026: slides skal stå på deres sædvanlige sted). Temaet har opgavesiderne
+    // imellem siderne og røres ellers ikke; kun linket kommer på (se lavKapitel).
+    "T6": [
+      { tekst: "Slides", sti: "slides/tema-6.html", ikon: "slides" }
     ]
   };
 
@@ -2818,13 +2823,17 @@ document.addEventListener("DOMContentLoaded", function () {
         if (foersteOpgave < 0) foersteOpgave = i;
       }
     });
-    if (!afsnit.length || !opgaver.length || foersteOpgave < sidsteAfsnit) return;
+    if (!afsnit.length) return;
 
     // Kapitlets nummer og vejen til bogens rod tages fra første afsnit ("../kapitler/1-1-....html").
-    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1", som ikke står i EKSTRA.
+    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1". Temaerne hedder "T6.1".
     var foerste = afsnit[0].getAttribute("href");
-    var nr = (afsnit[0].textContent.trim().match(/^([AB]?\d+)\./) || [])[1];
+    var nr = (afsnit[0].textContent.trim().match(/^([ABT]?\d+)\./) || [])[1];
     var rod = foerste.slice(0, foerste.search(/(kapitler|temaer)\//));
+    if (!opgaver.length || foersteOpgave < sidsteAfsnit) {
+      if (/^T/.test(nr || "")) tilfoejEkstra(ul, nr, rod);
+      return;
+    }
 
     // Fagord, repetition og øvelser: "Fagord til kapitel 1" bliver til "Fagord". De enkelte øvelser tages ud.
     var oevelsesside = null, oevelseAktiv = false, fagordPunkt = null;
@@ -2876,6 +2885,10 @@ document.addEventListener("DOMContentLoaded", function () {
       ul.appendChild(fagordPunkt);
     }
 
+    tilfoejEkstra(ul, nr, rod);
+  }
+
+  function tilfoejEkstra(ul, nr, rod) {
     (EKSTRA[nr] || []).filter(function (e) {
       return e.ikon !== "modulplaner" || MODULPLANER_KLAR.indexOf(nr) >= 0;
     }).forEach(function (e) {

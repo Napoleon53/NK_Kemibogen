@@ -1097,7 +1097,7 @@ window.Quarto = {
 <p>Naturstoffer har ofte store molekyler. Molekylerne indeholder dog de funktionelle grupper, du kender fra B-niveau, og grupperne reagerer på samme måde som i de små molekyler, du har arbejdet med. Reaktionstyperne står samlet i <a href="../../b/kapitler/b4-7-overblik.html">afsnit B4.7</a>. Tegningen viser tre naturstoffer fra køkkenet og fire af reaktionstyperne.</p>
 <p><a href="../figurer/a3-naturstoffer-reaktioner.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../figurer/a3-naturstoffer-reaktioner.svg" id="mol-a3-naturstoffer-reaktioner" class="img-fluid" alt="Tre naturstoffer fra køkkenet indgår i reaktioner af de typer, du kender fra B-niveau."></a></p>
 <ul>
-<li><span id="ord-banan" class="fagord-anker"><strong>Banan.</strong></span> Duften af banan skyldes esteren 3-methylbutylethanoat. Esteren kan fremstilles af ethansyre og 3-methylbutan-1-ol. To molekyler bindes sammen til ét, og der dannes vand. Det er en <span id="ord-kondensation" class="fagord-anker"><strong>kondensation</strong></span>. I den modsatte reaktion spalter vand esteren til carboxylsyren og alkoholen. Det er en <span id="ord-hydrolyse" class="fagord-anker"><strong>hydrolyse</strong></span>.</li>
+<li><span id="ord-banan" class="fagord-anker"><strong>Banan.</strong></span> Duften af banan skyldes esteren 3-methylbutyl(ethanoat). Esteren kan fremstilles af ethansyre og 3-methylbutan-1-ol. To molekyler bindes sammen til ét, og der dannes vand. Det er en <span id="ord-kondensation" class="fagord-anker"><strong>kondensation</strong></span>. I den modsatte reaktion spalter vand esteren til carboxylsyren og alkoholen. Det er en <span id="ord-hydrolyse" class="fagord-anker"><strong>hydrolyse</strong></span>.</li>
 <li><span id="ord-appelsinskal" class="fagord-anker"><strong>Appelsinskal.</strong></span> Limonenmolekylet har to dobbeltbindinger mellem carbonatomer. Hver dobbeltbinding optager et dibrommolekyle. De to bromatomer bindes til hvert sit carbonatom, og dobbeltbindingen bliver til en enkeltbinding. Derfor affarves gult bromvand, når det rystes med limonen. Det er en <span id="ord-addition" class="fagord-anker"><strong>addition</strong></span>.</li>
 <li><span id="ord-pebermynte" class="fagord-anker"><strong>Pebermynte.</strong></span> Menthol er en sekundær alkohol. Den kan oxideres til ketonen menthon, som også findes i pebermynteolie. Carbonatomet med hydroxygruppen får en dobbeltbinding til oxygen. Det er en <span id="ord-oxidation" class="fagord-anker"><strong>oxidation</strong></span>.</li>
 </ul>
@@ -1433,7 +1433,7 @@ n(\mathrm{O}) = \frac{m(\mathrm{O})}{M(\mathrm{O})} = \frac{27{,}55\ \mathrm{g}}
 </tbody>
 </table>
 <p><span id="ord-konklusion" class="fagord-anker"><strong>Konklusion</strong></span></p>
-<p>Esteren har molekylformlen C<sub>6</sub>H<sub>12</sub>O<sub>2</sub>. Gruppen R er ethylgruppen C<sub>2</sub>H<sub>5</sub>, og esteren er ethylbutanoat.</p>
+<p>Esteren har molekylformlen C<sub>6</sub>H<sub>12</sub>O<sub>2</sub>. Gruppen R er ethylgruppen C<sub>2</sub>H<sub>5</sub>, og esteren er ethyl(butanoat).</p>
 <div class="traen-opgave i-boksen">
 <p><strong>Træn med en tilsvarende opgave:</strong> <a href="../opgaver/a3-1-opgaver.html#A3.1.12">Opgave A3.1.12 En aminosyre fra aspartam</a></p>
 </div>
@@ -2840,6 +2840,11 @@ document.addEventListener("DOMContentLoaded", function () {
     // Slides til kapitel B8 (22. okt. 2026, B8.5 TLC), fra 17. nov. 2026 hele kapitlet (B8.1 til B8.6).
     "B8": [
       { tekst: "Slides", sti: "slides/kapitel-b8.html", ikon: "slides" }
+    ],
+    // Slides til Tema 6 Fyrværkeri (Niels 1. dec. 2026: slides skal stå på deres sædvanlige sted). Temaet har opgavesiderne
+    // imellem siderne og røres ellers ikke; kun linket kommer på (se lavKapitel).
+    "T6": [
+      { tekst: "Slides", sti: "slides/tema-6.html", ikon: "slides" }
     ]
   };
 
@@ -2862,13 +2867,17 @@ document.addEventListener("DOMContentLoaded", function () {
         if (foersteOpgave < 0) foersteOpgave = i;
       }
     });
-    if (!afsnit.length || !opgaver.length || foersteOpgave < sidsteAfsnit) return;
+    if (!afsnit.length) return;
 
     // Kapitlets nummer og vejen til bogens rod tages fra første afsnit ("../kapitler/1-1-....html").
-    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1", som ikke står i EKSTRA.
+    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1". Temaerne hedder "T6.1".
     var foerste = afsnit[0].getAttribute("href");
-    var nr = (afsnit[0].textContent.trim().match(/^([AB]?\d+)\./) || [])[1];
+    var nr = (afsnit[0].textContent.trim().match(/^([ABT]?\d+)\./) || [])[1];
     var rod = foerste.slice(0, foerste.search(/(kapitler|temaer)\//));
+    if (!opgaver.length || foersteOpgave < sidsteAfsnit) {
+      if (/^T/.test(nr || "")) tilfoejEkstra(ul, nr, rod);
+      return;
+    }
 
     // Fagord, repetition og øvelser: "Fagord til kapitel 1" bliver til "Fagord". De enkelte øvelser tages ud.
     var oevelsesside = null, oevelseAktiv = false, fagordPunkt = null;
@@ -2920,6 +2929,10 @@ document.addEventListener("DOMContentLoaded", function () {
       ul.appendChild(fagordPunkt);
     }
 
+    tilfoejEkstra(ul, nr, rod);
+  }
+
+  function tilfoejEkstra(ul, nr, rod) {
     (EKSTRA[nr] || []).filter(function (e) {
       return e.ikon !== "modulplaner" || MODULPLANER_KLAR.indexOf(nr) >= 0;
     }).forEach(function (e) {

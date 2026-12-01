@@ -1065,10 +1065,10 @@ ul.task-list li input[type="checkbox"] {
 <div id="fig-a6-d-blok" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-a6-d-blok-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../figurer/a6-d-blok.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figur&nbsp;A6.12: d-blokken i det periodiske system."><img src="../figurer/a6-d-blok.svg" class="img-fluid figure-img"></a>
+<a href="../figurer/a6-d-blok.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figur&nbsp;A6.13: d-blokken i det periodiske system."><img src="../figurer/a6-d-blok.svg" class="img-fluid figure-img"></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-a6-d-blok-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figur&nbsp;A6.12: d-blokken i det periodiske system.
+Figur&nbsp;A6.13: d-blokken i det periodiske system.
 </figcaption>
 </figure>
 </div>
@@ -1177,10 +1177,10 @@ Figur&nbsp;A6.12: d-blokken i det periodiske system.
 <div id="fig-a6-ion-farver" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-a6-ion-farver-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../figurer/a6-ion-farver.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figur&nbsp;A6.13: Ionernes farve afhænger af metallets oxidationstal."><img src="../figurer/a6-ion-farver.svg" class="img-fluid figure-img"></a>
+<a href="../figurer/a6-ion-farver.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figur&nbsp;A6.14: Ionernes farve afhænger af metallets oxidationstal."><img src="../figurer/a6-ion-farver.svg" class="img-fluid figure-img"></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-a6-ion-farver-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figur&nbsp;A6.13: Ionernes farve afhænger af metallets oxidationstal.
+Figur&nbsp;A6.14: Ionernes farve afhænger af metallets oxidationstal.
 </figcaption>
 </figure>
 </div>
@@ -1251,10 +1251,10 @@ Figur&nbsp;A6.13: Ionernes farve afhænger af metallets oxidationstal.
 <div id="fig-a6-haem" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-a6-haem-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../figurer/a6-haem.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Figur&nbsp;A6.14: Hæmgruppen i hæmoglobin."><img src="../figurer/a6-haem.svg" class="img-fluid figure-img"></a>
+<a href="../figurer/a6-haem.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Figur&nbsp;A6.15: Hæmgruppen i hæmoglobin."><img src="../figurer/a6-haem.svg" class="img-fluid figure-img"></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-a6-haem-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figur&nbsp;A6.14: Hæmgruppen i hæmoglobin.
+Figur&nbsp;A6.15: Hæmgruppen i hæmoglobin.
 </figcaption>
 </figure>
 </div>
@@ -2673,6 +2673,11 @@ document.addEventListener("DOMContentLoaded", function () {
     // Slides til kapitel B8 (22. okt. 2026, B8.5 TLC), fra 17. nov. 2026 hele kapitlet (B8.1 til B8.6).
     "B8": [
       { tekst: "Slides", sti: "slides/kapitel-b8.html", ikon: "slides" }
+    ],
+    // Slides til Tema 6 Fyrværkeri (Niels 1. dec. 2026: slides skal stå på deres sædvanlige sted). Temaet har opgavesiderne
+    // imellem siderne og røres ellers ikke; kun linket kommer på (se lavKapitel).
+    "T6": [
+      { tekst: "Slides", sti: "slides/tema-6.html", ikon: "slides" }
     ]
   };
 
@@ -2695,13 +2700,17 @@ document.addEventListener("DOMContentLoaded", function () {
         if (foersteOpgave < 0) foersteOpgave = i;
       }
     });
-    if (!afsnit.length || !opgaver.length || foersteOpgave < sidsteAfsnit) return;
+    if (!afsnit.length) return;
 
     // Kapitlets nummer og vejen til bogens rod tages fra første afsnit ("../kapitler/1-1-....html").
-    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1", som ikke står i EKSTRA.
+    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1". Temaerne hedder "T6.1".
     var foerste = afsnit[0].getAttribute("href");
-    var nr = (afsnit[0].textContent.trim().match(/^([AB]?\d+)\./) || [])[1];
+    var nr = (afsnit[0].textContent.trim().match(/^([ABT]?\d+)\./) || [])[1];
     var rod = foerste.slice(0, foerste.search(/(kapitler|temaer)\//));
+    if (!opgaver.length || foersteOpgave < sidsteAfsnit) {
+      if (/^T/.test(nr || "")) tilfoejEkstra(ul, nr, rod);
+      return;
+    }
 
     // Fagord, repetition og øvelser: "Fagord til kapitel 1" bliver til "Fagord". De enkelte øvelser tages ud.
     var oevelsesside = null, oevelseAktiv = false, fagordPunkt = null;
@@ -2753,6 +2762,10 @@ document.addEventListener("DOMContentLoaded", function () {
       ul.appendChild(fagordPunkt);
     }
 
+    tilfoejEkstra(ul, nr, rod);
+  }
+
+  function tilfoejEkstra(ul, nr, rod) {
     (EKSTRA[nr] || []).filter(function (e) {
       return e.ikon !== "modulplaner" || MODULPLANER_KLAR.indexOf(nr) >= 0;
     }).forEach(function (e) {

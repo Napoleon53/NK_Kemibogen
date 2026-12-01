@@ -1081,10 +1081,10 @@ ul.task-list li input[type="checkbox"] {
 <div id="fig-a4-nmr-ukendt" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-a4-nmr-ukendt-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../figurer/a4-nmr-ukendt.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figur&nbsp;A4.47: NMR-spektret af et ukendt stof med formlen C4H8O2."><img src="../figurer/a4-nmr-ukendt.svg" class="img-fluid figure-img"></a>
+<a href="../figurer/a4-nmr-ukendt.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figur&nbsp;A4.47: NMR-spektret af et ukendt stof med molekylformlen C4H8O2."><img src="../figurer/a4-nmr-ukendt.svg" class="img-fluid figure-img"></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-a4-nmr-ukendt-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figur&nbsp;A4.47: NMR-spektret af et ukendt stof med formlen C<sub>4</sub>H<sub>8</sub>O<sub>2</sub>.
+Figur&nbsp;A4.47: NMR-spektret af et ukendt stof med molekylformlen C<sub>4</sub>H<sub>8</sub>O<sub>2</sub>.
 </figcaption>
 </figure>
 </div>
@@ -1111,7 +1111,7 @@ Figur&nbsp;A4.47: NMR-spektret af et ukendt stof med formlen C<sub>4</sub>H<sub>
 <div class="callout-body-container callout-body">
 <p><a href="../figurer/a4-nmr-besv-ester.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="../figurer/a4-nmr-besv-ester.svg" id="mol-a4-nmr-besv-ester" class="img-fluid" alt="Strukturen med markerede grupper og tabellen i samme farver."></a></p>
 <p><span id="ord-konklusion" class="fagord-anker"><strong>Konklusion</strong></span></p>
-<p>Stoffet er methylpropanoat. Strukturen giver tre signaler og har 8 hydrogenatomer i alt, som spektret og molekylformlen viser. Estergruppens C=O er den ene dobbeltbindingsækvivalent.</p>
+<p>Stoffet er methyl(propanoat). Strukturen giver tre signaler og har 8 hydrogenatomer i alt, som spektret og molekylformlen viser. Estergruppens C=O er den ene dobbeltbindingsækvivalent.</p>
 <div class="traen-opgave i-boksen">
 <p><span id="ord-traen-med-en-tilsvarende-opgave" class="fagord-anker"><strong>Træn med en tilsvarende opgave:</strong></span> <a href="../opgaver/a4-13-opgaver.html#A4.13.2">Opgave A4.13.2 Fra færdig tabel til struktur</a></p>
 </div>
@@ -1164,7 +1164,7 @@ Figur&nbsp;A4.47: NMR-spektret af et ukendt stof med formlen C<sub>4</sub>H<sub>
 </section>
 <section id="hvorfor-ikke-den-anden-ester" class="level2">
 <h2 class="anchored" data-anchor-id="hvorfor-ikke-den-anden-ester">Hvorfor ikke den anden ester?</h2>
-<p>Ethylethanoat, CH<sub>3</sub>−CO−O−CH<sub>2</sub>−CH<sub>3</sub>, har samme molekylformel og også en ethylgruppe og en methylgruppe. Spektret af ethylethanoat står i <a href="../kapitler/a4-11-kobling.html">afsnit A4.11</a>. Forskellen ligger i de kemiske skift:</p>
+<p>Ethyl(ethanoat), CH<sub>3</sub>−CO−O−CH<sub>2</sub>−CH<sub>3</sub>, har samme molekylformel og også en ethylgruppe og en methylgruppe. Spektret af ethyl(ethanoat) står i <a href="../kapitler/a4-11-kobling.html">afsnit A4.11</a>. Forskellen ligger i de kemiske skift:</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 6%">
@@ -1180,12 +1180,12 @@ Figur&nbsp;A4.47: NMR-spektret af et ukendt stof med formlen C<sub>4</sub>H<sub>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">methylpropanoat</td>
+<td style="text-align: left;">methyl(propanoat)</td>
 <td style="text-align: left;">3,67 ppm: CH<sub>3</sub> på oxygen</td>
 <td style="text-align: left;">2,32 ppm: CH<sub>2</sub> ved siden af C=O</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">ethylethanoat</td>
+<td style="text-align: left;">ethyl(ethanoat)</td>
 <td style="text-align: left;">2,04 ppm: CH<sub>3</sub> ved siden af C=O</td>
 <td style="text-align: left;">4,12 ppm: CH<sub>2</sub> på oxygen</td>
 </tr>
@@ -2636,6 +2636,11 @@ document.addEventListener("DOMContentLoaded", function () {
     // Slides til kapitel B8 (22. okt. 2026, B8.5 TLC), fra 17. nov. 2026 hele kapitlet (B8.1 til B8.6).
     "B8": [
       { tekst: "Slides", sti: "slides/kapitel-b8.html", ikon: "slides" }
+    ],
+    // Slides til Tema 6 Fyrværkeri (Niels 1. dec. 2026: slides skal stå på deres sædvanlige sted). Temaet har opgavesiderne
+    // imellem siderne og røres ellers ikke; kun linket kommer på (se lavKapitel).
+    "T6": [
+      { tekst: "Slides", sti: "slides/tema-6.html", ikon: "slides" }
     ]
   };
 
@@ -2658,13 +2663,17 @@ document.addEventListener("DOMContentLoaded", function () {
         if (foersteOpgave < 0) foersteOpgave = i;
       }
     });
-    if (!afsnit.length || !opgaver.length || foersteOpgave < sidsteAfsnit) return;
+    if (!afsnit.length) return;
 
     // Kapitlets nummer og vejen til bogens rod tages fra første afsnit ("../kapitler/1-1-....html").
-    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1", som ikke står i EKSTRA.
+    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1". Temaerne hedder "T6.1".
     var foerste = afsnit[0].getAttribute("href");
-    var nr = (afsnit[0].textContent.trim().match(/^([AB]?\d+)\./) || [])[1];
+    var nr = (afsnit[0].textContent.trim().match(/^([ABT]?\d+)\./) || [])[1];
     var rod = foerste.slice(0, foerste.search(/(kapitler|temaer)\//));
+    if (!opgaver.length || foersteOpgave < sidsteAfsnit) {
+      if (/^T/.test(nr || "")) tilfoejEkstra(ul, nr, rod);
+      return;
+    }
 
     // Fagord, repetition og øvelser: "Fagord til kapitel 1" bliver til "Fagord". De enkelte øvelser tages ud.
     var oevelsesside = null, oevelseAktiv = false, fagordPunkt = null;
@@ -2716,6 +2725,10 @@ document.addEventListener("DOMContentLoaded", function () {
       ul.appendChild(fagordPunkt);
     }
 
+    tilfoejEkstra(ul, nr, rod);
+  }
+
+  function tilfoejEkstra(ul, nr, rod) {
     (EKSTRA[nr] || []).filter(function (e) {
       return e.ikon !== "modulplaner" || MODULPLANER_KLAR.indexOf(nr) >= 0;
     }).forEach(function (e) {

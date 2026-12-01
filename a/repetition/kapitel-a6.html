@@ -1106,6 +1106,7 @@ ul.task-list li input[type="checkbox"] {
 <li>undersøge, om målinger følger Michaelis-Menten-ligningen</li>
 <li>bestemme <em>v</em><sub>max</sub> og <em>K</em><sub>M</sub> med et CAS-værktøj eller med en ret linje</li>
 <li>forklare, hvornår en enzymreaktion er af første orden, og hvornår den er af nulte orden</li>
+<li>afgøre ud fra en graf, hvilken slags inhibitor der hæmmer et enzym</li>
 </ul>
 </div>
 <div class="callout callout-style-default callout-note no-icon callout-titled">
@@ -1126,7 +1127,8 @@ ul.task-list li input[type="checkbox"] {
 <li><em>K</em><sub>M</sub> er den koncentration af substrat, der giver halvdelen af <em>v</em><sub>max</sub>.</li>
 <li>Ved lav [S] er reaktionen af første orden, og ved høj [S] er den af nulte orden.</li>
 <li><em>v</em><sub>max</sub> og <em>K</em><sub>M</sub> bestemmes med et CAS-værktøj eller ud fra en ret linje for 1/<em>v</em> som funktion af 1/[S].</li>
-<li>En kompetitiv inhibitor gør <em>K</em><sub>M</sub> større, og en non-kompetitiv inhibitor gør <em>v</em><sub>max</sub> mindre.</li>
+<li>En kompetitiv inhibitor gør <em>K</em><sub>M</sub> større, og en non-kompetitiv inhibitor gør <em>v</em><sub>max</sub> mindre. En ukompetitiv inhibitor gør begge mindre.</li>
+<li>I et Lineweaver-Burk-plot skærer linjerne med og uden inhibitor hinanden på <em>y</em>-aksen (kompetitiv), på <em>x</em>-aksen (non-kompetitiv) eller slet ikke (ukompetitiv).</li>
 </ul>
 </div>
 </div>
@@ -2567,6 +2569,11 @@ document.addEventListener("DOMContentLoaded", function () {
     // Slides til kapitel B8 (22. okt. 2026, B8.5 TLC), fra 17. nov. 2026 hele kapitlet (B8.1 til B8.6).
     "B8": [
       { tekst: "Slides", sti: "slides/kapitel-b8.html", ikon: "slides" }
+    ],
+    // Slides til Tema 6 Fyrværkeri (Niels 1. dec. 2026: slides skal stå på deres sædvanlige sted). Temaet har opgavesiderne
+    // imellem siderne og røres ellers ikke; kun linket kommer på (se lavKapitel).
+    "T6": [
+      { tekst: "Slides", sti: "slides/tema-6.html", ikon: "slides" }
     ]
   };
 
@@ -2589,13 +2596,17 @@ document.addEventListener("DOMContentLoaded", function () {
         if (foersteOpgave < 0) foersteOpgave = i;
       }
     });
-    if (!afsnit.length || !opgaver.length || foersteOpgave < sidsteAfsnit) return;
+    if (!afsnit.length) return;
 
     // Kapitlets nummer og vejen til bogens rod tages fra første afsnit ("../kapitler/1-1-....html").
-    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1", som ikke står i EKSTRA.
+    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1". Temaerne hedder "T6.1".
     var foerste = afsnit[0].getAttribute("href");
-    var nr = (afsnit[0].textContent.trim().match(/^([AB]?\d+)\./) || [])[1];
+    var nr = (afsnit[0].textContent.trim().match(/^([ABT]?\d+)\./) || [])[1];
     var rod = foerste.slice(0, foerste.search(/(kapitler|temaer)\//));
+    if (!opgaver.length || foersteOpgave < sidsteAfsnit) {
+      if (/^T/.test(nr || "")) tilfoejEkstra(ul, nr, rod);
+      return;
+    }
 
     // Fagord, repetition og øvelser: "Fagord til kapitel 1" bliver til "Fagord". De enkelte øvelser tages ud.
     var oevelsesside = null, oevelseAktiv = false, fagordPunkt = null;
@@ -2647,6 +2658,10 @@ document.addEventListener("DOMContentLoaded", function () {
       ul.appendChild(fagordPunkt);
     }
 
+    tilfoejEkstra(ul, nr, rod);
+  }
+
+  function tilfoejEkstra(ul, nr, rod) {
     (EKSTRA[nr] || []).filter(function (e) {
       return e.ikon !== "modulplaner" || MODULPLANER_KLAR.indexOf(nr) >= 0;
     }).forEach(function (e) {

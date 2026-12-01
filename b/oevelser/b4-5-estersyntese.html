@@ -1602,8 +1602,8 @@ Figur&nbsp;2: Den nederste fase tappes af, tragten udluftes, og esteren vejes.
 </div>
 <ol start="3" type="1">
 <li><p>Se i resultatskemaet, hvor vandfasen lå. Esteren lå <span id="ord-oeverst" class="fagord-anker"><strong>øverst</strong></span> / <span id="ord-nederst" class="fagord-anker"><strong>nederst</strong></span> i skilletragten, så esteren har <span id="ord-stoerre" class="fagord-anker"><strong>større</strong></span> / <span id="ord-mindre" class="fagord-anker"><strong>mindre</strong></span> densitet end vand. Sæt en ring om de rigtige ord. <span class="svar" data-linjer="0"></span></p></li>
-<li><p>Natriumcarbonat omdanner rester af carboxylsyren til syrens baseform. Skriv formlerne for jeres carboxylsyre og dens baseform og for gassen, der dannes. <span class="svar" data-linjer="1"></span></p>
-<p>2 <span class="hul smal" data-cm="3.4"></span> + CO<sub>3</sub><sup>2−</sup> → 2 <span class="hul smal" data-cm="3.4"></span> + H<sub>2</sub>O + <span class="hul smal" data-cm="1.8"></span></p>
+<li><p>Natriumcarbonat omdanner rester af carboxylsyren til syrens baseform. Skriv strukturformlerne for jeres carboxylsyre og dens baseform og molekylformlen for gassen, der dannes. <span class="svar" data-linjer="1"></span></p>
+<p>2 <span class="hul smal" data-cm="4.2" data-hoejde="1.3"></span> + CO<sub>3</sub><sup>2−</sup> → 2 <span class="hul smal" data-cm="4.2" data-hoejde="1.3"></span> + H<sub>2</sub>O + <span class="hul smal" data-cm="1.6"></span></p>
 <p>Baseformen har en ladning og er derfor <span id="ord-mere" class="fagord-anker"><strong>mere</strong></span> / <strong>mindre</strong> opløselig i vand end syren. Sæt en ring om det rigtige, og forklar kort, hvorfor skilletragten skal udluftes.</p></li>
 <li><p>Beregn det teoretiske udbytte. Syren og alkoholen reagerer i forholdet 1 : 1. Udfyld først skemaet. Skriv så esterens molekylformel, og beregn molarmassen og den masse ester, der højst kan dannes. I de store felter skriver du først formlen og så tallene med enheder. <span class="svar" data-linjer="0"></span></p></li>
 </ol>
@@ -3042,6 +3042,11 @@ document.addEventListener("DOMContentLoaded", function () {
     // Slides til kapitel B8 (22. okt. 2026, B8.5 TLC), fra 17. nov. 2026 hele kapitlet (B8.1 til B8.6).
     "B8": [
       { tekst: "Slides", sti: "slides/kapitel-b8.html", ikon: "slides" }
+    ],
+    // Slides til Tema 6 Fyrværkeri (Niels 1. dec. 2026: slides skal stå på deres sædvanlige sted). Temaet har opgavesiderne
+    // imellem siderne og røres ellers ikke; kun linket kommer på (se lavKapitel).
+    "T6": [
+      { tekst: "Slides", sti: "slides/tema-6.html", ikon: "slides" }
     ]
   };
 
@@ -3064,13 +3069,17 @@ document.addEventListener("DOMContentLoaded", function () {
         if (foersteOpgave < 0) foersteOpgave = i;
       }
     });
-    if (!afsnit.length || !opgaver.length || foersteOpgave < sidsteAfsnit) return;
+    if (!afsnit.length) return;
 
     // Kapitlets nummer og vejen til bogens rod tages fra første afsnit ("../kapitler/1-1-....html").
-    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1", som ikke står i EKSTRA.
+    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1". Temaerne hedder "T6.1".
     var foerste = afsnit[0].getAttribute("href");
-    var nr = (afsnit[0].textContent.trim().match(/^([AB]?\d+)\./) || [])[1];
+    var nr = (afsnit[0].textContent.trim().match(/^([ABT]?\d+)\./) || [])[1];
     var rod = foerste.slice(0, foerste.search(/(kapitler|temaer)\//));
+    if (!opgaver.length || foersteOpgave < sidsteAfsnit) {
+      if (/^T/.test(nr || "")) tilfoejEkstra(ul, nr, rod);
+      return;
+    }
 
     // Fagord, repetition og øvelser: "Fagord til kapitel 1" bliver til "Fagord". De enkelte øvelser tages ud.
     var oevelsesside = null, oevelseAktiv = false, fagordPunkt = null;
@@ -3122,6 +3131,10 @@ document.addEventListener("DOMContentLoaded", function () {
       ul.appendChild(fagordPunkt);
     }
 
+    tilfoejEkstra(ul, nr, rod);
+  }
+
+  function tilfoejEkstra(ul, nr, rod) {
     (EKSTRA[nr] || []).filter(function (e) {
       return e.ikon !== "modulplaner" || MODULPLANER_KLAR.indexOf(nr) >= 0;
     }).forEach(function (e) {

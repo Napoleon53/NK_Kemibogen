@@ -1089,7 +1089,7 @@ ul.task-list li input[type="checkbox"] {
 <thead>
 <tr class="header">
 <th style="text-align: left;">Stof</th>
-<th style="text-align: left;">Formel</th>
+<th style="text-align: left;">Strukturformel</th>
 <th style="text-align: left;">Ens grupper</th>
 <th style="text-align: center;">Signaler</th>
 </tr>
@@ -1102,7 +1102,7 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: center;">1</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">methylethanoat</td>
+<td style="text-align: left;">methyl(ethanoat)</td>
 <td style="text-align: left;">CH<sub>3</sub>−CO−O−CH<sub>3</sub></td>
 <td style="text-align: left;">ingen</td>
 <td style="text-align: center;">2</td>
@@ -1157,7 +1157,7 @@ Figur&nbsp;A4.36: NMR-spektret af 2-methoxy-2-methylpropan.
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Eksempel 1: To stoffer med formlen C<sub>2</sub>H<sub>6</sub>O <a href="#eksempel-A4.8.1" class="eks-nr" title="Link til eksemplet">A4.8.1</a>
+<span class="screen-reader-only">Note</span>Eksempel 1: To stoffer med molekylformlen C<sub>2</sub>H<sub>6</sub>O <a href="#eksempel-A4.8.1" class="eks-nr" title="Link til eksemplet">A4.8.1</a>
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -1169,7 +1169,7 @@ Figur&nbsp;A4.36: NMR-spektret af 2-methoxy-2-methylpropan.
 <p><span id="ord-konklusion" class="fagord-anker"><strong>Konklusion</strong></span></p>
 <p>Spektret med ét signal hører til methoxymethan.</p>
 <div class="traen-opgave i-boksen">
-<p><span id="ord-traen-med-en-tilsvarende-opgave" class="fagord-anker"><strong>Træn med en tilsvarende opgave:</strong></span> <a href="../opgaver/a4-8-opgaver.html#A4.8.6">Opgave A4.8.6 Fire stoffer med formlen C<sub>4</sub>H<sub>10</sub>O</a></p>
+<p><span id="ord-traen-med-en-tilsvarende-opgave" class="fagord-anker"><strong>Træn med en tilsvarende opgave:</strong></span> <a href="../opgaver/a4-8-opgaver.html#A4.8.6">Opgave A4.8.6 Fire stoffer med molekylformlen C<sub>4</sub>H<sub>10</sub>O</a></p>
 </div>
 </div>
 </div>
@@ -2543,6 +2543,11 @@ document.addEventListener("DOMContentLoaded", function () {
     // Slides til kapitel B8 (22. okt. 2026, B8.5 TLC), fra 17. nov. 2026 hele kapitlet (B8.1 til B8.6).
     "B8": [
       { tekst: "Slides", sti: "slides/kapitel-b8.html", ikon: "slides" }
+    ],
+    // Slides til Tema 6 Fyrværkeri (Niels 1. dec. 2026: slides skal stå på deres sædvanlige sted). Temaet har opgavesiderne
+    // imellem siderne og røres ellers ikke; kun linket kommer på (se lavKapitel).
+    "T6": [
+      { tekst: "Slides", sti: "slides/tema-6.html", ikon: "slides" }
     ]
   };
 
@@ -2565,13 +2570,17 @@ document.addEventListener("DOMContentLoaded", function () {
         if (foersteOpgave < 0) foersteOpgave = i;
       }
     });
-    if (!afsnit.length || !opgaver.length || foersteOpgave < sidsteAfsnit) return;
+    if (!afsnit.length) return;
 
     // Kapitlets nummer og vejen til bogens rod tages fra første afsnit ("../kapitler/1-1-....html").
-    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1", som ikke står i EKSTRA.
+    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1". Temaerne hedder "T6.1".
     var foerste = afsnit[0].getAttribute("href");
-    var nr = (afsnit[0].textContent.trim().match(/^([AB]?\d+)\./) || [])[1];
+    var nr = (afsnit[0].textContent.trim().match(/^([ABT]?\d+)\./) || [])[1];
     var rod = foerste.slice(0, foerste.search(/(kapitler|temaer)\//));
+    if (!opgaver.length || foersteOpgave < sidsteAfsnit) {
+      if (/^T/.test(nr || "")) tilfoejEkstra(ul, nr, rod);
+      return;
+    }
 
     // Fagord, repetition og øvelser: "Fagord til kapitel 1" bliver til "Fagord". De enkelte øvelser tages ud.
     var oevelsesside = null, oevelseAktiv = false, fagordPunkt = null;
@@ -2623,6 +2632,10 @@ document.addEventListener("DOMContentLoaded", function () {
       ul.appendChild(fagordPunkt);
     }
 
+    tilfoejEkstra(ul, nr, rod);
+  }
+
+  function tilfoejEkstra(ul, nr, rod) {
     (EKSTRA[nr] || []).filter(function (e) {
       return e.ikon !== "modulplaner" || MODULPLANER_KLAR.indexOf(nr) >= 0;
     }).forEach(function (e) {

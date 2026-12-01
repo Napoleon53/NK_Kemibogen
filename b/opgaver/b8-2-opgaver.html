@@ -2353,7 +2353,7 @@ Velegnet til fødevareforløb
 </div>
 <p>C-vitamin er ascorbinsyre, C<sub>6</sub>H<sub>8</sub>O<sub>6</sub>. Ascorbinsyre er en svag syre med p<em>K</em><sub>s</sub> = 4,17. Når ascorbinsyre afgiver en hydron, bliver den til ionen ascorbat. Appelsinjuice har pH 3,7, og blodet har pH 7,4.</p>
 <ol type="a">
-<li>Skriv formlen for ascorbat-ionen.</li>
+<li>Skriv molekylformlen for ascorbat-ionen.</li>
 <li>Er der mest ascorbinsyre eller mest ascorbat i appelsinjuice? Svar, før du regner.</li>
 <li>Beregn forholdet <span class="math inline">\(\dfrac{[\mathrm{B}]}{[\mathrm{S}]}\)</span> for ascorbinsyre i appelsinjuice.</li>
 <li>Hvor mange procent af C-vitaminet i appelsinjuice er på syreform?</li>
@@ -2389,7 +2389,7 @@ Velegnet til fødevareforløb
 </div>
 <div id="callout-32" class="callout-32-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Fra syre til base: Fjern ét H fra formlen for ascorbinsyre, og gør ladningen 1 lavere. I appelsinjuice er pH − p<em>K</em><sub>s</sub> = 3,7 − 4,17 = −0,47. Andelen på syreform er 1 divideret med 1 plus forholdet. Til spørgsmål f: Se tabellen i afsnittet <em>Ladning og opløselighed</em> i afsnit B8.2. Du kan begynde sådan:</p>
+<p>Fra syre til base: Fjern ét H fra molekylformlen for ascorbinsyre, og gør ladningen 1 lavere. I appelsinjuice er pH − p<em>K</em><sub>s</sub> = 3,7 − 4,17 = −0,47. Andelen på syreform er 1 divideret med 1 plus forholdet. Til spørgsmål f: Se tabellen i afsnittet <em>Ladning og opløselighed</em> i afsnit B8.2. Du kan begynde sådan:</p>
 <ul>
 <li>I blodet er C-vitamin en …, og den ladede form af et stof opløses bedst i …</li>
 </ul>
@@ -3696,6 +3696,11 @@ document.addEventListener("DOMContentLoaded", function () {
     // Slides til kapitel B8 (22. okt. 2026, B8.5 TLC), fra 17. nov. 2026 hele kapitlet (B8.1 til B8.6).
     "B8": [
       { tekst: "Slides", sti: "slides/kapitel-b8.html", ikon: "slides" }
+    ],
+    // Slides til Tema 6 Fyrværkeri (Niels 1. dec. 2026: slides skal stå på deres sædvanlige sted). Temaet har opgavesiderne
+    // imellem siderne og røres ellers ikke; kun linket kommer på (se lavKapitel).
+    "T6": [
+      { tekst: "Slides", sti: "slides/tema-6.html", ikon: "slides" }
     ]
   };
 
@@ -3718,13 +3723,17 @@ document.addEventListener("DOMContentLoaded", function () {
         if (foersteOpgave < 0) foersteOpgave = i;
       }
     });
-    if (!afsnit.length || !opgaver.length || foersteOpgave < sidsteAfsnit) return;
+    if (!afsnit.length) return;
 
     // Kapitlets nummer og vejen til bogens rod tages fra første afsnit ("../kapitler/1-1-....html").
-    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1", som ikke står i EKSTRA.
+    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1". Temaerne hedder "T6.1".
     var foerste = afsnit[0].getAttribute("href");
-    var nr = (afsnit[0].textContent.trim().match(/^([AB]?\d+)\./) || [])[1];
+    var nr = (afsnit[0].textContent.trim().match(/^([ABT]?\d+)\./) || [])[1];
     var rod = foerste.slice(0, foerste.search(/(kapitler|temaer)\//));
+    if (!opgaver.length || foersteOpgave < sidsteAfsnit) {
+      if (/^T/.test(nr || "")) tilfoejEkstra(ul, nr, rod);
+      return;
+    }
 
     // Fagord, repetition og øvelser: "Fagord til kapitel 1" bliver til "Fagord". De enkelte øvelser tages ud.
     var oevelsesside = null, oevelseAktiv = false, fagordPunkt = null;
@@ -3776,6 +3785,10 @@ document.addEventListener("DOMContentLoaded", function () {
       ul.appendChild(fagordPunkt);
     }
 
+    tilfoejEkstra(ul, nr, rod);
+  }
+
+  function tilfoejEkstra(ul, nr, rod) {
     (EKSTRA[nr] || []).filter(function (e) {
       return e.ikon !== "modulplaner" || MODULPLANER_KLAR.indexOf(nr) >= 0;
     }).forEach(function (e) {

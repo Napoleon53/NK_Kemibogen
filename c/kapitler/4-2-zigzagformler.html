@@ -1849,7 +1849,7 @@ window.MathJax = {
 <p>En <span class="fagord-peg" data-fagord="alkan">alkan</span> kaldes <span id="ord-uforgrenet" class="fagord-anker"><strong>uforgrenet</strong></span>, når alle carbonatomerne sidder i én lang kæde som i butan. Har kæden en forgrening som i 2-methylpropan, kaldes <span class="fagord-peg" data-fagord="alkan">alkanen</span> <span id="ord-forgrenet" class="fagord-anker"><strong>forgrenet</strong></span>.</p>
 <p><a href="../figurer/isomerer-c4.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="../figurer/isomerer-c4.svg" id="mol-isomerer-c4" class="img-fluid" alt="Butan og 2-methylpropan har samme molekylformel, men forskellig strukturformel, fordi 2-methylpropan er forgrenet."></a></p>
 <p><span id="ord-isomerer" class="fagord-anker"><strong>Isomerer</strong></span> er stoffer med samme <span class="fagord-peg" data-fagord="molekylformel">molekylformel</span>, men forskellig strukturformel. Både stregformler og zigzagformler er strukturformler, fordi de viser, hvordan atomerne er bundet sammen. Butan og 2-methylpropan er <span class="fagord-peg" data-fagord="isomerer">isomerer</span> og dermed to forskellige stoffer med hver sit kogepunkt. Butan koger ved −1 °C og 2-methylpropan ved −12 °C.</p>
-<p>Antallet af <span class="fagord-peg" data-fagord="isomerer">isomerer</span> vokser hurtigt med antallet af carbonatomer. Der er tre <span class="fagord-peg" data-fagord="isomerer">isomerer</span> med formlen C<sub>5</sub>H<sub>12</sub> og hele 75 med formlen C<sub>10</sub>H<sub>22</sub>.</p>
+<p>Antallet af <span class="fagord-peg" data-fagord="isomerer">isomerer</span> vokser hurtigt med antallet af carbonatomer. Der er tre <span class="fagord-peg" data-fagord="isomerer">isomerer</span> med molekylformlen C<sub>5</sub>H<sub>12</sub> og hele 75 med molekylformlen C<sub>10</sub>H<sub>22</sub>.</p>
 <p><a href="../figurer/isomerer-c5.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-4"><img src="../figurer/isomerer-c5.svg" id="mol-isomerer-c5" class="img-fluid" alt="De tre isomerer med molekylformlen C5H12. Jo flere forgreninger molekylet har, jo lavere er kogepunktet."></a></p>
 <p>Jo mere <span class="fagord-peg" data-fagord="forgrenet">forgrenet</span> en <span class="fagord-peg" data-fagord="isomerer">isomer</span> af C<sub>5</sub>H<sub>12</sub> er, jo lavere er kogepunktet.</p>
 <div class="callout callout-style-default callout-important callout-titled" title="Drejet eller spejlvendt er samme stof">
@@ -1877,7 +1877,7 @@ window.MathJax = {
 <tr class="header">
 <th style="text-align: left;"><span class="fagord-peg" data-fagord="sidegruppe">Sidegruppe</span></th>
 <th style="text-align: center;">Antal carbonatomer</th>
-<th style="text-align: left;">Formel</th>
+<th style="text-align: left;">Strukturformel</th>
 </tr>
 </thead>
 <tbody>
@@ -3450,6 +3450,11 @@ document.addEventListener("DOMContentLoaded", function () {
     // Slides til kapitel B8 (22. okt. 2026, B8.5 TLC), fra 17. nov. 2026 hele kapitlet (B8.1 til B8.6).
     "B8": [
       { tekst: "Slides", sti: "slides/kapitel-b8.html", ikon: "slides" }
+    ],
+    // Slides til Tema 6 Fyrværkeri (Niels 1. dec. 2026: slides skal stå på deres sædvanlige sted). Temaet har opgavesiderne
+    // imellem siderne og røres ellers ikke; kun linket kommer på (se lavKapitel).
+    "T6": [
+      { tekst: "Slides", sti: "slides/tema-6.html", ikon: "slides" }
     ]
   };
 
@@ -3472,13 +3477,17 @@ document.addEventListener("DOMContentLoaded", function () {
         if (foersteOpgave < 0) foersteOpgave = i;
       }
     });
-    if (!afsnit.length || !opgaver.length || foersteOpgave < sidsteAfsnit) return;
+    if (!afsnit.length) return;
 
     // Kapitlets nummer og vejen til bogens rod tages fra første afsnit ("../kapitler/1-1-....html").
-    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1", som ikke står i EKSTRA.
+    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1". Temaerne hedder "T6.1".
     var foerste = afsnit[0].getAttribute("href");
-    var nr = (afsnit[0].textContent.trim().match(/^([AB]?\d+)\./) || [])[1];
+    var nr = (afsnit[0].textContent.trim().match(/^([ABT]?\d+)\./) || [])[1];
     var rod = foerste.slice(0, foerste.search(/(kapitler|temaer)\//));
+    if (!opgaver.length || foersteOpgave < sidsteAfsnit) {
+      if (/^T/.test(nr || "")) tilfoejEkstra(ul, nr, rod);
+      return;
+    }
 
     // Fagord, repetition og øvelser: "Fagord til kapitel 1" bliver til "Fagord". De enkelte øvelser tages ud.
     var oevelsesside = null, oevelseAktiv = false, fagordPunkt = null;
@@ -3530,6 +3539,10 @@ document.addEventListener("DOMContentLoaded", function () {
       ul.appendChild(fagordPunkt);
     }
 
+    tilfoejEkstra(ul, nr, rod);
+  }
+
+  function tilfoejEkstra(ul, nr, rod) {
     (EKSTRA[nr] || []).filter(function (e) {
       return e.ikon !== "modulplaner" || MODULPLANER_KLAR.indexOf(nr) >= 0;
     }).forEach(function (e) {

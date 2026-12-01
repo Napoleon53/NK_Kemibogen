@@ -1602,7 +1602,7 @@ window.Quarto = {
 </section>
 <section id="B4.1.3" class="level2">
 <h2 class="anchored" data-anchor-id="B4.1.3">Opgave B4.1.3: Addition til ethen</h2>
-<p>Ethen, CH<sub>2</sub>=CH<sub>2</sub>, kan addere fire forskellige stoffer. Skriv formlen og navnet på det stof, der dannes, og sæt kryds, hvis additionen kræver en katalysator.</p>
+<p>Ethen, CH<sub>2</sub>=CH<sub>2</sub>, kan addere fire forskellige stoffer. Skriv strukturformlen og navnet på det stof, der dannes, og sæt kryds, hvis additionen kræver en katalysator.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -1613,7 +1613,7 @@ window.Quarto = {
 <thead>
 <tr class="header">
 <th style="text-align: left;">Ethen adderer</th>
-<th style="text-align: left;">Produktets formel</th>
+<th style="text-align: left;">Produktets strukturformel</th>
 <th style="text-align: left;">Produktets navn</th>
 <th style="text-align: center;">Kræver en katalysator</th>
 </tr>
@@ -1699,7 +1699,7 @@ window.Quarto = {
 <thead>
 <tr class="header">
 <th style="text-align: left;">Ethen adderer</th>
-<th style="text-align: left;">Produktets formel</th>
+<th style="text-align: left;">Produktets strukturformel</th>
 <th style="text-align: left;">Produktets navn</th>
 <th style="text-align: center;">Kræver en katalysator</th>
 </tr>
@@ -2279,8 +2279,7 @@ Ekstraopgave · udfordring
 <ol type="a">
 <li>Skriv reaktionsskemaet med zigzagformler for eliminationen af vand fra propan-1-ol. Hvad hedder den alken, der dannes?</li>
 <li>Hvad skal der til, for at der kan fjernes vand fra en alkohol i en elimination?</li>
-<li>Skriv reaktionsskemaet med zigzagformler for eliminationen af hydrogenbromid fra 2-brompropan.</li>
-<li>Ved elimination af vand fra butan-2-ol kan der dannes to forskellige alkener. Tegn dem som zigzagformler, og skriv navnene.</li>
+<li>Skriv reaktionsskemaet med zigzagformler for eliminationen af HBr fra 2-brompropan.</li>
 <li>Hvilken reaktion er den modsatte af eliminationen i spørgsmål a?</li>
 </ol>
 <div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
@@ -2311,7 +2310,7 @@ Ekstraopgave · udfordring
 </div>
 <div id="callout-32" class="callout-32-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>OH-gruppen eller halogenatomet bliver fjernet sammen med et hydrogenatom fra nabocarbonatomet. Mellem de to carbonatomer dannes der en dobbeltbinding. I butan-2-ol sidder OH-gruppen på carbonatom nummer 2. Det har to nabocarbonatomer, nummer 1 og nummer 3, og hydrogenatomet kan komme fra begge.</p>
+<p>OH-gruppen eller halogenatomet bliver fjernet sammen med et hydrogenatom fra nabocarbonatomet. Mellem de to carbonatomer dannes der en dobbeltbinding.</p>
 </div>
 </div>
 </div>
@@ -2334,11 +2333,7 @@ Ekstraopgave · udfordring
 <ol start="2" type="a">
 <li><p>Varme og en katalysator, fx koncentreret svovlsyre.</p></li>
 <li><p>Reaktionsskemaet står i tegningen under spørgsmål a. Bromatomet og et hydrogenatom fra nabocarbonatomet bliver til HBr, og der dannes propen.</p></li>
-<li><p>Kommer hydrogenatomet fra carbonatom nummer 1, dannes but-1-en. Kommer det fra carbonatom nummer 3, dannes but-2-en.</p></li>
-</ol>
-<p><a href="../figurer/b4-opg-1-elimination-facit.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-10"><img src="../figurer/b4-opg-1-elimination-facit.svg" id="mol-b4-opg-1-elimination-facit" class="img-fluid" alt="Elimination af vand fra butan-2-ol kan give to forskellige alkener."></a></p>
-<ol start="5" type="a">
-<li>En addition af vand til propen. Addition og elimination er hinandens modsætninger.</li>
+<li><p>En addition af vand til propen. Addition og elimination er hinandens modsætninger.</p></li>
 </ol>
 </div>
 </div>
@@ -3608,6 +3603,11 @@ document.addEventListener("DOMContentLoaded", function () {
     // Slides til kapitel B8 (22. okt. 2026, B8.5 TLC), fra 17. nov. 2026 hele kapitlet (B8.1 til B8.6).
     "B8": [
       { tekst: "Slides", sti: "slides/kapitel-b8.html", ikon: "slides" }
+    ],
+    // Slides til Tema 6 Fyrværkeri (Niels 1. dec. 2026: slides skal stå på deres sædvanlige sted). Temaet har opgavesiderne
+    // imellem siderne og røres ellers ikke; kun linket kommer på (se lavKapitel).
+    "T6": [
+      { tekst: "Slides", sti: "slides/tema-6.html", ikon: "slides" }
     ]
   };
 
@@ -3630,13 +3630,17 @@ document.addEventListener("DOMContentLoaded", function () {
         if (foersteOpgave < 0) foersteOpgave = i;
       }
     });
-    if (!afsnit.length || !opgaver.length || foersteOpgave < sidsteAfsnit) return;
+    if (!afsnit.length) return;
 
     // Kapitlets nummer og vejen til bogens rod tages fra første afsnit ("../kapitler/1-1-....html").
-    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1", som ikke står i EKSTRA.
+    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1". Temaerne hedder "T6.1".
     var foerste = afsnit[0].getAttribute("href");
-    var nr = (afsnit[0].textContent.trim().match(/^([AB]?\d+)\./) || [])[1];
+    var nr = (afsnit[0].textContent.trim().match(/^([ABT]?\d+)\./) || [])[1];
     var rod = foerste.slice(0, foerste.search(/(kapitler|temaer)\//));
+    if (!opgaver.length || foersteOpgave < sidsteAfsnit) {
+      if (/^T/.test(nr || "")) tilfoejEkstra(ul, nr, rod);
+      return;
+    }
 
     // Fagord, repetition og øvelser: "Fagord til kapitel 1" bliver til "Fagord". De enkelte øvelser tages ud.
     var oevelsesside = null, oevelseAktiv = false, fagordPunkt = null;
@@ -3688,6 +3692,10 @@ document.addEventListener("DOMContentLoaded", function () {
       ul.appendChild(fagordPunkt);
     }
 
+    tilfoejEkstra(ul, nr, rod);
+  }
+
+  function tilfoejEkstra(ul, nr, rod) {
     (EKSTRA[nr] || []).filter(function (e) {
       return e.ikon !== "modulplaner" || MODULPLANER_KLAR.indexOf(nr) >= 0;
     }).forEach(function (e) {

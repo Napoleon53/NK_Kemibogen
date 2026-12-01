@@ -2093,14 +2093,14 @@ Velegnet til fødevareforløb
 <div class="forloebsmaerke ekstra traening" title="Mere træning i det samme. Opgaven er ikke med i kompendiet">
 Ekstraopgave · mere træning
 </div>
-<p>Frugtaromaen ethylethanoat dannes af eddikesyre og ethanol:</p>
+<p>Frugtaromaen ethyl(ethanoat) dannes af eddikesyre og ethanol:</p>
 <div class="reaktion">
 <p>CH<sub>3</sub>COOH(l) + C<sub>2</sub>H<sub>5</sub>OH(l) ⇌ C<sub>4</sub>H<sub>8</sub>O<sub>2</sub>(l) + H<sub>2</sub>O(l)</p>
 </div>
 <p>Ligevægtskonstanten er 4,0 ved 25 °C, og vand skal med i reaktionsbrøken, som du lærte i <a href="../kapitler/b2-2-faste-stoffer-og-vaesker.html">afsnit B2.2</a>. Fra start er [CH<sub>3</sub>COOH] = 1,00 M og [C<sub>2</sub>H<sub>5</sub>OH] = 1,00 M.</p>
 <ol type="a">
 <li>Lav skemaet, og opstil ligningen.</li>
-<li>Beregn koncentrationen af ethylethanoat ved ligevægt.</li>
+<li>Beregn koncentrationen af ethyl(ethanoat) ved ligevægt.</li>
 <li>Hvor mange procent af eddikesyren er blevet omdannet?</li>
 </ol>
 <div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
@@ -2490,7 +2490,7 @@ Y = \frac{2 \cdot 0{,}400\ \mathrm{M}}{2 \cdot 0{,}200\ \mathrm{M}} = 2{,}0
 <div class="forloebsmaerke lang">
 Lang opgave
 </div>
-<p>Myresyre har fået sit navn efter myrerne. Når en skovmyre bliver angrebet, sprøjter den en opløsning af myresyre mod angriberen. Nogle fugle sætter sig endda på en myretue og lader myrerne sprøjte myresyre ud i fjerene, sandsynligvis for at slippe af med lus og mider. Biavlere bruger på samme måde myresyre mod mider i bistaderne. Myresyre hedder systematisk methansyre og har formlen HCOOH. Ved 25 °C er ligevægtskonstanten for myresyres reaktion med vand <em>K</em> = 1,8 · 10<sup>−4</sup> M.</p>
+<p>Myresyre har fået sit navn efter myrerne. Når en skovmyre bliver angrebet, sprøjter den en opløsning af myresyre mod angriberen. Nogle fugle sætter sig endda på en myretue og lader myrerne sprøjte myresyre ud i fjerene, sandsynligvis for at slippe af med lus og mider. Biavlere bruger på samme måde myresyre mod mider i bistaderne. Myresyre hedder systematisk methansyre og har strukturformlen HCOOH. Ved 25 °C er ligevægtskonstanten for myresyres reaktion med vand <em>K</em> = 1,8 · 10<sup>−4</sup> M.</p>
 <ol type="a">
 <li>Myresyre er en syre. Opskriv reaktionsskemaet for myresyres reaktion med vand, og angiv de to korresponderende syre/base-par.</li>
 <li>Biavlerens opløsning indeholder 60,0 % myresyre (masseprocent), og 1,00 L af opløsningen vejer 1,14 kg. Beregn den formelle koncentration af myresyre i opløsningen.</li>
@@ -4425,6 +4425,11 @@ document.addEventListener("DOMContentLoaded", function () {
     // Slides til kapitel B8 (22. okt. 2026, B8.5 TLC), fra 17. nov. 2026 hele kapitlet (B8.1 til B8.6).
     "B8": [
       { tekst: "Slides", sti: "slides/kapitel-b8.html", ikon: "slides" }
+    ],
+    // Slides til Tema 6 Fyrværkeri (Niels 1. dec. 2026: slides skal stå på deres sædvanlige sted). Temaet har opgavesiderne
+    // imellem siderne og røres ellers ikke; kun linket kommer på (se lavKapitel).
+    "T6": [
+      { tekst: "Slides", sti: "slides/tema-6.html", ikon: "slides" }
     ]
   };
 
@@ -4447,13 +4452,17 @@ document.addEventListener("DOMContentLoaded", function () {
         if (foersteOpgave < 0) foersteOpgave = i;
       }
     });
-    if (!afsnit.length || !opgaver.length || foersteOpgave < sidsteAfsnit) return;
+    if (!afsnit.length) return;
 
     // Kapitlets nummer og vejen til bogens rod tages fra første afsnit ("../kapitler/1-1-....html").
-    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1", som ikke står i EKSTRA.
+    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1". Temaerne hedder "T6.1".
     var foerste = afsnit[0].getAttribute("href");
-    var nr = (afsnit[0].textContent.trim().match(/^([AB]?\d+)\./) || [])[1];
+    var nr = (afsnit[0].textContent.trim().match(/^([ABT]?\d+)\./) || [])[1];
     var rod = foerste.slice(0, foerste.search(/(kapitler|temaer)\//));
+    if (!opgaver.length || foersteOpgave < sidsteAfsnit) {
+      if (/^T/.test(nr || "")) tilfoejEkstra(ul, nr, rod);
+      return;
+    }
 
     // Fagord, repetition og øvelser: "Fagord til kapitel 1" bliver til "Fagord". De enkelte øvelser tages ud.
     var oevelsesside = null, oevelseAktiv = false, fagordPunkt = null;
@@ -4505,6 +4514,10 @@ document.addEventListener("DOMContentLoaded", function () {
       ul.appendChild(fagordPunkt);
     }
 
+    tilfoejEkstra(ul, nr, rod);
+  }
+
+  function tilfoejEkstra(ul, nr, rod) {
     (EKSTRA[nr] || []).filter(function (e) {
       return e.ikon !== "modulplaner" || MODULPLANER_KLAR.indexOf(nr) >= 0;
     }).forEach(function (e) {

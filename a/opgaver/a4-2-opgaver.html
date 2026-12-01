@@ -1458,7 +1458,7 @@ Figur&nbsp;1: Hybridorbitalerne på tre carbonatomer, som er mærket A, B og C.
 <thead>
 <tr class="header">
 <th style="text-align: left;">Stof</th>
-<th style="text-align: left;">Formel</th>
+<th style="text-align: left;">Strukturformel</th>
 </tr>
 </thead>
 <tbody>
@@ -1610,7 +1610,7 @@ Figur&nbsp;1: Hybridorbitalerne på tre carbonatomer, som er mærket A, B og C.
 <thead>
 <tr class="header">
 <th style="text-align: left;">Stof</th>
-<th style="text-align: left;">Formel</th>
+<th style="text-align: left;">Strukturformel</th>
 </tr>
 </thead>
 <tbody>
@@ -1631,7 +1631,7 @@ Figur&nbsp;1: Hybridorbitalerne på tre carbonatomer, som er mærket A, B og C.
 <td style="text-align: left;">HC≡C−CH<sub>2</sub>−CH<sub>3</sub></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">methylmethanoat</td>
+<td style="text-align: left;">methyl(methanoat)</td>
 <td style="text-align: left;">H−CO−O−CH<sub>3</sub></td>
 </tr>
 </tbody>
@@ -1670,7 +1670,7 @@ Figur&nbsp;1: Hybridorbitalerne på tre carbonatomer, som er mærket A, B og C.
 <div id="callout-17" class="callout-17-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>4 naboer giver sp<sup>3</sup> og 109,5°. 3 naboer giver sp<sup>2</sup> og 120°. 2 naboer giver sp og 180°.</p>
-<p>I methylmethanoat er carbonatom 1 bundet til ét hydrogenatom og to oxygenatomer. Carbonatom 2 i methylmethanoat er bundet til ét oxygenatom og tre hydrogenatomer.</p>
+<p>I methyl(methanoat) er carbonatom 1 bundet til ét hydrogenatom og to oxygenatomer. Carbonatom 2 i methyl(methanoat) er bundet til ét oxygenatom og tre hydrogenatomer.</p>
 <p>Tre atomer ligger på en ret linje, når vinklen omkring det midterste atom er 180°.</p>
 </div>
 </div>
@@ -1793,14 +1793,14 @@ Figur&nbsp;1: Hybridorbitalerne på tre carbonatomer, som er mærket A, B og C.
 <td style="text-align: center;">sp<sup>3</sup></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">methylmethanoat</td>
+<td style="text-align: left;">methyl(methanoat)</td>
 <td style="text-align: center;">1</td>
 <td style="text-align: left;">1 hydrogenatom og 2 oxygenatomer</td>
 <td style="text-align: center;">3</td>
 <td style="text-align: center;">sp<sup>2</sup></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">methylmethanoat</td>
+<td style="text-align: left;">methyl(methanoat)</td>
 <td style="text-align: center;">2</td>
 <td style="text-align: left;">1 oxygenatom og 3 hydrogenatomer</td>
 <td style="text-align: center;">4</td>
@@ -2002,7 +2002,7 @@ Figur&nbsp;1: Hybridorbitalerne på tre carbonatomer, som er mærket A, B og C.
 <thead>
 <tr class="header">
 <th style="text-align: left;">Stof</th>
-<th style="text-align: left;">Formel</th>
+<th style="text-align: left;">Strukturformel</th>
 </tr>
 </thead>
 <tbody>
@@ -3784,6 +3784,11 @@ document.addEventListener("DOMContentLoaded", function () {
     // Slides til kapitel B8 (22. okt. 2026, B8.5 TLC), fra 17. nov. 2026 hele kapitlet (B8.1 til B8.6).
     "B8": [
       { tekst: "Slides", sti: "slides/kapitel-b8.html", ikon: "slides" }
+    ],
+    // Slides til Tema 6 Fyrværkeri (Niels 1. dec. 2026: slides skal stå på deres sædvanlige sted). Temaet har opgavesiderne
+    // imellem siderne og røres ellers ikke; kun linket kommer på (se lavKapitel).
+    "T6": [
+      { tekst: "Slides", sti: "slides/tema-6.html", ikon: "slides" }
     ]
   };
 
@@ -3806,13 +3811,17 @@ document.addEventListener("DOMContentLoaded", function () {
         if (foersteOpgave < 0) foersteOpgave = i;
       }
     });
-    if (!afsnit.length || !opgaver.length || foersteOpgave < sidsteAfsnit) return;
+    if (!afsnit.length) return;
 
     // Kapitlets nummer og vejen til bogens rod tages fra første afsnit ("../kapitler/1-1-....html").
-    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1", som ikke står i EKSTRA.
+    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1". Temaerne hedder "T6.1".
     var foerste = afsnit[0].getAttribute("href");
-    var nr = (afsnit[0].textContent.trim().match(/^([AB]?\d+)\./) || [])[1];
+    var nr = (afsnit[0].textContent.trim().match(/^([ABT]?\d+)\./) || [])[1];
     var rod = foerste.slice(0, foerste.search(/(kapitler|temaer)\//));
+    if (!opgaver.length || foersteOpgave < sidsteAfsnit) {
+      if (/^T/.test(nr || "")) tilfoejEkstra(ul, nr, rod);
+      return;
+    }
 
     // Fagord, repetition og øvelser: "Fagord til kapitel 1" bliver til "Fagord". De enkelte øvelser tages ud.
     var oevelsesside = null, oevelseAktiv = false, fagordPunkt = null;
@@ -3864,6 +3873,10 @@ document.addEventListener("DOMContentLoaded", function () {
       ul.appendChild(fagordPunkt);
     }
 
+    tilfoejEkstra(ul, nr, rod);
+  }
+
+  function tilfoejEkstra(ul, nr, rod) {
     (EKSTRA[nr] || []).filter(function (e) {
       return e.ikon !== "modulplaner" || MODULPLANER_KLAR.indexOf(nr) >= 0;
     }).forEach(function (e) {

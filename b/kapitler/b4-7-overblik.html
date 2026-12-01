@@ -1463,7 +1463,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td style="text-align: left;">Ester</td>
-<td style="text-align: center;"><img src="../figurer/b4-stofklasse-ester.svg" class="img-fluid" alt="Zigzagformel for methylethanoat"></td>
+<td style="text-align: center;"><img src="../figurer/b4-stofklasse-ester.svg" class="img-fluid" alt="Zigzagformel for methyl(ethanoat)"></td>
 <td style="text-align: left;">estergruppe, R−COO−R′</td>
 <td style="text-align: left;"><em>-oat</em></td>
 <td style="text-align: left;">dipol-dipolbindinger</td>
@@ -1583,12 +1583,12 @@ Figur&nbsp;B4.6: Sådan kan stofklasserne omdannes til hinanden. Farven på pile
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Eksempel 1: Fra ethen til ethylethanoat <a href="#eksempel-B4.7.1" class="eks-nr" title="Link til eksemplet">B4.7.1</a>
+<span class="screen-reader-only">Note</span>Eksempel 1: Fra ethen til ethyl(ethanoat) <a href="#eksempel-B4.7.1" class="eks-nr" title="Link til eksemplet">B4.7.1</a>
 </div>
 </div>
 <div class="callout-body-container callout-body">
 <div class="opgavetekst">
-<p>Ethen fremstilles af råolie. Ethylethanoat er et opløsningsmiddel, som bruges i lim og neglelak. Hvordan kan man fremstille ethylethanoat ud fra ethen?</p>
+<p>Ethen fremstilles af råolie. Ethyl(ethanoat) er et opløsningsmiddel, som bruges i lim og neglelak. Hvordan kan man fremstille ethyl(ethanoat) ud fra ethen?</p>
 </div>
 <div class="opbyg">
 <div class="opbyg-tekster">
@@ -1613,7 +1613,7 @@ Figur&nbsp;B4.6: Sådan kan stofklasserne omdannes til hinanden. Farven på pile
 <div class="trin tavle-del" data-fra="1">
 <p><span class="tavle-navn">Plan:</span> <span class="tavle-goer">Begynd med produktet, og følg pilene på kortet baglæns, indtil du når ethen.</span></p>
 <p>Hvert skridt baglæns bliver et trin i syntesen.</p>
-<p>Ethylethanoat er en ester af ethansyre og ethanol. Ethansyre dannes ved oxidation af ethanol, og ethanol dannes ved addition af vand til ethen. Syntesen har derfor tre trin.</p>
+<p>Ethyl(ethanoat) er en ester af ethansyre og ethanol. Ethansyre dannes ved oxidation af ethanol, og ethanol dannes ved addition af vand til ethen. Syntesen har derfor tre trin.</p>
 </div>
 </div>
 <div class="tavle-kolonne">
@@ -1636,8 +1636,8 @@ Figur&nbsp;B4.6: Sådan kan stofklasserne omdannes til hinanden. Farven på pile
 <p>Ethanol er en primær alkohol, så den oxideres først til ethanal og derefter til ethansyre.</p>
 </div>
 <div class="trin tavle-del" data-fra="4">
-<p><span class="tavle-nr">3</span> <span class="tavle-navn">Kondensation:</span> <span class="tavle-goer">Lad ethansyren kondensere med resten af ethanolen, så der dannes ethylethanoat og vand.</span></p>
-<p><a href="../figurer/b4-syntese-ethylethanoat-3.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-4"><img src="../figurer/b4-syntese-ethylethanoat-3.svg" class="img-fluid" alt="Trin 3. Ethansyre og ethanol bliver til ethylethanoat og vand i en ligevægt. Over pilen står H2SO4, og under står varme. Den del af esteren, der kommer fra syren, er grøn, og den del, der kommer fra alkoholen, er orange."></a></p>
+<p><span class="tavle-nr">3</span> <span class="tavle-navn">Kondensation:</span> <span class="tavle-goer">Lad ethansyren kondensere med resten af ethanolen, så der dannes ethyl(ethanoat) og vand.</span></p>
+<p><a href="../figurer/b4-syntese-ethylethanoat-3.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-4"><img src="../figurer/b4-syntese-ethylethanoat-3.svg" class="img-fluid" alt="Trin 3. Ethansyre og ethanol bliver til ethyl(ethanoat) og vand i en ligevægt. Over pilen står H2SO4, og under står varme. Den del af esteren, der kommer fra syren, er grøn, og den del, der kommer fra alkoholen, er orange."></a></p>
 <p>Opvarm blandingen, og brug koncentreret svovlsyre som katalysator.</p>
 </div>
 </div>
@@ -3076,6 +3076,11 @@ document.addEventListener("DOMContentLoaded", function () {
     // Slides til kapitel B8 (22. okt. 2026, B8.5 TLC), fra 17. nov. 2026 hele kapitlet (B8.1 til B8.6).
     "B8": [
       { tekst: "Slides", sti: "slides/kapitel-b8.html", ikon: "slides" }
+    ],
+    // Slides til Tema 6 Fyrværkeri (Niels 1. dec. 2026: slides skal stå på deres sædvanlige sted). Temaet har opgavesiderne
+    // imellem siderne og røres ellers ikke; kun linket kommer på (se lavKapitel).
+    "T6": [
+      { tekst: "Slides", sti: "slides/tema-6.html", ikon: "slides" }
     ]
   };
 
@@ -3098,13 +3103,17 @@ document.addEventListener("DOMContentLoaded", function () {
         if (foersteOpgave < 0) foersteOpgave = i;
       }
     });
-    if (!afsnit.length || !opgaver.length || foersteOpgave < sidsteAfsnit) return;
+    if (!afsnit.length) return;
 
     // Kapitlets nummer og vejen til bogens rod tages fra første afsnit ("../kapitler/1-1-....html").
-    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1", som ikke står i EKSTRA.
+    // I B- og A-bogen hedder afsnittene "B1.1" og "A1.1"; dér er nummeret "B1" og "A1". Temaerne hedder "T6.1".
     var foerste = afsnit[0].getAttribute("href");
-    var nr = (afsnit[0].textContent.trim().match(/^([AB]?\d+)\./) || [])[1];
+    var nr = (afsnit[0].textContent.trim().match(/^([ABT]?\d+)\./) || [])[1];
     var rod = foerste.slice(0, foerste.search(/(kapitler|temaer)\//));
+    if (!opgaver.length || foersteOpgave < sidsteAfsnit) {
+      if (/^T/.test(nr || "")) tilfoejEkstra(ul, nr, rod);
+      return;
+    }
 
     // Fagord, repetition og øvelser: "Fagord til kapitel 1" bliver til "Fagord". De enkelte øvelser tages ud.
     var oevelsesside = null, oevelseAktiv = false, fagordPunkt = null;
@@ -3156,6 +3165,10 @@ document.addEventListener("DOMContentLoaded", function () {
       ul.appendChild(fagordPunkt);
     }
 
+    tilfoejEkstra(ul, nr, rod);
+  }
+
+  function tilfoejEkstra(ul, nr, rod) {
     (EKSTRA[nr] || []).filter(function (e) {
       return e.ikon !== "modulplaner" || MODULPLANER_KLAR.indexOf(nr) >= 0;
     }).forEach(function (e) {
