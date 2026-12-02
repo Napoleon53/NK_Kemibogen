@@ -119,7 +119,9 @@ h2.afl { font-size: 1.3rem; }
 sup .brok, sub .brok { font-size: .9em; }
 .brok.felt > span { padding: 3px .2em; }
 .tekst.ind, .regn, textarea.svar, .ark .skemaboks, .ring { margin-left: 1.6em; }
-.regn { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 6px; margin-bottom: 10px; }
+.regn { display: flex; flex-wrap: wrap; align-items: center; gap: 22px 6px; margin-top: 6px; margin-bottom: 26px; }
+.fb { position: relative; display: inline-block; }
+.fb > small { position: absolute; left: 0; right: 0; top: 100%; margin-top: 2px; text-align: center; font-size: .75rem; line-height: 1.2; color: var(--daempet); white-space: nowrap; pointer-events: none; }
 .rt { white-space: nowrap; }
 input.svar, textarea.svar { font: inherit; color: var(--blaek); background: var(--felt); border: 1px solid var(--streg); border-radius: 6px; padding: 6px 8px; }
 input.svar:focus, textarea.svar:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
