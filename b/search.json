@@ -955,7 +955,7 @@
     "href": "fagord/kapitel-b1.html#b1.2-koncentration-og-sammenstød",
     "title": "Fagord til kapitel B1",
     "section": "B1.2 Koncentration og sammenstød",
-    "text": "B1.2 Koncentration og sammenstød\n\n\n\nFagord\nForklaring\n\n\n\n\nhastighedsudtryk\nFormel, der angiver v som funktion af koncentrationerne. Eksponenterne i formlen kan kun findes ved forsøg.\n\n\nhastighedskonstant\nTallet k i formlen for v. Det er fast for den enkelte reaktion ved en bestemt temperatur.\n\n\neksponent\nTal, som en koncentration er opløftet til i formlen for v. Tallet findes ved forsøg og er som regel 0, 1 eller 2.",
+    "text": "B1.2 Koncentration og sammenstød\n\n\n\nFagord\nForklaring\n\n\n\n\nhastighedsudtryk\nFormel, der angiver v som funktion af koncentrationerne. Eksponenterne i formlen kan kun findes ved forsøg.\n\n\nhastighedskonstant\nTallet k i formlen for v. Det er fast for den enkelte reaktion ved en bestemt temperatur.",
     "crumbs": [
       "Kapitel B1: Reaktionshastighed",
       "Fagord til kapitel B1"
@@ -966,7 +966,7 @@
     "href": "fagord/kapitel-b1.html#b1.3-aktiveringsenergi-og-temperatur",
     "title": "Fagord til kapitel B1",
     "section": "B1.3 Aktiveringsenergi og temperatur",
-    "text": "B1.3 Aktiveringsenergi og temperatur\n\n\n\nFagord\nForklaring\n\n\n\n\nenergiprofil\nGraf over stoffernes energi som funktion af, hvor langt reaktionen er nået. Vejen fra reaktanter til produkter går over en bakke.\n\n\ndet aktiverede kompleks\nTilstanden på toppen af bakken i en energiprofil. De gamle bindinger er ved at blive brudt, og de nye er ved at blive dannet.\n\n\naktiveringsenergi\nEnergiforskellen mellem reaktanterne og toppen af energiprofilen. Molekylerne skal støde sammen med mindst denne energi for at reagere. Symbolet er Ea, og enheden er kJ/mol.\n\n\nexoterm\nSiges om en reaktion, der afgiver energi til omgivelserne, som regel som varme. Produkterne ligger lavere end reaktanterne på energiprofilen.\n\n\nendoterm\nSiges om en reaktion, der optager energi fra omgivelserne, for eksempel fotosyntesen. Produkterne ligger højere end reaktanterne på energiprofilen.\n\n\ntemperatur\nMål for, hvor meget bevægelsesenergi molekylerne har i gennemsnit. Jo højere den er, jo hurtigere bevæger molekylerne sig i gennemsnit.",
+    "text": "B1.3 Aktiveringsenergi og temperatur\n\n\n\nFagord\nForklaring\n\n\n\n\nenergiprofil\nGraf over stoffernes energi som funktion af, hvor langt reaktionen er nået. Vejen fra reaktanter til produkter går over en bakke.\n\n\ndet aktiverede kompleks\nTilstanden på toppen af bakken i en energiprofil. De gamle bindinger er ved at blive brudt, og de nye er ved at blive dannet.\n\n\naktiveringsenergi\nEnergiforskellen mellem reaktanterne og toppen af energiprofilen. Molekylerne skal støde sammen med mindst denne energi for at reagere. Symbolet er Ea, og enheden er kJ/mol.\n\n\nexoterm\nSiges om en reaktion, der afgiver energi til omgivelserne, som regel som varme. Produkterne ligger lavere end reaktanterne på energiprofilen.\n\n\nendoterm\nSiges om en reaktion, der optager energi fra omgivelserne, for eksempel fotosyntesen. Produkterne ligger højere end reaktanterne på energiprofilen.",
     "crumbs": [
       "Kapitel B1: Reaktionshastighed",
       "Fagord til kapitel B1"
@@ -977,7 +977,7 @@
     "href": "fagord/kapitel-b1.html#b1.4-katalysatorer-og-enzymer",
     "title": "Fagord til kapitel B1",
     "section": "B1.4 Katalysatorer og enzymer",
-    "text": "B1.4 Katalysatorer og enzymer\n\n\n\nFagord\nForklaring\n\n\n\n\nkatalysator\nStof, der øger en reaktions hastighed uden selv at blive forbrugt. Det giver reaktionen et forløb med lavere aktiveringsenergi.\n\n\nenzym\nProtein, der virker som katalysator i en levende organisme. Navnet ender som regel på -ase.\n\n\nsubstrat\nStof, hvis reaktion et enzym katalyserer. For enzymet amylase i spyt er det stivelse.\n\n\naktivt center\nFordybning i et enzym, hvor substratet passer præcis ind som en nøgle i en lås.\n\n\noptimum\nDen temperatur, hvor et enzym er mest aktivt. Ved højere temperaturer mister enzymet sin foldning.\n\n\ndenaturere\nAt miste sin foldning, som et enzym gør ved for høj temperatur. Bagefter er enzymet inaktivt.\n\n\ninhibitor\nStof, der nedsætter en reaktions hastighed. Mange af dem binder sig til katalysatoren, så den mister sin virkning.",
+    "text": "B1.4 Katalysatorer og enzymer\n\n\n\nFagord\nForklaring\n\n\n\n\nkatalysator\nStof, der øger en reaktions hastighed uden selv at blive forbrugt. Det giver reaktionen et forløb med lavere aktiveringsenergi.\n\n\nenzym\nProtein, der virker som katalysator i en levende organisme. Navnet ender som regel på -ase.\n\n\nsubstrat\nStof, hvis reaktion et enzym katalyserer. For enzymet amylase i spyt er det stivelse.\n\n\naktivt center\nFordybning i et enzym, hvor substratet passer præcis ind som en nøgle i en lås.\n\n\noptimum\nDen temperatur, hvor et enzym er mest aktivt. Ved højere temperaturer mister enzymet sin foldning.\n\n\ninhibitor\nStof, der nedsætter en reaktions hastighed. Mange af dem binder sig til katalysatoren, så den mister sin virkning.",
     "crumbs": [
       "Kapitel B1: Reaktionshastighed",
       "Fagord til kapitel B1"
@@ -2461,7 +2461,7 @@
     "href": "fagord/kapitel-b2.html#b2.1-kemisk-ligevægt-og-ligevægtsloven",
     "title": "Fagord til kapitel B2",
     "section": "",
-    "text": "Fagord\nForklaring\n\n\n\n\nreversibel\nSiges om en reaktion, der kan forløbe i begge retninger. Den skrives med en dobbeltpil.\n\n\nligevægt\nTilstand, hvor koncentrationerne af alle stoffer i en reversibel reaktion er konstante. Kurverne over koncentrationerne er vandrette.\n\n\ndynamisk ligevægt\nTilstand, hvor reaktionerne mod højre og mod venstre forløber med samme hastighed. Begge forløber hele tiden.\n\n\nindstille sig\nUdtryk for, at koncentrationerne når deres konstante værdier ved ligevægt. Derefter er reaktionen i ligevægt.\n\n\nreaktionsbrøk\nProdukternes koncentrationer ganget sammen og divideret med reaktanternes. Hver koncentration er opløftet i en potens lig med stoffets koefficient, og symbolet er Y.\n\n\nligevægtskonstant\nVærdien af reaktionsbrøken, når koncentrationerne ikke længere ændrer sig. For en given reaktion afhænger den kun af temperaturen. Symbolet er K.\n\n\nligevægtsloven\nSiger, at reaktionsbrøken er lig med K, når koncentrationerne ikke længere ændrer sig. Kort skrives den Y = K.\n\n\nforskudt mod højre\nSiges om en ligevægt med høje koncentrationer af produkter og lave af reaktanter. Konstanten K er meget stor, og reaktionen forløber næsten fuldstændig.\n\n\nforskudt mod venstre\nSiges om en ligevægt med høje koncentrationer af reaktanter og lave af produkter. Konstanten K er meget lille, og reaktionen forløber kun i meget ringe grad.",
+    "text": "Fagord\nForklaring\n\n\n\n\nreversibel\nSiges om en reaktion, der kan forløbe i begge retninger. Den skrives med en dobbeltpil.\n\n\nligevægt (dynamisk ligevægt)\nTilstand, hvor reaktionerne mod højre og mod venstre forløber med samme hastighed. Derfor er koncentrationerne af alle stoffer konstante, og kurverne over dem er vandrette.\n\n\nreaktionsbrøk\nProdukternes koncentrationer ganget sammen og divideret med reaktanternes. Hver koncentration er opløftet i en potens lig med stoffets koefficient, og symbolet er Y.\n\n\nligevægtskonstant\nVærdien af reaktionsbrøken, når koncentrationerne ikke længere ændrer sig. For en given reaktion afhænger den kun af temperaturen. Symbolet er K.\n\n\nligevægtsloven\nSiger, at reaktionsbrøken er lig med K, når koncentrationerne ikke længere ændrer sig. Kort skrives den Y = K.\n\n\nforskudt mod højre\nSiges om en ligevægt med høje koncentrationer af produkter og lave af reaktanter. Konstanten K er meget stor, og reaktionen forløber næsten fuldstændig.\n\n\nforskudt mod venstre\nSiges om en ligevægt med høje koncentrationer af reaktanter og lave af produkter. Konstanten K er meget lille, og reaktionen forløber kun i meget ringe grad.",
     "crumbs": [
       "Kapitel B2: Kemisk ligevægt",
       "Fagord til kapitel B2"
@@ -2472,7 +2472,7 @@
     "href": "fagord/kapitel-b2.html#b2.3-ikke-ligevægt-og-indgreb",
     "title": "Fagord til kapitel B2",
     "section": "B2.3 Ikke-ligevægt og indgreb",
-    "text": "B2.3 Ikke-ligevægt og indgreb\n\n\n\nFagord\nForklaring\n\n\n\n\nindgreb\nÆndring udefra, som bringer en blanding ud af ligevægt. Et stof kan for eksempel blive tilsat eller fjernet.\n\n\nforskudt\nSiges om en ligevægt, hvis beliggenhed ændres efter et indgreb. Reaktionen forløber mod højre eller mod venstre, indtil Y igen er lig med K.\n\n\nLe Chateliers princip\nHuskeregel om, at en ligevægt forskydes i den retning, der modvirker et indgreb. Tilsættes et stof, forbruges noget af det.",
+    "text": "B2.3 Ikke-ligevægt og indgreb\n\n\n\nFagord\nForklaring\n\n\n\n\nindgreb\nÆndring udefra, som bringer en blanding ud af ligevægt. Et stof kan for eksempel blive tilsat eller fjernet.\n\n\nLe Chateliers princip\nHuskeregel om, at en ligevægt forskydes i den retning, der modvirker et indgreb. Tilsættes et stof, forbruges noget af det.",
     "crumbs": [
       "Kapitel B2: Kemisk ligevægt",
       "Fagord til kapitel B2"
@@ -2483,7 +2483,7 @@
     "href": "fagord/kapitel-b2.html#b2.6-opløselighedsprodukt",
     "title": "Fagord til kapitel B2",
     "section": "B2.6 Opløselighedsprodukt",
-    "text": "B2.6 Opløselighedsprodukt\n\n\n\nFagord\nForklaring\n\n\n\n\ntungtopløselig\nSiges om et salt, der danner bundfald, fordi vand kun kan rumme meget lidt af det. Et eksempel er bly(II)iodid.\n\n\nbundfald\nFast stof, der dannes i en væske, når ioner reagerer og danner et tungtopløseligt salt. Et eksempel er gult bly(II)iodid.\n\n\nfældningsreaktion\nDannelse af et bundfald, når ioner fra to opløsninger danner et tungtopløseligt salt.\n\n\nopløselighedsligevægt\nBalance mellem et fast salt og saltets ioner i den omgivende væske. Ioner forlader iongitteret lige så hurtigt, som andre ioner bindes til det.\n\n\nmættet\nSiges om en opløsning med så meget salt, som vandet kan rumme ved den temperatur. Den er i ligevægt med det faste salt.\n\n\nopløselighed\nDen mængde af et salt, som vandet højst kan rumme ved en bestemt temperatur. Den angives i mol pr. liter eller i gram pr. 100 mL.\n\n\nopløselighedsprodukt\nLigevægtskonstanten for ligevægten mellem et fast salt og saltets ioner i vand. Symbolet er Ko.\n\n\numættet\nSiges om en opløsning, der kan rumme mere salt. Reaktionsbrøken er mindre end Ko, og der dannes ikke bundfald.\n\n\novermættet\nSiges om en opløsning med mere salt, end vandet kan rumme. Reaktionsbrøken er større end Ko, og der dannes bundfald.",
+    "text": "B2.6 Opløselighedsprodukt\n\n\n\nFagord\nForklaring\n\n\n\n\ntungtopløselig\nSiges om et salt, der danner bundfald, fordi vand kun kan rumme meget lidt af det. Et eksempel er bly(II)iodid.\n\n\nbundfald\nFast stof, der dannes i en væske, når ioner reagerer og danner et tungtopløseligt salt. Et eksempel er gult bly(II)iodid.\n\n\nfældningsreaktion\nDannelse af et bundfald, når ioner fra to opløsninger danner et tungtopløseligt salt.\n\n\nopløselighedsligevægt\nBalance mellem et fast salt og saltets ioner i den omgivende væske. Ioner forlader iongitteret lige så hurtigt, som andre ioner bindes til det.\n\n\nmættet opløsning\nVand med så meget opløst salt, som det kan rumme ved den temperatur. Det er i ligevægt med det faste salt.\n\n\nopløselighed\nDen mængde af et salt, som vandet højst kan rumme ved en bestemt temperatur. Den angives i mol pr. liter eller i gram pr. 100 mL.\n\n\nopløselighedsprodukt\nLigevægtskonstanten for ligevægten mellem et fast salt og saltets ioner i vand. Symbolet er Ko.\n\n\numættet opløsning\nVand med opløst salt, som kan rumme mere af saltet. Reaktionsbrøken er mindre end Ko, og der dannes ikke bundfald.\n\n\novermættet opløsning\nVand med mere opløst salt, end det kan rumme. Reaktionsbrøken er større end Ko, og der dannes bundfald.",
     "crumbs": [
       "Kapitel B2: Kemisk ligevægt",
       "Fagord til kapitel B2"
@@ -3472,7 +3472,7 @@
     "href": "fagord/kapitel-b3.html#b3.4-stereoisomeri",
     "title": "Fagord til kapitel B3",
     "section": "B3.4 Stereoisomeri",
-    "text": "B3.4 Stereoisomeri\n\n\n\nFagord\nForklaring\n\n\n\n\nstereoisomerer\nStoffer med atomerne bundet i samme rækkefølge, men med forskellig placering i rummet. De har samme molekylformel.\n\n\ncis-trans-isomeri\nKan forekomme ved en dobbeltbinding, fordi molekylet ikke kan drejes om den. To grupper kan sidde på samme side af dobbeltbindingen eller på hver sin side.\n\n\ncis-form\nUdgave af en alken, hvor de to grupper sidder på samme side af dobbeltbindingen. De fleste naturlige umættede fedtsyrer har denne form.\n\n\ntrans-form\nUdgave af en alken, hvor de to grupper sidder på hver sin side af dobbeltbindingen. En fedtsyre med denne form har en næsten lige kæde, som kan pakkes tæt.\n\n\nZ\nBogstav for den udgave, hvor de to vigtigste grupper sidder på samme side af C=C. Kommer af det tyske ord zusammen.\n\n\nE\nBogstav for den udgave, hvor de to vigtigste grupper sidder på hver sin side af C=C. Kommer af det tyske ord entgegen.\n\n\nspejlbilledisomerer\nTo stoffer, der forholder sig til hinanden som en højre og en venstre hånd. Molekylerne kan ikke bringes til at dække hinanden.\n\n\nasymmetrisk carbonatom\nC-atom bundet til fire forskellige grupper. Det mærkes med en stjerne, og molekylet findes i to former, der er hinandens spejlbilleder.\n\n\nprioritet\nRækkefølgen af grupperne på et carbonatom. Gruppen, hvis første atom har det højeste atomnummer, får nummer 1.\n\n\nR-form\nDen spejlbilledform, hvor grupperne 1, 2 og 3 følger hinanden med uret. Gruppe 4 skal pege væk fra dig.\n\n\nS-form\nDen spejlbilledform, hvor grupperne 1, 2 og 3 følger hinanden mod uret. Gruppe 4 skal pege væk fra dig.",
+    "text": "B3.4 Stereoisomeri\n\n\n\nFagord\nForklaring\n\n\n\n\nstereoisomerer\nStoffer med atomerne bundet i samme rækkefølge, men med forskellig placering i rummet. De har samme molekylformel.\n\n\ncis-trans-isomeri\nKan forekomme ved en dobbeltbinding, fordi molekylet ikke kan drejes om den. To grupper kan sidde på samme side af dobbeltbindingen eller på hver sin side.\n\n\ncis-form\nUdgave af en alken, hvor de to grupper sidder på samme side af dobbeltbindingen. De fleste naturlige umættede fedtsyrer har denne form.\n\n\ntrans-form\nUdgave af en alken, hvor de to grupper sidder på hver sin side af dobbeltbindingen. En fedtsyre med denne form har en næsten lige kæde, som kan pakkes tæt.\n\n\nZ\nBogstav for den udgave, hvor de to vigtigste grupper sidder på samme side af C=C. Kommer af det tyske ord zusammen.\n\n\nE\nBogstav for den udgave, hvor de to vigtigste grupper sidder på hver sin side af C=C. Kommer af det tyske ord entgegen.\n\n\nspejlbilledisomerer (spejlbilledformer)\nTo stoffer, der forholder sig til hinanden som en højre og en venstre hånd. Molekylerne kan ikke bringes til at dække hinanden.\n\n\nasymmetrisk carbonatom\nC-atom bundet til fire forskellige grupper. Det mærkes med en stjerne, og molekylet findes i to former, der er hinandens spejlbilleder.\n\n\nR-form\nDen spejlbilledform, hvor grupperne 1, 2 og 3 følger hinanden med uret. Gruppe 4 skal pege væk fra dig.\n\n\nS-form\nDen spejlbilledform, hvor grupperne 1, 2 og 3 følger hinanden mod uret. Gruppe 4 skal pege væk fra dig.",
     "crumbs": [
       "Kapitel B3: Intermolekylære bindinger og isomeri",
       "Fagord til kapitel B3"
@@ -4945,7 +4945,7 @@
     "href": "fagord/kapitel-b4.html#b4.1-carbonhydriders-reaktioner",
     "title": "Fagord til kapitel B4",
     "section": "",
-    "text": "Fagord\nForklaring\n\n\n\n\nsubstitution\nReaktion, hvor et atom erstattes af et andet atom. Alkaner reagerer sådan med dichlor og dibrom, når blandingen belyses.\n\n\nhalogenalkan\nStof, hvor hydrogenatomer i en carbonkæde er erstattet af chlor-, brom- eller iodatomer. Chlormethan og 2-brompropan er eksempler.\n\n\numættet\nSiges om et carbonhydrid med dobbelt- eller tripelbindinger mellem carbonatomer. Det gælder alkener og alkyner.\n\n\naddition\nReaktion, hvor en dobbeltbinding åbner sig, og der bindes et atom til hvert carbonatom. To stoffer bliver til ét.\n\n\npolyaddition\nReaktion, hvor tusindvis af alkenmolekyler bindes sammen til ét kædeformet molekyle. Dobbeltbindingerne åbner sig, og mange slags plast fremstilles sådan.\n\n\nmonomer\nLille molekyle, som i tusindvis bindes sammen til et kædeformet molekyle. Et eksempel er ethen.\n\n\npolymer\nKædeformet molekyle, der dannes, når tusindvis af små molekyler bindes sammen. Et eksempel er plasten i poser og flasker.\n\n\nmakromolekyle\nMeget stor partikel, hvor tusindvis af atomer er bundet sammen. Polyethen og proteiner er eksempler.\n\n\naromatisk\nSiges om et stof med en benzenring. Ringen er særlig stabil og reagerer ved substitution, ikke ved addition.\n\n\nelimination\nReaktion, hvor to atomer eller grupper på nabocarbonatomer fraspaltes, så der dannes C=C. Ét stof bliver til to.",
+    "text": "Fagord\nForklaring\n\n\n\n\nsubstitution\nReaktion, hvor et atom erstattes af et andet atom. Alkaner reagerer sådan med dichlor og dibrom, når blandingen belyses.\n\n\nhalogenalkan\nStof, hvor hydrogenatomer i en carbonkæde er erstattet af chlor-, brom- eller iodatomer. Chlormethan og 2-brompropan er eksempler.\n\n\numættet\nSiges om et carbonhydrid med dobbelt- eller tripelbindinger mellem carbonatomer. Det gælder alkener og alkyner.\n\n\naddition\nReaktion, hvor en dobbeltbinding åbner sig, og der bindes et atom til hvert carbonatom. To stoffer bliver til ét.\n\n\npolyaddition\nReaktion, hvor tusindvis af alkenmolekyler bindes sammen til ét kædeformet molekyle. Dobbeltbindingerne åbner sig, og mange slags plast fremstilles sådan.\n\n\nmonomer\nLille molekyle, som i tusindvis bindes sammen til et kædeformet molekyle. Et eksempel er ethen.\n\n\npolymer (makromolekyle)\nKædeformet molekyle, der dannes, når tusindvis af små molekyler bindes sammen. Et eksempel er plasten i poser og flasker.\n\n\naromatisk\nSiges om et stof med en benzenring. Ringen er særlig stabil og reagerer ved substitution, ikke ved addition.\n\n\nelimination\nReaktion, hvor to atomer eller grupper på nabocarbonatomer fraspaltes, så der dannes C=C. Ét stof bliver til to.",
     "crumbs": [
       "Kapitel B4: Funktionelle grupper",
       "Fagord til kapitel B4"
@@ -4967,7 +4967,7 @@
     "href": "fagord/kapitel-b4.html#b4.3-aldehyder-og-ketoner",
     "title": "Fagord til kapitel B4",
     "section": "B4.3 Aldehyder og ketoner",
-    "text": "B4.3 Aldehyder og ketoner\n\n\n\nFagord\nForklaring\n\n\n\n\ncarbonylgruppe\nEt C-atom og et O-atom bundet med en dobbeltbinding, C=O. Findes blandt andet i aldehyder og ketoner.\n\n\naldehyd\nStof, hvor carbonatomet i C=O er bundet til mindst ét hydrogenatom. Navnet ender på -al.\n\n\nketon\nStof, hvor C=O sidder inde i kæden, så carbonatomet er bundet til to andre carbonatomer. Navnet ender på -on.\n\n\nDNPH\nStof, der giver gult eller orange bundfald med både aldehyder og ketoner. Et bundfald viser, at stoffet er et aldehyd eller en keton.\n\n\nTollens’ test\nPåvisning af aldehyder med sølv(I)ioner i basisk opløsning. Et aldehyd giver et sølvspejl, mens en keton intet sølvspejl giver.",
+    "text": "B4.3 Aldehyder og ketoner\n\n\n\nFagord\nForklaring\n\n\n\n\naldehyd\nStof, hvor carbonatomet i C=O er bundet til mindst ét hydrogenatom. Navnet ender på -al.\n\n\nketon\nStof, hvor C=O sidder inde i kæden, så carbonatomet er bundet til to andre carbonatomer. Navnet ender på -on.\n\n\nDNPH\nStof, der giver gult eller orange bundfald med både aldehyder og ketoner. Et bundfald viser, at stoffet er et aldehyd eller en keton.\n\n\nTollens’ test\nPåvisning af aldehyder med sølv(I)ioner i basisk opløsning. Et aldehyd giver et sølvspejl, mens en keton intet sølvspejl giver.",
     "crumbs": [
       "Kapitel B4: Funktionelle grupper",
       "Fagord til kapitel B4"
@@ -4978,7 +4978,7 @@
     "href": "fagord/kapitel-b4.html#b4.4-carboxylsyrer",
     "title": "Fagord til kapitel B4",
     "section": "B4.4 Carboxylsyrer",
-    "text": "B4.4 Carboxylsyrer\n\n\n\nFagord\nForklaring\n\n\n\n\ncarboxylsyre\nOrganisk stof med en COOH-gruppe, som kan afgive en hydron. Findes i eddike, citroner og yoghurt.\n\n\ncarboxylgruppe\nAtomerne COOH. C=O og OH sidder på det samme C-atom, og hydrogenatomet kan afgives som en hydron.\n\n\nsvag syre\nStof, hvor kun en lille del af molekylerne har afgivet en hydron i vand. I en 0,1 M opløsning af ethansyre er det omkring 1 %.\n\n\nsæbe\nNatriumsalte af fedtsyrer. Fedtsyrens baseform har en ladet, hydrofil ende og en lang, hydrofob hale, så fedt kan fordeles som små dråber i vand.",
+    "text": "B4.4 Carboxylsyrer\n\n\n\nFagord\nForklaring\n\n\n\n\ncarboxylsyre\nOrganisk stof med en COOH-gruppe, som kan afgive en hydron. Findes i eddike, citroner og yoghurt.\n\n\ncarboxylgruppe\nAtomerne COOH. C=O og OH sidder på det samme C-atom, og hydrogenatomet kan afgives som en hydron.\n\n\nsæbe\nNatriumsalte af fedtsyrer. Fedtsyrens baseform har en ladet, hydrofil ende og en lang, hydrofob hale, så fedt kan fordeles som små dråber i vand.",
     "crumbs": [
       "Kapitel B4: Funktionelle grupper",
       "Fagord til kapitel B4"
@@ -5802,7 +5802,7 @@
     "href": "fagord/kapitel-b5.html#b5.1-lys-og-farver",
     "title": "Fagord til kapitel B5",
     "section": "",
-    "text": "Fagord\nForklaring\n\n\n\n\nbølgelængde\nAfstanden fra én top til den næste i lyset. Den har symbolet λ, angives i nanometer og bestemmer lysets farve og energi.\n\n\nsynligt lys\nDen del af den elektromagnetiske stråling, øjet kan opfatte. Bølgelængderne går fra omkring 400 nm, som er violet, til omkring 700 nm, som er rødt.\n\n\nhvidt lys\nBlanding af alle farverne fra violet til rød. Det udsendes af Solen og af almindelige lamper.\n\n\nabsorbere\nOptage lys, så lysets energi overføres til stoffet. Et farvet stof optager kun nogle af bølgelængderne i det synlige lys.\n\n\nfarvecirkel\nRing, der viser, hvad vi ser, når en bestemt del af lyset er absorberet. Rød står lige over for blågrøn.\n\n\nkomplementærfarver\nPar som rød og blågrøn, der står lige over for hinanden i cirklen. Når et stof absorberer den ene, ser vi den anden.\n\n\nkonjugerede dobbeltbindinger\nTo bindinger af typen C=C, C=O eller N=N med præcis én enkeltbinding imellem. Molekylerne i farvestoffer har en lang række af dem.\n\n\nchromofor gruppe\nLille del af et molekyle med en dobbeltbinding, som C=C, C=O eller N=N. Flere af dem i en konjugeret række giver farve.",
+    "text": "Fagord\nForklaring\n\n\n\n\nbølgelængde\nAfstanden fra én top til den næste i lyset. Den har symbolet λ, angives i nanometer og bestemmer lysets farve og energi.\n\n\nsynligt lys\nDen del af den elektromagnetiske stråling, øjet kan opfatte. Bølgelængderne går fra omkring 400 nm, som er violet, til omkring 700 nm, som er rødt.\n\n\nfarvecirkel\nRing, der viser, hvad vi ser, når en bestemt del af lyset er absorberet. Rød står lige over for blågrøn.\n\n\nkomplementærfarver\nPar som rød og blågrøn, der står lige over for hinanden i cirklen. Når et stof absorberer den ene, ser vi den anden.\n\n\nkonjugerede dobbeltbindinger\nTo bindinger af typen C=C, C=O eller N=N med præcis én enkeltbinding imellem. Molekylerne i farvestoffer har en lang række af dem.\n\n\nchromofor gruppe\nLille del af et molekyle med en dobbeltbinding, som C=C, C=O eller N=N. Flere af dem i en konjugeret række giver farve.",
     "crumbs": [
       "Kapitel B5: Spektroskopi",
       "Fagord til kapitel B5"
@@ -5813,7 +5813,7 @@
     "href": "fagord/kapitel-b5.html#b5.2-absorbans-og-lambert-beers-lov",
     "title": "Fagord til kapitel B5",
     "section": "B5.2 Absorbans og Lambert-Beers lov",
-    "text": "B5.2 Absorbans og Lambert-Beers lov\n\n\n\nFagord\nForklaring\n\n\n\n\nspektrofotometer\nApparat, der sender lys med én bølgelængde gennem en opløsning. Det måler, hvor meget lys der kommer ud på den anden side.\n\n\nkuvette\nLille, firkantet beholder af glas eller plast, som prøven står i. Lyset går igennem den.\n\n\nabsorbans\nStørrelse uden enhed med symbolet A. Jo mere lys opløsningen optager, jo større er den.\n\n\nblindprøve\nKuvette med opløsningsmidlet uden det farvede stof, ofte demineraliseret vand. Med den nulstilles spektrofotometeret, før der måles.\n\n\nabsorptionsspektrum\nGraf, der viser, hvor meget lys et stof optager ved hver bølgelængde. Hvert farvet stof har sin egen, så den kan bruges til at genkende stoffet.\n\n\nabsorptionsmaksimum\nDen bølgelængde, hvor et stof optager mest lys. Den skrives λmax og ses som toppen på grafen.\n\n\nligefrem proportional\nSammenhæng, hvor den ene størrelse er en konstant gange den anden. Absorbansen bliver for eksempel 2 gange så stor, når koncentrationen bliver det.\n\n\nlysvej\nKuvettens bredde med symbolet l, som regel 1,00 cm. Jo bredere kuvetten er, jo større bliver absorbansen.\n\n\nekstinktionskoefficient\nKonstant, der viser, hvor kraftigt et stof absorberer lys ved en bestemt bølgelængde. Symbolet er ε.\n\n\nLambert-Beers lov\nSiger, at absorbansen er ekstinktionskoefficienten ganget med lysvejen og koncentrationen. Gælder kun for fortyndede opløsninger.",
+    "text": "B5.2 Absorbans og Lambert-Beers lov\n\n\n\nFagord\nForklaring\n\n\n\n\nspektrofotometer\nApparat, der sender lys med én bølgelængde gennem en opløsning. Det måler, hvor meget lys der kommer ud på den anden side.\n\n\nkuvette\nLille, firkantet beholder af glas eller plast, som prøven står i. Lyset går igennem den.\n\n\nabsorbans\nStørrelse uden enhed med symbolet A. Jo mere lys opløsningen optager, jo større er den.\n\n\nblindprøve\nKuvette med opløsningsmidlet uden det farvede stof, ofte demineraliseret vand. Med den nulstilles spektrofotometeret, før der måles.\n\n\nabsorptionsspektrum\nGraf, der viser, hvor meget lys et stof optager ved hver bølgelængde. Hvert farvet stof har sin egen, så den kan bruges til at genkende stoffet.\n\n\nabsorptionsmaksimum\nDen bølgelængde, hvor et stof optager mest lys. Den skrives λmax og ses som toppen på grafen.\n\n\nlysvej\nKuvettens bredde med symbolet l, som regel 1,00 cm. Jo bredere kuvetten er, jo større bliver absorbansen.\n\n\nekstinktionskoefficient\nKonstant, der viser, hvor kraftigt et stof absorberer lys ved en bestemt bølgelængde. Symbolet er ε.\n\n\nLambert-Beers lov\nSiger, at absorbansen er ekstinktionskoefficienten ganget med lysvejen og koncentrationen. Gælder kun for fortyndede opløsninger.",
     "crumbs": [
       "Kapitel B5: Spektroskopi",
       "Fagord til kapitel B5"
@@ -8979,7 +8979,7 @@
     "href": "fagord/kapitel-b7.html#b7.1-monosaccharider",
     "title": "Fagord til kapitel B7",
     "section": "",
-    "text": "Fagord\nForklaring\n\n\n\n\nnæringsstof\nStof i maden, der giver kroppen energi. Kulhydrater, fedt og proteiner er de tre slags.\n\n\nmonosaccharid\nSukkerstof af én enhed, som ikke kan spaltes til mindre sukkerstoffer. Et eksempel er glucose.\n\n\ndisaccharid\nSukkerstof af to enheder, der er bundet sammen, for eksempel maltose og lactose.\n\n\nfischerprojektion\nHurtig måde at tegne et sukkerstof som åben kæde. Kæden står lodret med carbonatom 1 øverst, og OH-grupperne peger til højre eller venstre.\n\n\nglucose\nDruesukker. Det monosaccharid, blodet fører rundt til kroppens celler.\n\n\nfructose\nFrugtsukker. Monosaccharid i frugt og honning, som smager mere sødt end druesukker.\n\n\naldose\nMonosaccharid med en aldehydgruppe, for eksempel glucose og galactose.\n\n\nketose\nMonosaccharid med en ketongruppe, for eksempel fructose.\n\n\nD-form\nStereoisomer, hvor OH på det nederste asymmetriske carbonatom peger til højre. Retningen aflæses i fischerprojektionen, og næsten alle sukkerstoffer i naturen har denne opbygning.\n\n\nL-form\nStereoisomer, hvor OH på det nederste asymmetriske carbonatom peger til venstre. Retningen aflæses i fischerprojektionen. Kroppen kan ikke udnytte glucose med denne opbygning.",
+    "text": "Fagord\nForklaring\n\n\n\n\nmonosaccharid\nSukkerstof af én enhed, som ikke kan spaltes til mindre sukkerstoffer. Et eksempel er glucose.\n\n\ndisaccharid\nSukkerstof af to enheder, der er bundet sammen, for eksempel maltose og lactose.\n\n\nfischerprojektion\nHurtig måde at tegne et sukkerstof som åben kæde. Kæden står lodret med carbonatom 1 øverst, og OH-grupperne peger til højre eller venstre.\n\n\nglucose\nDruesukker. Det monosaccharid, blodet fører rundt til kroppens celler.\n\n\nfructose\nFrugtsukker. Monosaccharid i frugt og honning, som smager mere sødt end druesukker.\n\n\naldose\nMonosaccharid med en aldehydgruppe, for eksempel glucose og galactose.\n\n\nketose\nMonosaccharid med en ketongruppe, for eksempel fructose.\n\n\nD-form\nStereoisomer, hvor OH på det nederste asymmetriske carbonatom peger til højre. Retningen aflæses i fischerprojektionen, og næsten alle sukkerstoffer i naturen har denne opbygning.\n\n\nL-form\nStereoisomer, hvor OH på det nederste asymmetriske carbonatom peger til venstre. Retningen aflæses i fischerprojektionen. Kroppen kan ikke udnytte glucose med denne opbygning.",
     "crumbs": [
       "Kapitel B7: Fødevarer",
       "Fagord til kapitel B7"
@@ -9012,7 +9012,7 @@
     "href": "fagord/kapitel-b7.html#b7.4-fehlings-test",
     "title": "Fagord til kapitel B7",
     "section": "B7.4 Fehlings test",
-    "text": "B7.4 Fehlings test\n\n\n\nFagord\nForklaring\n\n\n\n\nFehlings væske\nDybblå, basisk blanding med kobber(II)ioner, som tartrat holder opløst. Giver rødt bundfald med stoffer, der har en aldehydgruppe.\n\n\nFehling I\nBlå opløsning af kobber(II)sulfat. Den ene af de to opløsninger, der blandes lige før testen for aldehydgrupper.\n\n\nFehling II\nOpløsning af natriumhydroxid og saltet kaliumnatriumtartrat. Den gør blandingen basisk, og tartrat holder kobber(II)ionerne opløst.\n\n\nreducerende sukker\nKulhydrat, der omdanner kobber(II)ioner til rødt kobber(I)oxid. Mindst én ring kan åbne sig, som i glucose og maltose.",
+    "text": "B7.4 Fehlings test\n\n\n\nFagord\nForklaring\n\n\n\n\nFehlings væske\nDybblå, basisk blanding med kobber(II)ioner, som tartrat holder opløst. Giver rødt bundfald med stoffer, der har en aldehydgruppe.\n\n\nreducerende sukker\nKulhydrat, der omdanner kobber(II)ioner til rødt kobber(I)oxid. Mindst én ring kan åbne sig, som i glucose og maltose.",
     "crumbs": [
       "Kapitel B7: Fødevarer",
       "Fagord til kapitel B7"
@@ -9045,7 +9045,7 @@
     "href": "fagord/kapitel-b7.html#b7.7-aminosyrer",
     "title": "Fagord til kapitel B7",
     "section": "B7.7 Aminosyrer",
-    "text": "B7.7 Aminosyrer\n\n\n\nFagord\nForklaring\n\n\n\n\naminosyre\nProteinernes byggesten. Molekyle med en NH2-gruppe og en carboxylgruppe på det samme carbonatom.\n\n\nsidekæde\nDen fjerde gruppe på det midterste carbonatom i en aminosyre. Den skrives R og gør de 20 aminosyrer forskellige.\n\n\nupolær sidekæde\nGruppen R i en aminosyre, når den næsten kun består af carbon og hydrogen. Den er hydrofob.\n\n\npolær sidekæde\nGruppen R i en aminosyre, når den kan danne hydrogenbindinger. Den har for eksempel en OH-gruppe.\n\n\nsidekæde med syreegenskaber\nGruppen R i en aminosyre, når den har en carboxylgruppe, som kan afgive en hydron.\n\n\nsidekæde med baseegenskaber\nGruppen R i en aminosyre, når den kan optage en hydron, for eksempel på en aminogruppe.\n\n\nessentiel aminosyre\nByggesten til proteiner, som kroppen ikke selv kan danne, men skal tilføres med maden. Et voksent menneske skal have ni forskellige.\n\n\namfoion\nPartikel med en positiv ladning i den ene ende og en negativ i den anden. Den samlede ladning er 0, og sådan findes en aminosyre i neutral opløsning.\n\n\nisoelektrisk punkt\nDen pH, hvor næsten alle molekyler af en aminosyre er amfoioner med samlet ladning 0. Ligger midt mellem de to pKs-værdier.",
+    "text": "B7.7 Aminosyrer\n\n\n\nFagord\nForklaring\n\n\n\n\naminosyre\nProteinernes byggesten. Molekyle med en NH2-gruppe og en carboxylgruppe på det samme carbonatom.\n\n\nsidekæde\nDen fjerde gruppe på det midterste carbonatom i en aminosyre. Den skrives R og gør de 20 aminosyrer forskellige.\n\n\nessentiel aminosyre\nByggesten til proteiner, som kroppen ikke selv kan danne, men skal tilføres med maden. Et voksent menneske skal have ni forskellige.\n\n\namfoion\nPartikel med en positiv ladning i den ene ende og en negativ i den anden. Den samlede ladning er 0, og sådan findes en aminosyre i neutral opløsning.\n\n\nisoelektrisk punkt\nDen pH, hvor næsten alle molekyler af en aminosyre er amfoioner med samlet ladning 0. Ligger midt mellem de to pKs-værdier.",
     "crumbs": [
       "Kapitel B7: Fødevarer",
       "Fagord til kapitel B7"
@@ -9056,7 +9056,7 @@
     "href": "fagord/kapitel-b7.html#b7.8-proteiner",
     "title": "Fagord til kapitel B7",
     "section": "B7.8 Proteiner",
-    "text": "B7.8 Proteiner\n\n\n\nFagord\nForklaring\n\n\n\n\npeptidbinding\nForbinder to aminosyrer i en kæde. Carbon fra den enes carboxylgruppe er bundet til nitrogen fra den andens aminogruppe.\n\n\ndipeptid\nTo aminosyrer, der er bundet sammen, for eksempel Ala-Gly.\n\n\nprotein\nÉn eller flere lange kæder af typisk 100 til 1000 aminosyrer, foldet til en bestemt form.\n\n\nprimær struktur\nRækkefølgen af aminosyrer i kæden. Den er bestemt af generne og ændres ikke ved denaturering.\n\n\nsekundær struktur\nDe faste mønstre, en proteinkæde lægger sig i på grund af hydrogenbindinger i kæden. Hydrogenbindingerne går mellem C=O og N−H, og spiral og foldeblad er de to vigtigste mønstre.\n\n\nα-helix\nMønster, hvor proteinkæden snor sig som en spiral. Hydrogenbindingerne går mellem vindingerne.\n\n\nβ-foldeblad\nMønster, hvor flere stykker af proteinkæden ligger side om side. De holdes sammen af hydrogenbindinger.\n\n\ntertiær struktur\nDen måde, hele kæden til sidst er foldet på, enten kugleformet eller som en fiber. Holdes sammen af bindinger mellem sidekæderne.\n\n\nhydrofob vekselvirkning\nBiokemiens navn for, at upolære sidekæder samler sig inde i proteinet, væk fra vandet. De holdes sammen af londonbindinger.\n\n\ndisulfidbro\nElektronparbinding mellem to svovlatomer, −S−S−, fra to sidekæder af cystein. Den stærkeste af bindingerne mellem sidekæder.\n\n\nkvaternær struktur\nMåden, flere peptidkæder er samlet på i ét protein. Hæmoglobin består af fire kæder.\n\n\ndenaturering\nProteinet folder sig ud og mister sin form, fordi de svage bindinger brydes. Peptidbindingerne brydes ikke. Et eksempel er et kogt æg.",
+    "text": "B7.8 Proteiner\n\n\n\nFagord\nForklaring\n\n\n\n\npeptidbinding\nForbinder to aminosyrer i en kæde. Carbon fra den enes carboxylgruppe er bundet til nitrogen fra den andens aminogruppe.\n\n\ndipeptid\nTo aminosyrer, der er bundet sammen, for eksempel Ala-Gly.\n\n\nprotein\nÉn eller flere lange kæder af typisk 100 til 1000 aminosyrer, foldet til en bestemt form.\n\n\nprimær struktur\nRækkefølgen af aminosyrer i kæden. Den er bestemt af generne og ændres ikke ved denaturering.\n\n\nsekundær struktur\nDe faste mønstre, en proteinkæde lægger sig i på grund af hydrogenbindinger i kæden. Hydrogenbindingerne går mellem C=O og N−H, og spiral og foldeblad er de to vigtigste mønstre.\n\n\nα-helix\nMønster, hvor proteinkæden snor sig som en spiral. Hydrogenbindingerne går mellem vindingerne.\n\n\nβ-foldeblad\nMønster, hvor flere stykker af proteinkæden ligger side om side. De holdes sammen af hydrogenbindinger.\n\n\ntertiær struktur\nDen måde, hele kæden til sidst er foldet på, enten kugleformet eller som en fiber. Holdes sammen af bindinger mellem sidekæderne.\n\n\ndisulfidbro\nElektronparbinding mellem to svovlatomer, −S−S−, fra to sidekæder af cystein. Den stærkeste af bindingerne mellem sidekæder.\n\n\nkvaternær struktur\nMåden, flere peptidkæder er samlet på i ét protein. Hæmoglobin består af fire kæder.\n\n\ndenaturering (denaturere)\nProteinet folder sig ud og mister sin form, fordi de svage bindinger brydes. Peptidbindingerne brydes ikke. Et eksempel er et kogt æg.",
     "crumbs": [
       "Kapitel B7: Fødevarer",
       "Fagord til kapitel B7"
@@ -10353,7 +10353,7 @@
     "href": "fagord/kapitel-b8.html#b8.1-lægemidler-receptorer-og-kiralitet",
     "title": "Fagord til kapitel B8",
     "section": "",
-    "text": "Fagord\nForklaring\n\n\n\n\nlægemiddel\nStof, der bruges til at forebygge, lindre eller helbrede sygdom.\n\n\nvirksomt stof\nDen del af en tablet, der virker mod sygdommen, for eksempel paracetamol i Panodil. Resten holder tabletten sammen.\n\n\nacetylsalicylsyre\nDet smertestillende stof i Aspirin og Magnyl. Molekylet har en benzenring med en carboxylgruppe og en estergruppe.\n\n\nparacetamol\nDet smertestillende stof i Panodil og Pinex. Molekylet har en hydroxygruppe på benzenringen og en amidgruppe.\n\n\nibuprofen\nDet smertestillende stof i Ipren. Molekylet har en carboxylgruppe og en lang, upolær del.\n\n\nsignalstof\nLille molekyle, som en celle udskiller, og en anden celle opfanger. Adrenalin og dopamin er eksempler.\n\n\nreceptor\nProtein, oftest i cellens membran, med en lomme, hvor signalstoffet passer ind.\n\n\nbindingslomme\nDet sted i en receptor, hvor signalstoffet eller lægemidlet bindes. Proteinet er foldet, så signalstoffet passer ind.\n\n\nagonist\nStof, der ligner signalstoffet så meget, at det tænder receptoren og giver samme virkning. Et eksempel er morfin.\n\n\nantagonist\nStof, der passer i receptorens lomme uden at tænde den. Det optager pladsen, så signalstoffet ikke kan bindes, og virkningen dæmpes.\n\n\nkiral\nSiges om et molekyle, der ikke kan bringes til at dække sit eget spejlbillede. To hænder er på samme måde spejlbilleder uden at være ens.\n\n\nkiralt center\nCarbonatom bundet til fire forskellige grupper. Det samme som et asymmetrisk carbonatom.\n\n\nspejlbilledformer\nDe to udgaver af et molekyle med ét asymmetrisk carbonatom. De forholder sig til hinanden som højre og venstre hånd og kan virke forskelligt i kroppen.\n\n\nracemisk blanding\nLige meget af de to spejlbilledformer af et stof. Det dannes normalt, når stoffet fremstilles i laboratoriet.",
+    "text": "Fagord\nForklaring\n\n\n\n\nvirksomt stof\nDen del af en tablet, der virker mod sygdommen, for eksempel paracetamol i Panodil. Resten holder tabletten sammen.\n\n\nacetylsalicylsyre\nDet smertestillende stof i Aspirin og Magnyl. Molekylet har en benzenring med en carboxylgruppe og en estergruppe.\n\n\nparacetamol\nDet smertestillende stof i Panodil og Pinex. Molekylet har en hydroxygruppe på benzenringen og en amidgruppe.\n\n\nibuprofen\nDet smertestillende stof i Ipren. Molekylet har en carboxylgruppe og en lang, upolær del.\n\n\nsignalstof\nLille molekyle, som en celle udskiller, og en anden celle opfanger. Adrenalin og dopamin er eksempler.\n\n\nreceptor\nProtein, oftest i cellens membran, med en lomme, hvor signalstoffet passer ind.\n\n\nbindingslomme\nDet sted i en receptor, hvor signalstoffet eller lægemidlet bindes. Proteinet er foldet, så signalstoffet passer ind.\n\n\nagonist\nStof, der ligner signalstoffet så meget, at det tænder receptoren og giver samme virkning. Et eksempel er morfin.\n\n\nantagonist\nStof, der passer i receptorens lomme uden at tænde den. Det optager pladsen, så signalstoffet ikke kan bindes, og virkningen dæmpes.\n\n\nkiral\nSiges om et molekyle, der ikke kan bringes til at dække sit eget spejlbillede. To hænder er på samme måde spejlbilleder uden at være ens.\n\n\nkiralt center\nCarbonatom bundet til fire forskellige grupper. Det samme som et asymmetrisk carbonatom.\n\n\nracemisk blanding\nLige meget af de to spejlbilledformer af et stof. Det dannes normalt, når stoffet fremstilles i laboratoriet.",
     "crumbs": [
       "Kapitel B8: Medicin",
       "Fagord til kapitel B8"
@@ -10364,7 +10364,7 @@
     "href": "fagord/kapitel-b8.html#b8.2-lægemidler-som-syrer-og-baser",
     "title": "Fagord til kapitel B8",
     "section": "B8.2 Lægemidler som syrer og baser",
-    "text": "B8.2 Lægemidler som syrer og baser\n\n\n\nFagord\nForklaring\n\n\n\n\ncarboxylgruppe\nAtomerne COOH i et molekyle. De gør et lægemiddel til en svag syre, for eksempel acetylsalicylsyre og ibuprofen.\n\n\naminogruppe\nNitrogenatomet i en amin og de hydrogenatomer, der sidder på det, for eksempel NH2. Nitrogenatomet gør et lægemiddel til en svag base, for eksempel adrenalin, amfetamin og morfin.\n\n\nhydrochlorid\nSalt, der dannes, når en amin reagerer med saltsyre. Saltet opløses let i vand, og derfor sælges mange lægemidler sådan.",
+    "text": "B8.2 Lægemidler som syrer og baser\n\n\n\nFagord\nForklaring\n\n\n\n\nhydrochlorid\nSalt, der dannes, når en amin reagerer med saltsyre. Saltet opløses let i vand, og derfor sælges mange lægemidler sådan.",
     "crumbs": [
       "Kapitel B8: Medicin",
       "Fagord til kapitel B8"
@@ -10386,7 +10386,7 @@
     "href": "fagord/kapitel-b8.html#b8.4-fremstilling-af-acetylsalicylsyre",
     "title": "Fagord til kapitel B8",
     "section": "B8.4 Fremstilling af acetylsalicylsyre",
-    "text": "B8.4 Fremstilling af acetylsalicylsyre\n\n\n\nFagord\nForklaring\n\n\n\n\nethansyreanhydrid\nStoffet, der reagerer med salicylsyre og danner acetylsalicylsyre. To molekyler af syren i eddike, bundet sammen under fraspaltning af vand.\n\n\nfiltrering\nMetode, der skiller et fast stof fra en væske. Krystallerne suges fri for væske på en tragt.\n\n\nråprodukt\nKrystallerne lige efter filtreringen, før de er renset. De indeholder stadig lidt salicylsyre.\n\n\nomkrystallisering\nRensning af et fast stof, der opløses varmt og udfældes igen ved afkøling. Urenhederne bliver i opløsningen.\n\n\nseparation\nFælles navn for metoder, der skiller stoffer fra hinanden. Filtrering og chromatografi er eksempler, og hver metode udnytter en forskel i én egenskab.\n\n\ndestillation\nMetode, der skiller væsker ad efter kogepunkt. Blandingen koges, og dampen køles til væske igen i en svaler.\n\n\ndestillat\nVæsken, der drypper ud af svaleren. Den har en større andel af stoffet med det laveste kogepunkt end blandingen i kolben.",
+    "text": "B8.4 Fremstilling af acetylsalicylsyre\n\n\n\nFagord\nForklaring\n\n\n\n\nethansyreanhydrid\nStoffet, der reagerer med salicylsyre og danner acetylsalicylsyre. To molekyler af syren i eddike, bundet sammen under fraspaltning af vand.\n\n\nfiltrering\nMetode, der skiller et fast stof fra en væske. Krystallerne suges fri for væske på en tragt.\n\n\nomkrystallisering\nRensning af et fast stof, der opløses varmt og udfældes igen ved afkøling. Urenhederne bliver i opløsningen.\n\n\ndestillation\nMetode, der skiller væsker ad efter kogepunkt. Blandingen koges, og dampen køles til væske igen i en svaler.\n\n\ndestillat\nVæsken, der drypper ud af svaleren. Den har en større andel af stoffet med det laveste kogepunkt end blandingen i kolben.",
     "crumbs": [
       "Kapitel B8: Medicin",
       "Fagord til kapitel B8"
@@ -10397,7 +10397,7 @@
     "href": "fagord/kapitel-b8.html#b8.5-tlc",
     "title": "Fagord til kapitel B8",
     "section": "B8.5 TLC",
-    "text": "B8.5 TLC\n\n\n\nFagord\nForklaring\n\n\n\n\nchromatografi\nFælles navn for metoder, der skiller en blanding ad med en mobil og en stationær fase. Stofferne vandrer med den mobile fase forbi den stationære fase med forskellig hastighed.\n\n\ntyndtlagschromatografi\nMetode, hvor en væske suges op gennem kiselgel på en plade og skiller stofferne ad. Forkortes TLC.\n\n\nTLC\nForkortelse for metoden, hvor pletter af prøver sættes på en plade med kiselgel. En væske fører dem med op ad pladen.\n\n\nstationær fase\nLaget på pladen, som stofferne bindes til. For det meste kiselgel, som er polær.\n\n\nmobil fase\nVæsken, der suges op gennem laget på pladen og fører stofferne med sig. Et organisk opløsningsmiddel eller en blanding af flere.\n\n\nløbevæske\nEt andet ord for den mobile fase. Den står i bunden af karret, og dens overflade skal være under startlinjen.\n\n\nvæskefront\nDen øverste kant af den mobile fase på pladen. Her tegnes en streg, straks pladen tages op af karret.\n\n\nRf-værdi\nPlettens afstand fra startlinjen divideret med væskefrontens afstand fra startlinjen. Et tal mellem 0 og 1 uden enhed.",
+    "text": "B8.5 TLC\n\n\n\nFagord\nForklaring\n\n\n\n\nchromatografi\nFælles navn for metoder, der skiller en blanding ad med en mobil og en stationær fase. Stofferne vandrer med den mobile fase forbi den stationære fase med forskellig hastighed.\n\n\ntyndtlagschromatografi (TLC)\nMetode, hvor en væske suges op gennem kiselgel på en plade og skiller stofferne ad. Pletter af prøverne sættes på pladen, og væsken fører dem med op.\n\n\nstationær fase\nLaget på pladen, som stofferne bindes til. For det meste kiselgel, som er polær.\n\n\nmobil fase (løbevæske)\nVæsken, der suges op gennem laget på pladen og fører stofferne med sig. Et organisk opløsningsmiddel eller en blanding af flere.\n\n\nvæskefront\nDen øverste kant af den mobile fase på pladen. Her tegnes en streg, straks pladen tages op af karret.\n\n\nRf-værdi\nPlettens afstand fra startlinjen divideret med væskefrontens afstand fra startlinjen. Et tal mellem 0 og 1 uden enhed.",
     "crumbs": [
       "Kapitel B8: Medicin",
       "Fagord til kapitel B8"
@@ -14968,7 +14968,7 @@
     "href": "fagord/stikordsregister.html#stikord-a",
     "title": "Stikordsregister",
     "section": "",
-    "text": "absorbans B5.2\nabsorbere B5.1\nabsorptionsmaksimum B5.2\nabsorptionsspektrum B5.2\nacetylsalicylsyre B8.1\naddition B4.1\nagonist B8.1\ndet aktiverede kompleks B1.3\naktiveringsenergi B1.3\naktivt center B1.4\naktuel koncentration B6.2\naldehyd B4.3\naldose B7.1\nα-glucose B7.2\nα-helix B7.8\nalkohol B4.2\namfoion B7.7\namfolyt B6.1\namidgruppe B4.6\namin B4.6\naminogruppe B4.6, B8.2\naminosyre B4.6, B7.7\namylopectin B7.3\namylose B7.3\nantagonist B8.1\naromatisk B4.1\nasymmetrisk carbonatom B3.4",
+    "text": "absorbans B5.2\nabsorptionsmaksimum B5.2\nabsorptionsspektrum B5.2\nacetylsalicylsyre B8.1\naddition B4.1\nagonist B8.1\ndet aktiverede kompleks B1.3\naktiveringsenergi B1.3\naktivt center B1.4\naktuel koncentration B6.2\naldehyd B4.3\naldose B7.1\nα-glucose B7.2\nα-helix B7.8\nalkohol B4.2\namfoion B7.7\namfolyt B6.1\namidgruppe B4.6\namin B4.6\naminogruppe B4.6\naminosyre B4.6, B7.7\namylopectin B7.3\namylose B7.3\nantagonist B8.1\naromatisk B4.1\nasymmetrisk carbonatom B3.4",
     "crumbs": [
       "Bilag",
       "Stikordsregister"
@@ -14990,7 +14990,7 @@
     "href": "fagord/stikordsregister.html#stikord-c",
     "title": "Stikordsregister",
     "section": "C",
-    "text": "C\n\n\ncarbonhydrid B3.1\ncarbonylgruppe B3.1, B4.3\ncarboxylgruppe B4.4, B8.2\ncarboxylsyre B4.4\ncellulose B7.3\nchromatografi B8.5\nchromofor gruppe B5.1\ncis-form B3.4\ncis-trans-isomeri B3.4",
+    "text": "C\n\n\ncarbonhydrid B3.1\ncarbonylgruppe B3.1\ncarboxylgruppe B4.4\ncarboxylsyre B4.4\ncellulose B7.3\nchromatografi B8.5\nchromofor gruppe B5.1\ncis-form B3.4\ncis-trans-isomeri B3.4",
     "crumbs": [
       "Bilag",
       "Stikordsregister"
@@ -15001,7 +15001,7 @@
     "href": "fagord/stikordsregister.html#stikord-d",
     "title": "Stikordsregister",
     "section": "D",
-    "text": "D\n\n\ndenaturere B1.4\ndenaturering B7.8\ndestillat B8.4\ndestillation B8.4\nD-form B7.1\ndipeptid B7.8\ndipol-dipolbinding B3.2\ndisaccharid B7.1\ndisulfidbro B7.8\nDNPH B4.3\ndynamisk ligevægt B2.1",
+    "text": "D\n\n\ndenaturere, se denaturering\ndenaturering B7.8\ndestillat B8.4\ndestillation B8.4\nD-form B7.1\ndipeptid B7.8\ndipol-dipolbinding B3.2\ndisaccharid B7.1\ndisulfidbro B7.8\nDNPH B4.3\ndynamisk ligevægt, se ligevægt",
     "crumbs": [
       "Bilag",
       "Stikordsregister"
@@ -15012,7 +15012,7 @@
     "href": "fagord/stikordsregister.html#stikord-e",
     "title": "Stikordsregister",
     "section": "E",
-    "text": "E\n\n\nE B3.4\neksponent B1.2\nekstinktionskoefficient B5.2\nelimination B4.1\nendoterm B1.3\nenergiprofil B1.3\nenzym B1.4\nessentiel aminosyre B7.7\nester B4.5\nestergruppe B4.5\nethansyreanhydrid B8.4\nether B3.3\nexoterm B1.3",
+    "text": "E\n\n\nE B3.4\nekstinktionskoefficient B5.2\nelimination B4.1\nendoterm B1.3\nenergiprofil B1.3\nenzym B1.4\nessentiel aminosyre B7.7\nester B4.5\nestergruppe B4.5\nethansyreanhydrid B8.4\nether B3.3\nexoterm B1.3",
     "crumbs": [
       "Bilag",
       "Stikordsregister"
@@ -15023,7 +15023,7 @@
     "href": "fagord/stikordsregister.html#stikord-f",
     "title": "Stikordsregister",
     "section": "F",
-    "text": "F\n\n\nfarvecirkel B5.1\nfedtsyre B7.5\nFehling I B7.4\nFehling II B7.4\nFehlings væske B7.4\nfiltrering B8.4\nfischerprojektion B7.1\nfordelingsdiagram B6.5\nfordelingsforhold B8.3\nfordelingskonstant B8.3\nformel koncentration B6.2\nforskudt B2.3\nforskudt mod højre B2.1\nforskudt mod venstre B2.1\nforsæbning B4.5, B7.6\nforsæbningstal B7.6\nfructose B7.1\nfunktionel gruppe B3.1\nfunktionsisomerer B3.3\nfældningsreaktion B2.6",
+    "text": "F\n\n\nfarvecirkel B5.1\nfedtsyre B7.5\nFehlings væske B7.4\nfiltrering B8.4\nfischerprojektion B7.1\nfordelingsdiagram B6.5\nfordelingsforhold B8.3\nfordelingskonstant B8.3\nformel koncentration B6.2\nforskudt mod højre B2.1\nforskudt mod venstre B2.1\nforsæbning B4.5, B7.6\nforsæbningstal B7.6\nfructose B7.1\nfunktionel gruppe B3.1\nfunktionsisomerer B3.3\nfældningsreaktion B2.6",
     "crumbs": [
       "Bilag",
       "Stikordsregister"
@@ -15045,7 +15045,7 @@
     "href": "fagord/stikordsregister.html#stikord-h",
     "title": "Stikordsregister",
     "section": "H",
-    "text": "H\n\n\nhalogenalkan B4.1\nhalvækvivalenspunkt B6.6\nhastighedskonstant B1.2\nhastighedsudtryk B1.2\nhaworthformel B7.2\nhvidt lys B5.1\nhydrochlorid B8.2\nhydrofil B3.2\nhydrofob B3.2\nhydrofob vekselvirkning B7.8\nhydrogenbinding B3.2\nhydrolyse B4.5, B7.3\nhydron B6.1\nhydroxygruppe B4.2\nhærdning B7.5",
+    "text": "H\n\n\nhalogenalkan B4.1\nhalvækvivalenspunkt B6.6\nhastighedskonstant B1.2\nhastighedsudtryk B1.2\nhaworthformel B7.2\nhydrochlorid B8.2\nhydrofil B3.2\nhydrofob B3.2\nhydrogenbinding B3.2\nhydrolyse B4.5, B7.3\nhydron B6.1\nhydroxygruppe B4.2\nhærdning B7.5",
     "crumbs": [
       "Bilag",
       "Stikordsregister"
@@ -15056,7 +15056,7 @@
     "href": "fagord/stikordsregister.html#stikord-i",
     "title": "Stikordsregister",
     "section": "I",
-    "text": "I\n\n\nibuprofen B8.1\nindgreb B2.3\nindikator B6.6\nindstille sig B2.1\ninhibitor B1.4\nintermolekylær binding B3.2\niodtal B7.6\nisoelektrisk punkt B7.7\nisomerer B3.3",
+    "text": "I\n\n\nibuprofen B8.1\nindgreb B2.3\nindikator B6.6\ninhibitor B1.4\nintermolekylær binding B3.2\niodtal B7.6\nisoelektrisk punkt B7.7\nisomerer B3.3",
     "crumbs": [
       "Bilag",
       "Stikordsregister"
@@ -15078,7 +15078,7 @@
     "href": "fagord/stikordsregister.html#stikord-l",
     "title": "Stikordsregister",
     "section": "L",
-    "text": "L\n\n\nlactose B7.3\nLambert-Beers lov B5.2\nLe Chateliers princip B2.3\nL-form B7.1\nligefrem proportional B5.2\nligevægt B2.1\nligevægtskonstant B2.1\nligevægtsloven B2.1\nlineært område B5.3\nlog D B8.3\nlog P B8.3\nlondonbinding B3.2\nlysvej B5.2\nlægemiddel B8.1\nløbevæske B8.5",
+    "text": "L\n\n\nlactose B7.3\nLambert-Beers lov B5.2\nLe Chateliers princip B2.3\nL-form B7.1\nligevægt B2.1\nligevægtskonstant B2.1\nligevægtsloven B2.1\nlineært område B5.3\nlog D B8.3\nlog P B8.3\nlondonbinding B3.2\nlysvej B5.2\nløbevæske, se mobil fase",
     "crumbs": [
       "Bilag",
       "Stikordsregister"
@@ -15089,18 +15089,7 @@
     "href": "fagord/stikordsregister.html#stikord-m",
     "title": "Stikordsregister",
     "section": "M",
-    "text": "M\n\n\nmakromolekyle B4.1\nmaltose B7.3\nmassekoncentration B5.3\nmiddelstærk syre B6.2\nmidlertidig dipol B3.2\nmobil fase B8.5\nmonohydron B6.1\nmonomer B4.1\nmonosaccharid B7.1\nmættet B2.6\nmættet fedtsyre B7.5",
-    "crumbs": [
-      "Bilag",
-      "Stikordsregister"
-    ]
-  },
-  {
-    "objectID": "fagord/stikordsregister.html#stikord-n",
-    "href": "fagord/stikordsregister.html#stikord-n",
-    "title": "Stikordsregister",
-    "section": "N",
-    "text": "N\n\n\nnæringsstof B7.1",
+    "text": "M\n\n\nmakromolekyle, se polymer\nmaltose B7.3\nmassekoncentration B5.3\nmiddelstærk syre B6.2\nmidlertidig dipol B3.2\nmobil fase B8.5\nmonohydron B6.1\nmonomer B4.1\nmonosaccharid B7.1\nmættet fedtsyre B7.5\nmættet opløsning B2.6",
     "crumbs": [
       "Bilag",
       "Stikordsregister"
@@ -15111,7 +15100,7 @@
     "href": "fagord/stikordsregister.html#stikord-o",
     "title": "Stikordsregister",
     "section": "O",
-    "text": "O\n\n\nomdannelsesgrad B6.2\nomkrystallisering B8.4\nomslagsområde B6.6\nopløselighed B2.6\nopløselighedsligevægt B2.6\nopløselighedsprodukt B2.6\noptimum B1.4\novermættet B2.6\noxidation B4.7",
+    "text": "O\n\n\nomdannelsesgrad B6.2\nomkrystallisering B8.4\nomslagsområde B6.6\nopløselighed B2.6\nopløselighedsligevægt B2.6\nopløselighedsprodukt B2.6\noptimum B1.4\novermættet opløsning B2.6\noxidation B4.7",
     "crumbs": [
       "Bilag",
       "Stikordsregister"
@@ -15122,7 +15111,7 @@
     "href": "fagord/stikordsregister.html#stikord-p",
     "title": "Stikordsregister",
     "section": "P",
-    "text": "P\n\n\nparacetamol B8.1\npeptidbinding B7.8\npermanent dipol B3.2\npH B6.1\nphenol B4.2\npOH B6.1\npolyaddition B4.1\npolyhydron B6.1\npolykondensation B4.6\npolymer B4.1\npolysaccharid B7.3\npolær sidekæde B7.7\nprimær alkohol B4.2\nprimær amin B4.6\nprimær struktur B7.8\nprioritet B3.4\nprotein B4.6, B7.8\npufferligningen B6.5\npufferområde B6.5\npuffersystem B6.5",
+    "text": "P\n\n\nparacetamol B8.1\npeptidbinding B7.8\npermanent dipol B3.2\npH B6.1\nphenol B4.2\npOH B6.1\npolyaddition B4.1\npolyhydron B6.1\npolykondensation B4.6\npolymer B4.1\npolysaccharid B7.3\nprimær alkohol B4.2\nprimær amin B4.6\nprimær struktur B7.8\nprotein B4.6, B7.8\npufferligningen B6.5\npufferområde B6.5\npuffersystem B6.5",
     "crumbs": [
       "Bilag",
       "Stikordsregister"
@@ -15133,7 +15122,7 @@
     "href": "fagord/stikordsregister.html#stikord-r",
     "title": "Stikordsregister",
     "section": "R",
-    "text": "R\n\n\nR B3.1\nracemisk blanding B8.1\nreaktionsbrøk B2.1\nreaktionshastighed B1.1\nreceptor B8.1\nreducerende sukker B7.4\nreduktion B4.7\nreversibel B2.1\nR-form B3.4\nRf-værdi B8.5\nringslutning B7.2\nråprodukt B8.4",
+    "text": "R\n\n\nR B3.1\nracemisk blanding B8.1\nreaktionsbrøk B2.1\nreaktionshastighed B1.1\nreceptor B8.1\nreducerende sukker B7.4\nreduktion B4.7\nreversibel B2.1\nR-form B3.4\nRf-værdi B8.5\nringslutning B7.2",
     "crumbs": [
       "Bilag",
       "Stikordsregister"
@@ -15144,7 +15133,7 @@
     "href": "fagord/stikordsregister.html#stikord-s",
     "title": "Stikordsregister",
     "section": "S",
-    "text": "S\n\n\nsaccharose B7.3\nsalicylat B8.6\nsekundær alkohol B4.2\nsekundær amin B4.6\nsekundær struktur B7.8\nseparation B8.4\nS-form B3.4\nsidekæde B7.7\nsidekæde med baseegenskaber B7.7\nsidekæde med syreegenskaber B7.7\nsignalstof B8.1\nspejlbilledformer B8.1\nspejlbilledisomerer B3.4\nspektrofotometer B5.2\nstamopløsning B5.3\nstandardkurve B5.3\nstandardopløsning B5.3\nstarthastighed B1.1\nstationær fase B8.5\nstereoisomerer B3.4\nstillingsisomerer B3.3\nstivelse B7.3\nstofklasse B3.1\nstrukturisomerer B3.3\nstærk base B6.2\nstærk syre B6.2\nsubstitution B4.1\nsubstrat B1.4\nsur hydrolyse B4.5\nsvag base B4.6\nsvag syre B4.4, B6.2\nsynligt lys B5.1\nsyntese B4.7\nsyre B6.1\nsyre-basereaktion B6.1\nsyrestyrkeeksponent B6.2\nsyrestyrkekonstant B6.2\nsæbe B4.4, B7.6",
+    "text": "S\n\n\nsaccharose B7.3\nsalicylat B8.6\nsekundær alkohol B4.2\nsekundær amin B4.6\nsekundær struktur B7.8\nS-form B3.4\nsidekæde B7.7\nsignalstof B8.1\nspejlbilledformer, se spejlbilledisomerer\nspejlbilledisomerer B3.4\nspektrofotometer B5.2\nstamopløsning B5.3\nstandardkurve B5.3\nstandardopløsning B5.3\nstarthastighed B1.1\nstationær fase B8.5\nstereoisomerer B3.4\nstillingsisomerer B3.3\nstivelse B7.3\nstofklasse B3.1\nstrukturisomerer B3.3\nstærk base B6.2\nstærk syre B6.2\nsubstitution B4.1\nsubstrat B1.4\nsur hydrolyse B4.5\nsvag base B4.6\nsvag syre B6.2\nsynligt lys B5.1\nsyntese B4.7\nsyre B6.1\nsyre-basereaktion B6.1\nsyrestyrkeeksponent B6.2\nsyrestyrkekonstant B6.2\nsæbe B4.4, B7.6",
     "crumbs": [
       "Bilag",
       "Stikordsregister"
@@ -15155,7 +15144,7 @@
     "href": "fagord/stikordsregister.html#stikord-t",
     "title": "Stikordsregister",
     "section": "T",
-    "text": "T\n\n\ntemperatur B1.3\nteoretisk udbytte B4.5\ntertiær alkohol B4.2\ntertiær amin B4.6\ntertiær struktur B7.8\ntilbagetitrering B7.6\ntitrering B6.6\ntitrerkurve B6.6\nTLC B8.5\nTollens’ test B4.3\ntransfedtsyre B7.5\ntrans-form B3.4\ntriglycerid B7.5\ntungtopløselig B2.6\ntyndtlagschromatografi B8.5",
+    "text": "T\n\n\nteoretisk udbytte B4.5\ntertiær alkohol B4.2\ntertiær amin B4.6\ntertiær struktur B7.8\ntilbagetitrering B7.6\ntitrering B6.6\ntitrerkurve B6.6\nTLC, se tyndtlagschromatografi\nTollens’ test B4.3\ntransfedtsyre B7.5\ntrans-form B3.4\ntriglycerid B7.5\ntungtopløselig B2.6\ntyndtlagschromatografi B8.5",
     "crumbs": [
       "Bilag",
       "Stikordsregister"
@@ -15166,7 +15155,7 @@
     "href": "fagord/stikordsregister.html#stikord-u",
     "title": "Stikordsregister",
     "section": "U",
-    "text": "U\n\n\nudbytteprocent B4.5\numættet B2.6, B4.1\numættet fedtsyre B7.5\nupolær sidekæde B7.7",
+    "text": "U\n\n\nudbytteprocent B4.5\numættet B4.1\numættet fedtsyre B7.5\numættet opløsning B2.6",
     "crumbs": [
       "Bilag",
       "Stikordsregister"

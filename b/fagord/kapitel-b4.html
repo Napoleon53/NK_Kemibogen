@@ -1420,18 +1420,14 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: left;">Lille molekyle, som i tusindvis bindes sammen til et kædeformet molekyle. Et eksempel er ethen.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><a href="../kapitler/b4-1-carbonhydriders-reaktioner.html#addition-mange-gange-giver-plast">polymer</a></td>
+<td style="text-align: left;"><a href="../kapitler/b4-1-carbonhydriders-reaktioner.html#addition-mange-gange-giver-plast">polymer</a> (makromolekyle)</td>
 <td style="text-align: left;">Kædeformet molekyle, der dannes, når tusindvis af små molekyler bindes sammen. Et eksempel er plasten i poser og flasker.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><a href="../kapitler/b4-1-carbonhydriders-reaktioner.html#ord-makromolekyle">makromolekyle</a></td>
-<td style="text-align: left;">Meget stor partikel, hvor tusindvis af atomer er bundet sammen. Polyethen og proteiner er eksempler.</td>
-</tr>
-<tr class="odd">
 <td style="text-align: left;"><a href="../kapitler/b4-1-carbonhydriders-reaktioner.html#ord-aromatiske">aromatisk</a></td>
 <td style="text-align: left;">Siges om et stof med en benzenring. Ringen er særlig stabil og reagerer ved substitution, ikke ved addition.</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="../kapitler/b4-1-carbonhydriders-reaktioner.html#ord-elimination">elimination</a></td>
 <td style="text-align: left;">Reaktion, hvor to atomer eller grupper på nabocarbonatomer fraspaltes, så der dannes C=C. Ét stof bliver til to.</td>
 </tr>
@@ -1490,22 +1486,18 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;"><a href="../kapitler/b4-3-aldehyder-og-ketoner.html#ord-carbonylgruppe">carbonylgruppe</a></td>
-<td style="text-align: left;">Et C-atom og et O-atom bundet med en dobbeltbinding, C=O. Findes blandt andet i aldehyder og ketoner.</td>
-</tr>
-<tr class="even">
 <td style="text-align: left;"><a href="../kapitler/b4-3-aldehyder-og-ketoner.html#ord-aldehyd">aldehyd</a></td>
 <td style="text-align: left;">Stof, hvor carbonatomet i C=O er bundet til mindst ét hydrogenatom. Navnet ender på <em>-al</em>.</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="../kapitler/b4-3-aldehyder-og-ketoner.html#ord-keton">keton</a></td>
 <td style="text-align: left;">Stof, hvor C=O sidder inde i kæden, så carbonatomet er bundet til to andre carbonatomer. Navnet ender på <em>-on</em>.</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="../kapitler/b4-3-aldehyder-og-ketoner.html#test-for-aldehyder-og-ketoner">DNPH</a></td>
 <td style="text-align: left;">Stof, der giver gult eller orange bundfald med både aldehyder og ketoner. Et bundfald viser, at stoffet er et aldehyd eller en keton.</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="../kapitler/b4-3-aldehyder-og-ketoner.html#test-for-aldehyder-og-ketoner">Tollens’ test</a></td>
 <td style="text-align: left;">Påvisning af aldehyder med sølv(I)ioner i basisk opløsning. Et aldehyd giver et sølvspejl, mens en keton intet sølvspejl giver.</td>
 </tr>
@@ -1531,10 +1523,6 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: left;">Atomerne COOH. C=O og OH sidder på det samme C-atom, og hydrogenatomet kan afgives som en hydron.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><a href="../kapitler/b4-4-carboxylsyrer.html#ord-svage-syrer">svag syre</a></td>
-<td style="text-align: left;">Stof, hvor kun en lille del af molekylerne har afgivet en hydron i vand. I en 0,1 M opløsning af ethansyre er det omkring 1 %.</td>
-</tr>
-<tr class="even">
 <td style="text-align: left;"><a href="../kapitler/b4-4-carboxylsyrer.html#ord-saebe">sæbe</a></td>
 <td style="text-align: left;">Natriumsalte af fedtsyrer. Fedtsyrens baseform har en ladet, hydrofil ende og en lang, hydrofob hale, så fedt kan fordeles som små dråber i vand.</td>
 </tr>
@@ -6991,7 +6979,7 @@ mark.kb-mark.kb-blink { animation: kb-blink 1.6s ease-out; }
 
 // med det samme sæt: forklaringen står på et bånd, og eleven slår fagordet (2. dec. 2026). Er hele
 
-// kapitlet valgt, åbner det kapitlet med en top 10. B4 har også "Syntesemester" (30. nov. 2026). "Quizlet" viser
+// kapitlet valgt, åbner det kapitlet med en top 10. "Quizlet" viser
 
 // fagordene som tekst, der passer til Quizlet (fagord, tabulator, forklaring), med en knap, der
 
@@ -7075,13 +7063,35 @@ document.addEventListener("DOMContentLoaded", function () {
 
         var link = tr.cells[0].querySelector("a");
 
+        // Synonymer står i en parentes efter linket: "mobil fase (løbevæske)" (Niels 2. dec. 2026: "en
+
+        // slags synonymer, hvor begge svar ofte bliver godtaget"). ord er hovedordet, som krydsordet,
+
+        // quizzens regler og Speedtalks tider bruger; visning er det hele, som quizzen, tavlen, Quizlet,
+
+        // Kort og godt, Bundfald og Kemihammeren viser.
+
+        var hel = ren(tr.cells[0]), hoved = link ? ren(link) : hel;
+
+        var syn = /^\((.+)\)$/.exec(hel.slice(hoved.length).trim());
+
+        syn = syn ? syn[1].split(/,\s*/).filter(Boolean) : [];
+
+        var synTekst = syn.length ? " (" + syn.join(", ") + ")" : "";
+
+        var synHtml = document.createElement("span");
+
+        synHtml.textContent = synTekst;
+
         ord.push({
 
-          ord: ren(tr.cells[0]), forklaring: ren(tr.cells[1]), emne: emne, kapitelNavn: kapitel,
+          ord: hoved, synonymer: syn, visning: hoved + synTekst,
+
+          forklaring: ren(tr.cells[1]), emne: emne, kapitelNavn: kapitel,
 
           // til quizzen: teksten med sænket og hævet skrift, linket til stedet i bogen og afsnittets nummer
 
-          ordHtml: (link || tr.cells[0]).innerHTML, forklaringHtml: tr.cells[1].innerHTML,
+          ordHtml: (link || tr.cells[0]).innerHTML + synHtml.innerHTML, forklaringHtml: tr.cells[1].innerHTML,
 
           maal: link ? link.href : "", afsnit: 0,
 
@@ -8077,37 +8087,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
   hammerAkt.panel.appendChild(hammerHandling);
 
+  // Syntesemester havde en flise på B4 fra 30. nov.; Niels 2. dec. 2026: "Syntesemester skal udgå fra
 
-
-  // Syntesemester (Niels 30. nov. 2026) er en særudgave til B4 med kapitlets egne molekyler, så den
-
-  // bruger ikke et udvalg; flisen siger det som Byg figuren.
-
-  if (bygKapitel === "b4") {
-
-    var syntAkt = aktivitet("Syntesemester", "syntesemester", "Slå molekylerne med den rigtige gruppe.", "Bruger hele kapitlet",
-
-      "Spillet Syntesemester på kemiformler.dk åbner i en ny fane. Molekylerne dukker op i ni huller, og eleven slår dem med den " +
-
-      "rigtige funktionelle gruppe eller egenskab. Hastigheden vælges i spillet.", { udenValg: true });
-
-    syntAkt.flise.classList.add("fe-alle");
-
-    var syntHandling = el("div", "fe-handling");
-
-    var tilSynt = el("a", "fe-knap fe-fyldt fe-stor", "Åbn Syntesemester");
-
-    tilSynt.href = "https://kemiformler.dk/animationer/superanimationer/sb4.7_syntesemester/index.html#lag1";
-
-    tilSynt.target = "_blank";
-
-    tilSynt.rel = "noopener";
-
-    syntHandling.appendChild(tilSynt);
-
-    syntAkt.panel.appendChild(syntHandling);
-
-  }
+  // fagordslisten". Den findes som fane 1 i selve spillet (sb4.7_syntesemester, #lag1).
 
 
 
@@ -8207,7 +8189,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
     return {
 
-      tekst: ord.map(function (o) { return o.ord + "\t" + o.forklaring; }).join("\n"),
+      // Synonymet i parentes: Quizlet kræver ikke, at teksten i en parentes bliver skrevet.
+
+      tekst: ord.map(function (o) { return o.visning + "\t" + o.forklaring; }).join("\n"),
 
       antal: ord.length
 
@@ -8313,13 +8297,15 @@ document.addEventListener("DOMContentLoaded", function () {
 
       if (set[o.ord]) return;
 
-      if (o.ord.length > KORT_TEGN || bagside.length > KORT_TEGN) { udeladt.push(o.ord); return; }
+      if (o.visning.length > KORT_TEGN || bagside.length > KORT_TEGN) { udeladt.push(o.ord); return; }
 
       set[o.ord] = true;
 
       if (bagside !== o.forklaring) afkortet++;
 
-      kort.push(o.ord + "\t" + bagside);
+      // Med synonymet i parentes: Bundfald og Kemihammeren godtager begge svar.
+
+      kort.push(o.visning + "\t" + bagside);
 
     });
 
@@ -8583,9 +8569,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // - et fagord, som selve forklaringen nævner;
 
-  // - et fagord, der er et andet navn for det, der spørges om (salt er "Andet navn for en
+  // - et fagord, der er et andet navn for det, der spørges om (kiralt center er "Det samme som et
 
-  //   ionforbindelse", kiralt center er "Det samme som et asymmetrisk carbonatom");
+  //   asymmetrisk carbonatom"). Rene synonymer står fra 2. dec. 2026 i parentes ved fagordet
+
+  //   ("ionforbindelse (salt)") og er derfor aldrig et forkert svar for hinanden;
 
   // - det bredere ord, som det, der spørges om, ender på: ion i positiv ion, alkohol i primær alkohol,
 
@@ -8601,23 +8589,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
   var QUIZ_IKKE_SAMMEN = [
 
-    ["ædelgasreglen", "oktetreglen"],
-
     ["polymerisation", "polyaddition"],
 
     ["polymer", "makromolekyle"],
 
-    ["hydrolyse", "forsæbning"],
-
-    ["separation", "filtrering"],
-
-    ["separation", "destillation"],
-
-    ["separation", "chromatografi"],
-
-    ["TLC", "tyndtlagschromatografi"],
-
-    ["spejlbilledisomerer", "spejlbilledformer"]
+    ["hydrolyse", "forsæbning"]
 
   ];
 
@@ -9049,13 +9025,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
       "alkalimetaller", "halogener", "reaktant", "produkt", "reaktionspil", "koefficient", "tilstandssymbol",
 
-      "natriumion", "jern(II)ion", "jern(III)ion", "-id", "fluorid", "chlorid", "oxid", "sulfid",
+      "natriumion", "jern(II)ion", "jern(III)ion", "fluorid", "chlorid", "oxid", "sulfid",
 
       "nitrid", "hydroxid", "nitrat", "carbonat", "sulfat", "phosphat", "ammonium", "frit elektronpar",
 
       "enkeltbinding", "dobbeltbinding", "tripelbinding", "størrelse", "symbol", "enhed",
 
-      "volumen", "kelvin", "gaskonstanten", "opløst stof", "molær", "målekolbe", "burette", "omslag",
+      "kelvin", "gaskonstanten", "opløst stof", "molær", "målekolbe", "burette", "omslag",
 
       "uorganisk", "uforgrenet", "forgrenet", "hovedkæde", "sidegruppe", "monoumættet",
 
@@ -9063,21 +9039,19 @@ document.addEventListener("DOMContentLoaded", function () {
 
       "halvsyntetisk", "syntetisk", "copolymer", "tilsætningsstof", "plastkode", "biobaseret",
 
-      "substrat", "indstille sig", "R", "Z", "E",
+      "substrat", "R", "Z", "E",
 
-      "hydroxygruppe", "DNPH", "primær amin", "sekundær amin", "tertiær amin", "synligt lys", "hvidt lys",
+      "hydroxygruppe", "DNPH", "primær amin", "sekundær amin", "tertiær amin", "synligt lys",
 
-      "kuvette", "blindprøve", "ligefrem proportional", "lysvej", "standardopløsning", "stamopløsning",
+      "kuvette", "blindprøve", "lysvej", "standardopløsning", "stamopløsning",
 
       "lineært område", "monohydron", "middelstærk syre", "fructose", "aldose", "ketose",
 
-      "Fehling I", "Fehling II", "upolær sidekæde", "polær sidekæde", "sur sidekæde", "basisk sidekæde",
+      "essentiel aminosyre", "dipeptid", "α-helix", "β-foldeblad", "disulfidbro",
 
-      "essentiel aminosyre", "dipeptid", "α-helix", "β-foldeblad", "disulfidbro", "lægemiddel",
+      "virksomt stof", "bindingslomme", "kiralt center", "ethansyreanhydrid", "filtrering",
 
-      "virksomt stof", "bindingslomme", "kiralt center", "ethansyreanhydrid", "filtrering", "råprodukt",
-
-      "destillat", "løbevæske", "væskefront", "salicylat", "totaltryk", "molbrøk", "homogen", "heterogen",
+      "destillat", "væskefront", "salicylat", "totaltryk", "molbrøk", "homogen", "heterogen",
 
       "system", "omgivelser", "standardtegn", "naturstof", "alkylgruppe", "test", "reagens", "positiv test",
 
@@ -9101,7 +9075,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     20: [
 
-      "det periodiske system", "kemisk reaktion", "skalmodel", "ædelgasreglen", "oktetreglen", "afstemt",
+      "det periodiske system", "kemisk reaktion", "skalmodel", "ædelgasreglen", "afstemt",
 
       "ionbinding", "fældningsreaktion", "elektronparbinding", "vinklet molekyle", "elektronegativitet",
 
@@ -9115,9 +9089,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
       "syre/base-reaktion", "svag syre", "svag base", "pH", "oxidation", "reduktion", "redoxreaktion",
 
-      "oxidationstal", "offeranode", "drivhusgas", "fossile brændstoffer", "brændselscelle", "termoplast",
+      "oxidationstal", "offeranode", "drivhusgas", "fossile brændstoffer", "termoplast",
 
-      "hærdeplast", "hastighedskonstant", "aktiveringsenergi", "exoterm", "endoterm", "temperatur",
+      "hærdeplast", "hastighedskonstant", "aktiveringsenergi", "exoterm", "endoterm",
 
       "katalysator", "aktivt center", "reaktionsbrøk", "indgreb", "opløselighed", "londonbinding",
 
@@ -9161,9 +9135,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
       "mængdeberegning", "titrering", "Mohrtitrering", "vands ionprodukt", "titrerkurve", "spændingsrækken",
 
-      "korrosion", "drivhuseffekten", "havforsuring", "syreregn", "reaktionshastighed", "sammenstødsmodel",
+      "korrosion", "drivhuseffekten", "havforsuring", "syreregn", "reaktionshastighed",
 
-      "hastighedsudtryk", "energiprofil", "enzym", "ligevægt", "dynamisk ligevægt", "ligevægtskonstant",
+      "hastighedsudtryk", "energiprofil", "enzym", "ligevægt", "ligevægtskonstant",
 
       "ligevægtsloven", "Le Chateliers princip", "opløselighedsligevægt", "opløselighedsprodukt",
 
@@ -9683,7 +9657,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // SPEEDTALK_HJAELP med sit eget hjælpeord. Efter " | " kan der stå et afsnit, så hjælpeordet kun
 
-  // gælder fagordet dér (umættet betyder noget andet i Carbonhydriders reaktioner).
+  // gælder fagordet dér. (Mættet, umættet og overmættet i B2.6 havde "Opløsninger"; fra 2. dec. 2026
+
+  // hedder de mættet opløsning osv. og siger det selv.)
 
   var SPEEDTALK_HJAELP = {
 
@@ -9691,15 +9667,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     "ufuldstændig": "Forbrænding",
 
-    "eksponent": "Hastighedsudtrykket",
-
-    "kompleks": "Metalioner",
-
-    "mættet | Opløselighedsprodukt": "Opløsninger",   // Niels 20. okt. 2026
-
-    "umættet | Opløselighedsprodukt": "Opløsninger",
-
-    "overmættet | Opløselighedsprodukt": "Opløsninger"
+    "kompleks": "Metalioner"
 
   };
 

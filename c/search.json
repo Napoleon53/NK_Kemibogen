@@ -965,7 +965,7 @@
     "href": "fagord/kapitel-1.html#atomet",
     "title": "Fagord til kapitel 1",
     "section": "1.2 Atomet",
-    "text": "1.2 Atomet\n\n\n\nFagord\nForklaring\n\n\n\n\nkerne\nDen lille, tunge del i midten af atomet. Den er bygget af protoner og neutroner.\n\n\nelektron\nPartikel uden om atomets kerne. Den har ladningen −1 og vejer næsten ingenting.\n\n\nproton\nPartikel i atomets kerne med ladningen +1.\n\n\nneutron\nPartikel i atomets kerne uden ladning.\n\n\natomnummer\nAntallet af protoner i kernen. Det afgør, hvilket grundstof der er tale om.\n\n\nelektrisk neutral\nHar lige mange protoner og elektroner. De positive og negative ladninger ophæver derfor hinanden.\n\n\nisotoper\nAtomer af samme grundstof med forskelligt antal neutroner.\n\n\nnukleontal\nDet samlede antal protoner og neutroner i kernen, for eksempel 14 i carbon-14.\n\n\natommasse\nGennemsnittet af, hvad et grundstofs isotoper vejer, målt i enheden u.",
+    "text": "1.2 Atomet\n\n\n\nFagord\nForklaring\n\n\n\n\nkerne (atomkerne)\nDen lille, tunge del i midten af atomet. Den er bygget af protoner og neutroner.\n\n\nelektron\nPartikel uden om atomets kerne. Den har ladningen −1 og vejer næsten ingenting.\n\n\nproton\nPartikel i atomets kerne med ladningen +1.\n\n\nneutron\nPartikel i atomets kerne uden ladning.\n\n\natomnummer\nAntallet af protoner i kernen. Det afgør, hvilket grundstof der er tale om.\n\n\nelektrisk neutral\nHar lige mange protoner og elektroner. De positive og negative ladninger ophæver derfor hinanden.\n\n\nisotoper\nAtomer af samme grundstof med forskelligt antal neutroner.\n\n\nnukleontal\nDet samlede antal protoner og neutroner i kernen, for eksempel 14 i carbon-14.\n\n\natommasse\nGennemsnittet af, hvad et grundstofs isotoper vejer, målt i enheden u.",
     "crumbs": [
       "Kapitel 1: Atomer",
       "Fagord til kapitel 1"
@@ -976,7 +976,7 @@
     "href": "fagord/kapitel-1.html#elektronskaller-og-det-periodiske-system",
     "title": "Fagord til kapitel 1",
     "section": "1.3 Elektronskaller og det periodiske system",
-    "text": "1.3 Elektronskaller og det periodiske system\n\n\n\nFagord\nForklaring\n\n\n\n\nskalmodel\nNiels Bohrs forenklede billede af atomet. Elektronerne er fordelt i lag omkring kernen.\n\n\nskal\nEt af de lag omkring kernen, som elektronerne befinder sig i. Der er plads til 2 i det første og 8 i det næste.\n\n\nelektronstruktur\nTal i en parentes, der viser, hvor mange elektroner der er i hver skal. Chlor har (2, 8, 7).\n\n\nperiode\nVandret række i oversigten over grundstofferne. Rækkens nummer er antallet af skaller.\n\n\nhovedgruppe\nLodret kolonne, hvor atomerne har lige mange elektroner i yderste skal. Der er 8 af dem i det periodiske system.\n\n\nundergruppe\nKolonne midt i det periodiske system. Her står kun metaller, og nummeret viser ikke antallet af elektroner i yderste skal.\n\n\nvalenselektroner\nPartiklerne i atomets yderste skal. Det er dem, der er med i kemiske reaktioner.\n\n\nalkalimetaller\nGrundstofferne i hovedgruppe 1 uden hydrogen, for eksempel lithium, natrium og kalium.\n\n\nhalogener\nGrundstofferne i hovedgruppe 7, for eksempel fluor, chlor og brom.\n\n\nædelgasser\nGrundstofferne i hovedgruppe 8, for eksempel helium, neon og argon. De indgår ikke i kemiske reaktioner.\n\n\nædelgasreglen\nAtomer er mest stabile, når yderste skal ligner den hos grundstofferne i hovedgruppe 8.\n\n\noktetreglen\nAtomer er mest stabile, når de har 8 elektroner i yderste skal. Navnet kommer af tallet.",
+    "text": "1.3 Elektronskaller og det periodiske system\n\n\n\nFagord\nForklaring\n\n\n\n\nskalmodel\nNiels Bohrs forenklede billede af atomet. Elektronerne er fordelt i lag omkring kernen.\n\n\nskal (elektronskal)\nEt af de lag omkring kernen, som elektronerne befinder sig i. Der er plads til 2 i det første og 8 i det næste.\n\n\nelektronstruktur\nTal i en parentes, der viser, hvor mange elektroner der er i hver skal. Chlor har (2, 8, 7).\n\n\nperiode\nVandret række i oversigten over grundstofferne. Rækkens nummer er antallet af skaller.\n\n\nhovedgruppe\nLodret kolonne, hvor atomerne har lige mange elektroner i yderste skal. Der er 8 af dem i det periodiske system.\n\n\nundergruppe\nKolonne midt i det periodiske system. Her står kun metaller, og nummeret viser ikke antallet af elektroner i yderste skal.\n\n\nvalenselektroner\nPartiklerne i atomets yderste skal. Det er dem, der er med i kemiske reaktioner.\n\n\nalkalimetaller\nGrundstofferne i hovedgruppe 1 uden hydrogen, for eksempel lithium, natrium og kalium.\n\n\nhalogener\nGrundstofferne i hovedgruppe 7, for eksempel fluor, chlor og brom.\n\n\nædelgasser\nGrundstofferne i hovedgruppe 8, for eksempel helium, neon og argon. De indgår ikke i kemiske reaktioner.\n\n\nædelgasreglen (oktetreglen)\nAtomer er mest stabile med 8 elektroner i yderste skal ligesom i hovedgruppe 8. De mindste atomer nøjes med 2.",
     "crumbs": [
       "Kapitel 1: Atomer",
       "Fagord til kapitel 1"
@@ -1822,7 +1822,7 @@
     "href": "fagord/kapitel-2.html#ioners-navne",
     "title": "Fagord til kapitel 2",
     "section": "2.2 Ioners navne",
-    "text": "2.2 Ioners navne\n\n\n\nFagord\nForklaring\n\n\n\n\nnatriumion\nPartiklen Na+, som findes i maden. Den er ufarlig og livsnødvendig, mens selve metallet reagerer voldsomt med vand.\n\n\njern(II)ion\nPartiklen Fe2+. Tallet i parentesen viser, at ladningen er +2.\n\n\njern(III)ion\nPartiklen Fe3+. Tallet i parentesen viser, at ladningen er +3.\n\n\n-id\nDe to bogstaver, som navnet på en negativ ion ender på. Ordet ion udelades da.\n\n\nfluorid\nDen negative ion F−. Den er harmløs og findes i tandpasta.\n\n\nchlorid\nDen negative ion Cl−. Sammen med Na+ danner den køkkensalt.\n\n\noxid\nDen negative ion af oxygen, O2−. Atomet har optaget to elektroner.\n\n\nsulfid\nDen negative ion af svovl, S2−. Navnet kommer af sulfur, som er svovls internationale navn.\n\n\nnitrid\nDen negative ion af nitrogen, N3−. Atomet har optaget tre elektroner.\n\n\nsammensat ion\nGruppe af atomer, der er bundet til hinanden og har en fælles ladning. Den opfører sig som én samlet partikel.\n\n\nhydroxid\nDen sammensatte ion OH− med ladningen −1.\n\n\nnitrat\nDen sammensatte ion NO3− med ladningen −1.\n\n\ncarbonat\nDen sammensatte ion CO32− med ladningen −2.\n\n\nsulfat\nDen sammensatte ion SO42− med ladningen −2.\n\n\nphosphat\nDen sammensatte ion PO43− med ladningen −3.\n\n\nammonium\nDen sammensatte ion NH4+. Den er den eneste positive blandt de seks, der er værd at lære udenad.",
+    "text": "2.2 Ioners navne\n\n\n\nFagord\nForklaring\n\n\n\n\nnatriumion\nPartiklen Na+, som findes i maden. Den er ufarlig og livsnødvendig, mens selve metallet reagerer voldsomt med vand.\n\n\njern(II)ion\nPartiklen Fe2+. Tallet i parentesen viser, at ladningen er +2.\n\n\njern(III)ion\nPartiklen Fe3+. Tallet i parentesen viser, at ladningen er +3.\n\n\nfluorid\nDen negative ion F−. Den er harmløs og findes i tandpasta.\n\n\nchlorid\nDen negative ion Cl−. Sammen med Na+ danner den køkkensalt.\n\n\noxid\nDen negative ion af oxygen, O2−. Atomet har optaget to elektroner.\n\n\nsulfid\nDen negative ion af svovl, S2−. Navnet kommer af sulfur, som er svovls internationale navn.\n\n\nnitrid\nDen negative ion af nitrogen, N3−. Atomet har optaget tre elektroner.\n\n\nsammensat ion\nGruppe af atomer, der er bundet til hinanden og har en fælles ladning. Den opfører sig som én samlet partikel.\n\n\nhydroxid\nDen sammensatte ion OH− med ladningen −1.\n\n\nnitrat\nDen sammensatte ion NO3− med ladningen −1.\n\n\ncarbonat\nDen sammensatte ion CO32− med ladningen −2.\n\n\nsulfat\nDen sammensatte ion SO42− med ladningen −2.\n\n\nphosphat\nDen sammensatte ion PO43− med ladningen −3.\n\n\nammonium\nDen sammensatte ion NH4+. Den er den eneste positive blandt de seks, der er værd at lære udenad.",
     "crumbs": [
       "Kapitel 2: Ionforbindelser",
       "Fagord til kapitel 2"
@@ -1833,7 +1833,7 @@
     "href": "fagord/kapitel-2.html#ionforbindelser",
     "title": "Fagord til kapitel 2",
     "section": "2.3 Ionforbindelser",
-    "text": "2.3 Ionforbindelser\n\n\n\nFagord\nForklaring\n\n\n\n\nionforbindelse\nStof, der består af positive og negative partikler, som tiltrækker hinanden. Dannes typisk af et metal og et ikke-metal.\n\n\nsalt\nAndet navn for en ionforbindelse. Det, der bruges i køkkenet, hedder natriumchlorid.\n\n\nionbinding\nDen elektriske tiltrækning mellem partikler med modsat ladning, for eksempel Na+ og Cl−.\n\n\niongitter\nDet regelmæssige mønster, som partiklerne i et salt sidder tæt pakket i. De er skiftevis positive og negative.\n\n\nformelenhed\nDen mindste portion af et salt med ionerne i det rigtige forhold. I NaCl består den af én natriumion og én chloridion.",
+    "text": "2.3 Ionforbindelser\n\n\n\nFagord\nForklaring\n\n\n\n\nionforbindelse (salt)\nStof, der består af positive og negative partikler, som tiltrækker hinanden. Dannes typisk af et metal og et ikke-metal.\n\n\nionbinding\nDen elektriske tiltrækning mellem partikler med modsat ladning, for eksempel Na+ og Cl−.\n\n\niongitter\nDet regelmæssige mønster, som partiklerne i et salt sidder tæt pakket i. De er skiftevis positive og negative.\n\n\nformelenhed\nDen mindste portion af et salt med ionerne i det rigtige forhold. I NaCl består den af én natriumion og én chloridion.",
     "crumbs": [
       "Kapitel 2: Ionforbindelser",
       "Fagord til kapitel 2"
@@ -5120,7 +5120,7 @@
     "href": "fagord/kapitel-4.html#alkaners-reaktioner",
     "title": "Fagord til kapitel 4",
     "section": "4.3 Alkaners reaktioner",
-    "text": "4.3 Alkaners reaktioner\n\n\n\nFagord\nForklaring\n\n\n\n\nforbrænding\nReaktion, hvor et stof reagerer med dioxygen fra luften, og der bliver afgivet varme.\n\n\nfuldstændig\nSiges om en forbrænding, hvor der er dioxygen nok. Alt carbon bliver til carbondioxid, og alt hydrogen bliver til vand.\n\n\nafstemt\nSiges om et reaktionsskema med lige mange atomer af hver slags på begge sider af pilen. Det opnås med koefficienter foran formlerne.\n\n\nufuldstændig\nSiges om en forbrænding, hvor der er for lidt dioxygen. Der dannes også carbonmonoxid og sod, og soden gør flammen gul.\n\n\ncarbonmonoxid\nGiftig gas med formlen CO, som hverken kan ses eller lugtes. Den dannes ved forbrænding med for lidt dioxygen, og kaldes også kulilte.\n\n\nsubstitution\nReaktion, hvor et hydrogenatom i en alkan bliver skiftet ud med et chlor- eller bromatom. Den kræver lys.",
+    "text": "4.3 Alkaners reaktioner\n\n\n\nFagord\nForklaring\n\n\n\n\nforbrænding\nReaktion, hvor et stof reagerer med dioxygen fra luften, og der bliver afgivet varme.\n\n\nfuldstændig\nSiges om en forbrænding, hvor der er dioxygen nok. Alt carbon bliver til carbondioxid, og alt hydrogen bliver til vand.\n\n\nufuldstændig\nSiges om en forbrænding, hvor der er for lidt dioxygen. Der dannes også carbonmonoxid og sod, og soden gør flammen gul.\n\n\ncarbonmonoxid (kulilte)\nGiftig gas med formlen CO, som hverken kan ses eller lugtes. Den dannes ved forbrænding med for lidt dioxygen.\n\n\nsubstitution\nReaktion, hvor et hydrogenatom i en alkan bliver skiftet ud med et chlor- eller bromatom. Den kræver lys.",
     "crumbs": [
       "Kapitel 4: Organisk kemi C",
       "Fagord til kapitel 4"
@@ -5153,7 +5153,7 @@
     "href": "fagord/kapitel-4.html#fedtstoffer",
     "title": "Fagord til kapitel 4",
     "section": "4.6 Fedtstoffer",
-    "text": "4.6 Fedtstoffer\n\n\n\nFagord\nForklaring\n\n\n\n\nfedtsyre\nCarboxylsyre med en lang carbonkæde. De fleste i maden har 16 eller 18 carbonatomer.\n\n\nmonoumættet\nSiges om en fedtsyre med én dobbeltbinding. Et eksempel er oliesyre.\n\n\npolyumættet\nSiges om en fedtsyre med mere end én dobbeltbinding. Et eksempel er linolsyre.\n\n\nfedtstof\nStof bygget af ét molekyle glycerol og tre carboxylsyrer med lange kæder. Smør og olivenolie er eksempler.\n\n\nglycerol\nAlkohol med tre OH-grupper. Hver af dem kan binde en fedtsyre, så der dannes et fedtstof.\n\n\ntriglycerid\nAndet navn for et fedtstof. Navnet fortæller, hvor mange fedtsyrer der sidder i molekylet.\n\n\nhydrolyse\nSpaltning af et fedtstof til glycerol og fedtsyrer. Den bruger vand og sker blandt andet i fordøjelsen.\n\n\nolie\nFedtstof, der er flydende ved stuetemperatur. Det har mange umættede fedtsyrer med knæk på kæden.\n\n\nhærdning\nMetode, hvor dobbeltbindingerne i en planteolie reagerer med dihydrogen. Olien bliver til fast fedt, og sådan har man lavet margarine.",
+    "text": "4.6 Fedtstoffer\n\n\n\nFagord\nForklaring\n\n\n\n\nfedtsyre\nCarboxylsyre med en lang carbonkæde. De fleste i maden har 16 eller 18 carbonatomer.\n\n\nmonoumættet\nSiges om en fedtsyre med én dobbeltbinding. Et eksempel er oliesyre.\n\n\npolyumættet\nSiges om en fedtsyre med mere end én dobbeltbinding. Et eksempel er linolsyre.\n\n\nfedtstof (triglycerid)\nStof bygget af ét molekyle glycerol og tre carboxylsyrer med lange kæder. Smør og olivenolie er eksempler.\n\n\nglycerol\nAlkohol med tre OH-grupper. Hver af dem kan binde en fedtsyre, så der dannes et fedtstof.\n\n\nhydrolyse\nSpaltning af et fedtstof til glycerol og fedtsyrer. Den bruger vand og sker blandt andet i fordøjelsen.\n\n\nolie\nFedtstof, der er flydende ved stuetemperatur. Det har mange umættede fedtsyrer med knæk på kæden.\n\n\nhærdning\nMetode, hvor dobbeltbindingerne i en planteolie reagerer med dihydrogen. Olien bliver til fast fedt, og sådan har man lavet margarine.",
     "crumbs": [
       "Kapitel 4: Organisk kemi C",
       "Fagord til kapitel 4"
@@ -7022,7 +7022,7 @@
     "href": "fagord/kapitel-5.html#beregninger-i-kemi",
     "title": "Fagord til kapitel 5",
     "section": "",
-    "text": "Fagord\nForklaring\n\n\n\n\nstørrelse\nNoget, man kan måle, for eksempel masse eller volumen. Har et symbol og en enhed.\n\n\nsymbol\nBogstav, der står for en størrelse, for eksempel m for masse og V for volumen.\n\n\nenhed\nFortæller, hvad en størrelse er målt i, for eksempel gram eller milliliter.\n\n\nvolumen\nHvor meget noget fylder. Symbolet er V, og enheden er milliliter eller liter.\n\n\ndensitet\nHvor meget én milliliter af et stof vejer. Findes ved at dividere massen med volumenet.\n\n\nbetydende cifre\nDe tal i et måleresultat, der viser, hvor præcist der er målt. 10,00 g har fire, og 0,92 g/mL har to.",
+    "text": "Fagord\nForklaring\n\n\n\n\nstørrelse\nNoget, man kan måle, for eksempel masse eller volumen. Har et symbol og en enhed.\n\n\nsymbol\nBogstav, der står for en størrelse, for eksempel m for masse og V for volumen.\n\n\nenhed\nFortæller, hvad en størrelse er målt i, for eksempel gram eller milliliter.\n\n\ndensitet\nHvor meget én milliliter af et stof vejer. Findes ved at dividere massen med volumenet.\n\n\nbetydende cifre\nDe tal i et måleresultat, der viser, hvor præcist der er målt. 10,00 g har fire, og 0,92 g/mL har to.",
     "crumbs": [
       "Kapitel 5: Mængdeberegning",
       "Fagord til kapitel 5"
@@ -9770,7 +9770,7 @@
     "href": "fagord/kapitel-7.html#syrebase-titrering",
     "title": "Fagord til kapitel 7",
     "section": "7.5 Syre/base-titrering",
-    "text": "7.5 Syre/base-titrering\n\n\n\nFagord\nForklaring\n\n\n\n\nækvivalenspunkt\nDet sted i en titrering, hvor tilsat hydroxid og syre har samme stofmængde. Her springer pH flere enheder.\n\n\nphenolphthalein\nIndikator, der er farveløs under pH 8 og lyserød over pH 10. Den bruges ofte til titreringer.\n\n\nomslag\nDet øjeblik i en titrering, hvor én dråbe mere får indikatoren til at skifte farve. Med phenolphthalein bliver opløsningen svagt lyserød, og så lukkes burettens hane.\n\n\ntitrerkurve\nGraf, der viser pH som funktion af det volumen, der er tilsat fra buretten.",
+    "text": "7.5 Syre/base-titrering\n\n\n\nFagord\nForklaring\n\n\n\n\nækvivalenspunkt\nDet sted i en titrering, hvor tilsat hydroxid og syre har samme stofmængde. Her springer pH flere enheder.\n\n\nphenolphthalein\nIndikator, der er farveløs under pH 8 og lyserød over pH 10. Den bruges ofte til titreringer.\n\n\ntitrerkurve\nGraf, der viser pH som funktion af det volumen, der er tilsat fra buretten.",
     "crumbs": [
       "Kapitel 7: Syrer og baser",
       "Fagord til kapitel 7"
@@ -14427,7 +14427,7 @@
     "href": "fagord/tema-plastic.html#t2.3-fra-ethen-til-polyethen",
     "title": "Fagord til Tema: Plastic",
     "section": "T2.3 Fra ethen til polyethen",
-    "text": "T2.3 Fra ethen til polyethen\n\n\n\nFagord\nForklaring\n\n\n\n\nkrakning\nMetode, hvor lange alkaner varmes op, så kæderne knækker i mindre stykker. Nogle af stykkerne er alkener.\n\n\npolyaddition\nReaktion, hvor mange molekyler med en dobbeltbinding bliver lagt sammen til én lang kæde.\n\n\nmonomer\nEt af de små molekyler, der bliver sat sammen til en lang kæde i plast. Et eksempel er ethen.\n\n\nmakromolekyle\nKæmpestort molekyle af tusindvis af atomer, der er bundet sammen med elektronparbindinger. Al plast er bygget af dem.",
+    "text": "T2.3 Fra ethen til polyethen\n\n\n\nFagord\nForklaring\n\n\n\n\nkrakning (cracking)\nMetode, hvor lange alkaner varmes op, så kæderne knækker i mindre stykker. Nogle af stykkerne er alkener.\n\n\npolyaddition\nReaktion, hvor mange molekyler med en dobbeltbinding bliver lagt sammen til én lang kæde.\n\n\nmonomer\nEt af de små molekyler, der bliver sat sammen til en lang kæde i plast. Et eksempel er ethen.\n\n\nmakromolekyle\nKæmpestort molekyle af tusindvis af atomer, der er bundet sammen med elektronparbindinger. Al plast er bygget af dem.",
     "crumbs": [
       "Tema 2: Plastic",
       "Fagord til Tema: Plastic"
@@ -20386,7 +20386,7 @@
     "href": "fagord/stikordsregister.html#stikord-a",
     "title": "Stikordsregister",
     "section": "",
-    "text": "det absolutte nulpunkt 5.6\naddition 4.4\nafstemt 1.4, 4.3\nafvigelse 6.3\naktuel koncentration 6.2\nalbedo T3.5\nalkalimetaller 1.3\nalkan 4.1\nalken 4.4\nalkohol 4.5\nalkyn 4.4\namalgam T5.5\namfolyt 7.1\nammonium 2.2\nanimalsk fedt T1.10\naromatisk 4.4\natommasse 1.2\natomnummer 1.2\natomsymbol 1.1",
+    "text": "det absolutte nulpunkt 5.6\naddition 4.4\nafstemt 1.4\nafvigelse 6.3\naktuel koncentration 6.2\nalbedo T3.5\nalkalimetaller 1.3\nalkan 4.1\nalken 4.4\nalkohol 4.5\nalkyn 4.4\namalgam T5.5\namfolyt 7.1\nammonium 2.2\nanimalsk fedt T1.10\naromatisk 4.4\natomkerne, se kerne\natommasse 1.2\natomnummer 1.2\natomsymbol 1.1",
     "crumbs": [
       "Bilag",
       "Stikordsregister"
@@ -20408,7 +20408,7 @@
     "href": "fagord/stikordsregister.html#stikord-c",
     "title": "Stikordsregister",
     "section": "C",
-    "text": "C\n\n\ncarbonat 2.2\ncarbonhydrid 4.1\ncarbonmonoxid 4.3\ncarboxylgruppe 4.5\ncarboxylsyre 4.5\nchlorid 2.2\ncopolymer T2.5\ncycloalkan 4.4",
+    "text": "C\n\n\ncarbonat 2.2\ncarbonhydrid 4.1\ncarbonmonoxid 4.3\ncarboxylgruppe 4.5\ncarboxylsyre 4.5\nchlorid 2.2\ncopolymer T2.5\ncracking, se krakning\ncycloalkan 4.4",
     "crumbs": [
       "Bilag",
       "Stikordsregister"
@@ -20430,7 +20430,7 @@
     "href": "fagord/stikordsregister.html#stikord-e",
     "title": "Stikordsregister",
     "section": "E",
-    "text": "E\n\n\nelektrisk neutral 1.2\nelektron 1.2\nelektronegativitet 3.3\nelektronparbinding 3.1\nelektronprikformel 3.1\nelektronstruktur 1.3\nenhed 5.1\nenkeltbinding 3.1",
+    "text": "E\n\n\nelektrisk neutral 1.2\nelektron 1.2\nelektronegativitet 3.3\nelektronparbinding 3.1\nelektronprikformel 3.1\nelektronskal, se skal\nelektronstruktur 1.3\nenhed 5.1\nenkeltbinding 3.1",
     "crumbs": [
       "Bilag",
       "Stikordsregister"
@@ -20474,7 +20474,7 @@
     "href": "fagord/stikordsregister.html#stikord-i",
     "title": "Stikordsregister",
     "section": "I",
-    "text": "I\n\n\n-id 2.2\nidealgasligningen 5.6\nikke-metal 1.1\nindikator 6.3\nion 2.1\nionbinding 2.3\nionforbindelse 2.3\niongitter 2.3\nionskema 2.4\niskerne T3.8\nisomerer 4.2\nisotoper 1.2",
+    "text": "I\n\n\nidealgasligningen 5.6\nikke-metal 1.1\nindikator 6.3\nion 2.1\nionbinding 2.3\nionforbindelse 2.3\niongitter 2.3\nionskema 2.4\niskerne T3.8\nisomerer 4.2\nisotoper 1.2",
     "crumbs": [
       "Bilag",
       "Stikordsregister"
@@ -20496,7 +20496,7 @@
     "href": "fagord/stikordsregister.html#stikord-k",
     "title": "Stikordsregister",
     "section": "K",
-    "text": "K\n\n\nkalkning T4.6\nkelvin 5.6\nkemisk forbindelse 1.1\nkemisk formel 1.4\nkemisk reaktion 1.4\nkerne 1.2\nkoefficient 1.4\nkorresponderende syre/base-par 7.1\nkorrosion T5.6\nkrakning T2.3\nkvalitativ analyse 6.3\nkvantitativ analyse 6.3",
+    "text": "K\n\n\nkalkning T4.6\nkelvin 5.6\nkemisk forbindelse 1.1\nkemisk formel 1.4\nkemisk reaktion 1.4\nkerne 1.2\nkoefficient 1.4\nkorresponderende syre/base-par 7.1\nkorrosion T5.6\nkrakning T2.3\nkulilte, se carbonmonoxid\nkvalitativ analyse 6.3\nkvantitativ analyse 6.3",
     "crumbs": [
       "Bilag",
       "Stikordsregister"
@@ -20540,7 +20540,7 @@
     "href": "fagord/stikordsregister.html#stikord-o",
     "title": "Stikordsregister",
     "section": "O",
-    "text": "O\n\n\nofferanode T5.6\noktetreglen 1.3\nolie 4.6\nomslag 6.3, 7.5\nopløsning 6.1\nopløsningsmiddel 6.1\nopløst stof 6.1\norganisk kemi 4.1\noxid 2.2\noxidation 8.1\noxidationsmiddel 8.1\noxidationstal 8.3\noxoniumion 7.1",
+    "text": "O\n\n\nofferanode T5.6\noktetreglen, se ædelgasreglen\nolie 4.6\nomslag 6.3\nopløsning 6.1\nopløsningsmiddel 6.1\nopløst stof 6.1\norganisk kemi 4.1\noxid 2.2\noxidation 8.1\noxidationsmiddel 8.1\noxidationstal 8.3\noxoniumion 7.1",
     "crumbs": [
       "Bilag",
       "Stikordsregister"
@@ -20573,7 +20573,7 @@
     "href": "fagord/stikordsregister.html#stikord-s",
     "title": "Stikordsregister",
     "section": "S",
-    "text": "S\n\n\nsalt 2.3\nsammensat ion 2.2\nsidegruppe 4.2\nskal 1.3\nskalmodel 1.3\nspændingsrækken 8.2\nstofklasse 4.5\nstofmængde 5.3\nstofmængdekoncentration 6.1\nstregformel 3.1\nstærk base 7.2\nstærk syre 7.2\nstørrelse 5.1\nstål T5.4\nsubstitution 4.3\nsulfat 2.2\nsulfid 2.2\nsur 7.3\nsvag base 7.2\nsvag syre 7.2\nsymbol 5.1\nsyntetisk T2.8\nsyre 7.1\nsyre/base-indikator 7.3\nsyre/base-reaktion 7.1\nsyreregn T3.7",
+    "text": "S\n\n\nsalt, se ionforbindelse\nsammensat ion 2.2\nsidegruppe 4.2\nskal 1.3\nskalmodel 1.3\nspændingsrækken 8.2\nstofklasse 4.5\nstofmængde 5.3\nstofmængdekoncentration 6.1\nstregformel 3.1\nstærk base 7.2\nstærk syre 7.2\nstørrelse 5.1\nstål T5.4\nsubstitution 4.3\nsulfat 2.2\nsulfid 2.2\nsur 7.3\nsvag base 7.2\nsvag syre 7.2\nsymbol 5.1\nsyntetisk T2.8\nsyre 7.1\nsyre/base-indikator 7.3\nsyre/base-reaktion 7.1\nsyreregn T3.7",
     "crumbs": [
       "Bilag",
       "Stikordsregister"
@@ -20584,7 +20584,7 @@
     "href": "fagord/stikordsregister.html#stikord-t",
     "title": "Stikordsregister",
     "section": "T",
-    "text": "T\n\n\ntalforstavelse 3.2\ntermoplast T2.5\ntetraeder 3.2\ntilskuerion 2.4\ntilstandssymbol 1.4\ntilsætningsstof T2.5\ntitrering 6.3\ntitrerkurve 7.5\ntrekantet pyramide 3.2\ntriglycerid 4.6\ntripelbinding 3.1\ntryk 5.6\ntungtopløselig 2.4",
+    "text": "T\n\n\ntalforstavelse 3.2\ntermoplast T2.5\ntetraeder 3.2\ntilskuerion 2.4\ntilstandssymbol 1.4\ntilsætningsstof T2.5\ntitrering 6.3\ntitrerkurve 7.5\ntrekantet pyramide 3.2\ntriglycerid, se fedtstof\ntripelbinding 3.1\ntryk 5.6\ntungtopløselig 2.4",
     "crumbs": [
       "Bilag",
       "Stikordsregister"
@@ -20606,7 +20606,7 @@
     "href": "fagord/stikordsregister.html#stikord-v",
     "title": "Stikordsregister",
     "section": "V",
-    "text": "V\n\n\nvalenselektroner 1.3\nvands ionprodukt 7.4\nvegetabilsk fedt T1.10\nvejeanalyse 5.5\nvinklet molekyle 3.2\nvolumen 5.1\nvulkanisering T2.5",
+    "text": "V\n\n\nvalenselektroner 1.3\nvands ionprodukt 7.4\nvegetabilsk fedt T1.10\nvejeanalyse 5.5\nvinklet molekyle 3.2\nvulkanisering T2.5",
     "crumbs": [
       "Bilag",
       "Stikordsregister"
