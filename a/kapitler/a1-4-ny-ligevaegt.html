@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-8784db57fa135baffe3d485ce1e002cd.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-b45cb47ac3d30500ca424ba75c669966.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -1368,6 +1368,21 @@ Figur&nbsp;A1.8: Rumfanget halveres efter 20 sekunder, så begge partialtryk for
 </figcaption>
 </figure>
 </div>
+<p>Forskydningen i eksemplet følger en regel, der gælder for alle ligevægte med gasser.</p>
+<div class="callout callout-style-default callout-important callout-titled" title="Reglen for rumfang">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Vigtigt</span>Reglen for rumfang
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Gøres rumfanget mindre, forskydes ligevægten mod den side, der har færrest gasmolekyler. Gøres rumfanget større, forskydes ligevægten mod den side, der har flest gasmolekyler.</p>
+</div>
+</div>
+<p>Antallet af gasmolekyler finder du ved at lægge koefficienterne sammen for de stoffer, der er mærket (g). Reglen stemmer med Le Chateliers princip. Når rumfanget gøres mindre, modvirker forskydningen trykstigningen, fordi der bliver færre gasmolekyler.</p>
 <div class="callout callout-style-default callout-important callout-titled" title="Lige mange gasmolekyler på begge sider">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1557,7 +1572,7 @@ n(\text{ester}) = 0{,}667\ \mathrm{mol} + 0{,}178\ \mathrm{mol} = 0{,}845\ \math
 <ul>
 <li>Den nye ligevægt efter et indgreb beregnes med et SÆL-skema, hvor rækken Start er blandingen lige efter indgrebet.</li>
 <li>Reaktionsbrøken lige efter indgrebet viser, i hvilken retning ligevægten forskydes.</li>
-<li>Halveres rumfanget, bliver alle partialtryk dobbelt så store lige efter indgrebet.</li>
+<li>Halveres rumfanget, bliver alle partialtryk dobbelt så store, og ligevægten forskydes mod færrest gasmolekyler.</li>
 <li>Ligevægtskonstanten er den samme før og efter, medmindre temperaturen ændres.</li>
 <li>Forskydningen modvirker indgrebet, men ophæver det som regel ikke helt.</li>
 </ul>
@@ -4033,6 +4048,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // afsnit 1, opgaver 1, afsnit 2, opgaver 2 osv., og efter de sidste opgaver kommer fagord og repetition som før.
 
+  // Fra 4. dec. 2026 springer teorisiderne opgaverne over (se herunder).
+
   // Afsnit og opgaver parres efter filnavnet (kapitler/b5-3-....html og opgaver/b5-3-opgaver.html). Menuen er uændret.
 
   // Kører før lavKapitel, som omdøber og flytter opgavelinjerne i menuen.
@@ -4107,9 +4124,31 @@ document.addEventListener("DOMContentLoaded", function () {
 
     for (var j = sidsteOpgave + 1; j < punkter.length && !efter; j++) efter = punkter[j].querySelector("a.sidebar-link");
 
-    var forrige = her > 0 ? raekke[her - 1] : null;
+    // Teorisider (Niels 4. dec. 2026: pilene skal gå "hen til teorisiderne ... og ikke opgaverne"): forrige og næste
 
-    var naeste = her < raekke.length - 1 ? raekke[her + 1] : efter;
+    // afsnit, og efter kapitlets sidste afsnit fagord. Opgaverne har deres eget link lige over pilene. Første afsnit
+
+    // beholder Quartos pil tilbage til kapitelindledningen. Opgavesiderne er uændrede: tilbage til deres eget afsnit og
+
+    // frem til næste afsnit.
+
+    var i = afsnit.indexOf(raekke[her]);
+
+    var forrige, naeste;
+
+    if (i >= 0) {
+
+      forrige = i > 0 ? afsnit[i - 1] : null;
+
+      naeste = i < afsnit.length - 1 ? afsnit[i + 1] : efter;
+
+    } else {
+
+      forrige = her > 0 ? raekke[her - 1] : null;
+
+      naeste = her < raekke.length - 1 ? raekke[her + 1] : efter;
+
+    }
 
     if (forrige) saetPil(nav, "previous", forrige);
 
@@ -4117,9 +4156,125 @@ document.addEventListener("DOMContentLoaded", function () {
 
   }
 
-  function saetPil(nav, side, kilde) {
+  // Kuriøs kemi (Niels 6. dec. 2026: "Når man er i kuriosa-siderne skal pilene nede i bunden linke til næste sæt af
 
-    var tekst = (kilde.querySelector(".menu-text") || kilde).textContent.trim();
+  // kuriosa.. ikke til næste tema i bogen"; samme aften blev navnet Kuriøs kemi, og siderne kom under Øvrige
+
+  // materialer): pilene går fra forsiden (kuriosa/index.html) gennem siderne til hvert kapitel i menuens rækkefølge, og
+
+  // teksten er "Kuriøs kemi til kapitel 2". Forsiden har ingen pil tilbage og den sidste side ingen pil frem. Kør før
+
+  // start() tager siderne til hvert kapitel ud af menuen.
+
+  function kuriosaPile() {
+
+    var nav = document.querySelector("nav.page-navigation");
+
+    if (!nav) return;
+
+    var sider = Array.prototype.filter.call(document.querySelectorAll("#quarto-sidebar a.sidebar-link"), function (a) {
+
+      // Quarto skriver forsidens adresse som "kuriosa/" på hjemmesiden, så både "kuriosa/" og "kuriosa/index.html" tæller.
+
+      return /(^|\/)kuriosa\/((index|kapitel-[^\/#]*)\.html)?$/.test(a.getAttribute("href") || "");
+
+    });
+
+    var her = -1;
+
+    sider.forEach(function (a, i) { if (a.classList.contains("active")) her = i; });
+
+    if (her < 0) return;
+
+    if (her > 0) kuriosaTilbage(sider[0]);
+
+    function tekst(a) {
+
+      var m = (a.getAttribute("href") || "").match(/kapitel-([ab]?\d+)\.html/i);
+
+      return m ? "Kuriøs kemi til kapitel " + m[1].toUpperCase() : "Kuriøs kemi";
+
+    }
+
+    ["previous", "next"].forEach(function (side) {
+
+      var j = side === "previous" ? her - 1 : her + 1;
+
+      if (j >= 0 && j < sider.length) saetPil(nav, side, sider[j], tekst(sider[j]));
+
+      else {
+
+        var boks = nav.querySelector(".nav-page-" + side);
+
+        if (boks) boks.innerHTML = "";
+
+      }
+
+    });
+
+  }
+
+  // Vejen tilbage til oversigten (Niels 6. dec. 2026: "sørge for, at man nemt kan komme tilbage til hovedmenuen"): på
+
+  // siderne til hvert kapitel står linket "Alle historier i Kuriøs kemi" øverst og bliver stående, når man ruller (man
+
+  // lander ofte midt på siden ved én historie fra et afsnit). Brødkrummen får også Kuriøs kemi med.
+
+  function kuriosaTilbage(forside) {
+
+    var main = document.querySelector("main.content") || document.querySelector("main");
+
+    if (!main || main.querySelector(".kurioes-tilbage")) return;
+
+    var href = forside.getAttribute("href");
+
+    var bjaelke = document.createElement("div");
+
+    bjaelke.className = "kurioes-tilbage-bjaelke";
+
+    var a = document.createElement("a");
+
+    a.className = "kurioes-tilbage";
+
+    a.setAttribute("href", href);
+
+    var pil = document.createElement("i");
+
+    pil.className = "bi bi-arrow-left-short";
+
+    a.appendChild(pil);
+
+    a.appendChild(document.createTextNode(" Alle historier i Kuriøs kemi"));
+
+    bjaelke.appendChild(a);
+
+    main.insertBefore(bjaelke, main.firstChild);
+
+    var krumme = main.querySelector("ol.breadcrumb li.breadcrumb-item");
+
+    if (krumme) {
+
+      var li = document.createElement("li");
+
+      li.className = "breadcrumb-item";
+
+      var k = document.createElement("a");
+
+      k.setAttribute("href", href);
+
+      k.textContent = "Kuriøs kemi";
+
+      li.appendChild(k);
+
+      krumme.parentNode.insertBefore(li, krumme.nextSibling);
+
+    }
+
+  }
+
+  function saetPil(nav, side, kilde, egenTekst) {
+
+    var tekst = egenTekst || (kilde.querySelector(".menu-text") || kilde).textContent.trim();
 
     var boks = nav.querySelector(".nav-page-" + side);
 
@@ -4167,6 +4322,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
     Array.prototype.forEach.call(document.querySelectorAll("#quarto-sidebar ul.sidebar-section.depth1"), bundpile);
 
+    kuriosaPile();
+
     Array.prototype.forEach.call(document.querySelectorAll("#quarto-sidebar ul.sidebar-section.depth1"), lavKapitel);
 
     // De små temaer har ingen opgavesider, men fagordssiden hedder også bare "Fagord" dér.
@@ -4209,15 +4366,33 @@ document.addEventListener("DOMContentLoaded", function () {
 
       var aktiv = false;
 
+      // Kuriøs kemi til hvert kapitel tages også ud; står man på en af dem, er forsiden Kuriøs kemi fremhævet.
+
+      var kforside = Array.prototype.filter.call(del.querySelectorAll("a.sidebar-link"), function (a) {
+
+        return /(^|\/)kuriosa\/(index\.html)?$/.test(a.getAttribute("href") || "");
+
+      })[0];
+
+      var kaktiv = false;
+
       Array.prototype.slice.call(del.children).forEach(function (p) {
 
         var a = p.querySelector("a.sidebar-link");
 
         if (!a || a === liste) return;
 
-        if (/(^|\/)oevelser\/[^\/]*\.html/.test(a.getAttribute("href") || "")) {
+        var href = a.getAttribute("href") || "";
+
+        if (/(^|\/)oevelser\/[^\/]*\.html/.test(href)) {
 
           if (a.classList.contains("active")) aktiv = true;
+
+          p.remove();
+
+        } else if (kforside && /(^|\/)kuriosa\/kapitel-[^\/]*\.html/.test(href)) {
+
+          if (a.classList.contains("active")) kaktiv = true;
 
           p.remove();
 
@@ -4226,6 +4401,8 @@ document.addEventListener("DOMContentLoaded", function () {
       });
 
       if (aktiv) { liste.classList.add("active"); liste.setAttribute("aria-current", "page"); }
+
+      if (kaktiv) { kforside.classList.add("active"); kforside.setAttribute("aria-current", "page"); }
 
     }
 

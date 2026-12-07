@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-8784db57fa135baffe3d485ce1e002cd.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-b45cb47ac3d30500ca424ba75c669966.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -1907,7 +1907,7 @@ m(\text{ascorbinsyre}) = c \cdot V = 420\ \dfrac{\mathrm{mg}}{\mathrm{L}} \cdot 
 </div>
 <div id="callout-23" class="callout-23-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Regressionen for paracetamol giver hældningen 21,28 L/mg og skæringen 5,9. Koncentrationen i opløsning B er (areal − skæring) / hældning. Opløsning A er 20 gange så koncentreret som opløsning B. Hele tabletten er opløst i de 500,0 mL = 0,5000 L af opløsning A, så massen af paracetamol er <em>m</em> = <em>c</em> · <em>V</em>.</p>
+<p>Regressionen for paracetamol giver hældningen 21,28 (mg/L)<sup>−1</sup> og skæringen 5,9. Koncentrationen i opløsning B er (areal − skæring) / hældning. Opløsning A er 20 gange så koncentreret som opløsning B. Hele tabletten er opløst i de 500,0 mL = 0,5000 L af opløsning A, så massen af paracetamol er <em>m</em> = <em>c</em> · <em>V</em>.</p>
 <p>Til spørgsmål d: Sammenlign arealet 17 880 med arealet af den største standard med paracetamol. Du kan begynde sådan: “Arealet ligger langt over …, og man ved ikke, om …”</p>
 </div>
 </div>
@@ -1939,14 +1939,14 @@ Figur&nbsp;2: Standardkurven for paracetamol med den bedste rette linje.
 </div>
 <p>Lineær regression giver modellen</p>
 <p><span class="math display">\[
-\text{areal} = 21{,}28\ \dfrac{\mathrm{L}}{\mathrm{mg}} \cdot c(\mathrm{paracetamol}) + 5{,}9
+\text{areal} = 21{,}28\ \left(\dfrac{\mathrm{mg}}{\mathrm{L}}\right)^{-1} \cdot c(\mathrm{paracetamol}) + 5{,}9
 \]</span></p>
 <p>Punkterne ligger tæt på linjen og tilfældigt omkring den, og <em>r</em><sup>2</sup> = 0,9998. Modellen beskriver målingerne godt.</p>
 <ol start="2" type="a">
 <li>Arealet for opløsning B sættes ind i modellen:</li>
 </ol>
 <p><span class="math display">\[
-c(\mathrm{paracetamol}) = \frac{1051 - 5{,}9}{21{,}28\ \dfrac{\mathrm{L}}{\mathrm{mg}}} = 49{,}1\ \dfrac{\mathrm{mg}}{\mathrm{L}}
+c(\mathrm{paracetamol}) = \frac{1051 - 5{,}9}{21{,}28\ \left(\dfrac{\mathrm{mg}}{\mathrm{L}}\right)^{-1}} = 49{,}1\ \dfrac{\mathrm{mg}}{\mathrm{L}}
 \]</span></p>
 <p>Arealet 1051 ligger mellem den mindste og den største standard, så modellen kan bruges.</p>
 <ol start="3" type="a">
@@ -2077,7 +2077,7 @@ Figur&nbsp;3: De fire parabener og chromatogrammet af udtrækket fra håndcremen
 </div>
 <div id="callout-26" class="callout-26-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Top B i chromatogrammet af håndcremen har retentionstiden 2,6 min ligesom standarden med methylparaben, og arealet er 812. Regressionen for methylparaben giver hældningen 32,37 L/mg og skæringen −3,7. Find koncentrationen i udtrækket, derefter massen af methylparaben i de 100,0 mL = 0,1000 L, og divider til sidst med massen af håndcremen, 1,00 g = 1000 mg.</p>
+<p>Top B i chromatogrammet af håndcremen har retentionstiden 2,6 min ligesom standarden med methylparaben, og arealet er 812. Regressionen for methylparaben giver hældningen 32,37 (mg/L)<sup>−1</sup> og skæringen −3,7. Find koncentrationen i udtrækket, derefter massen af methylparaben i de 100,0 mL = 0,1000 L, og divider til sidst med massen af håndcremen, 1,00 g = 1000 mg.</p>
 <p>Du kan begynde forklaringen i spørgsmål b sådan: “De fire parabener har de samme polære grupper: … Forskellen er … Jo længere carbonkæde, jo … Den stationære fase er …, så …”</p>
 </div>
 </div>
@@ -2147,12 +2147,12 @@ Figur&nbsp;4: Standardkurven for methylparaben med den bedste rette linje.
 </div>
 <p>Lineær regression giver modellen</p>
 <p><span class="math display">\[
-\text{areal} = 32{,}37\ \dfrac{\mathrm{L}}{\mathrm{mg}} \cdot c(\mathrm{methylparaben}) - 3{,}7
+\text{areal} = 32{,}37\ \left(\dfrac{\mathrm{mg}}{\mathrm{L}}\right)^{-1} \cdot c(\mathrm{methylparaben}) - 3{,}7
 \]</span></p>
 <p>Punkterne ligger tæt på linjen og tilfældigt omkring den, og <em>r</em><sup>2</sup> = 0,9995. Modellen beskriver målingerne godt.</p>
 <p>Top B er methylparaben og har arealet 812. Arealet ligger mellem den mindste og den største standard. Koncentrationen i udtrækket er</p>
 <p><span class="math display">\[
-c(\mathrm{methylparaben}) = \frac{812 - (-3{,}7)}{32{,}37\ \dfrac{\mathrm{L}}{\mathrm{mg}}} = 25{,}2\ \dfrac{\mathrm{mg}}{\mathrm{L}}
+c(\mathrm{methylparaben}) = \frac{812 - (-3{,}7)}{32{,}37\ \left(\dfrac{\mathrm{mg}}{\mathrm{L}}\right)^{-1}} = 25{,}2\ \dfrac{\mathrm{mg}}{\mathrm{L}}
 \]</span></p>
 <p>Udtrækket fylder 100,0 mL = 0,1000 L:</p>
 <p><span class="math display">\[
@@ -2445,7 +2445,7 @@ Figur&nbsp;7: Vanillin og ethylvanillin og chromatogrammet af opløsning B af va
 </div>
 <div id="callout-32" class="callout-32-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Top A i chromatogrammet af opløsning B har retentionstiden 3,2 min ligesom standarden med vanillin, og arealet er 602. Regressionen for vanillin giver hældningen 47,96 L/mg og skæringen −2,2. Opløsning A er 10 gange så koncentreret som opløsning B, og massen af vanillin i de 100,0 mL = 0,1000 L af opløsning A er <em>m</em> = <em>c</em> · <em>V</em>. Den masse kommer fra 2,00 g vaniljesukker.</p>
+<p>Top A i chromatogrammet af opløsning B har retentionstiden 3,2 min ligesom standarden med vanillin, og arealet er 602. Regressionen for vanillin giver hældningen 47,96 (mg/L)<sup>−1</sup> og skæringen −2,2. Opløsning A er 10 gange så koncentreret som opløsning B, og massen af vanillin i de 100,0 mL = 0,1000 L af opløsning A er <em>m</em> = <em>c</em> · <em>V</em>. Den masse kommer fra 2,00 g vaniljesukker.</p>
 <p>Til spørgsmål d: Beregn, hvor meget vanillin 5 g ægte vanilje højst kan give, og se på, hvad top B i chromatogrammet er. Du kan begynde sådan: “Top B har samme retentionstid som …, og det stof … 100 g vaniljesukker med 5 % vanilje indeholder … g vanilje, som højst kan give …”</p>
 </div>
 </div>
@@ -2486,12 +2486,12 @@ Figur&nbsp;8: Standardkurven for vanillin med den bedste rette linje.
 </div>
 <p>Lineær regression giver modellen</p>
 <p><span class="math display">\[
-\text{areal} = 47{,}96\ \dfrac{\mathrm{L}}{\mathrm{mg}} \cdot c(\mathrm{vanillin}) - 2{,}2
+\text{areal} = 47{,}96\ \left(\dfrac{\mathrm{mg}}{\mathrm{L}}\right)^{-1} \cdot c(\mathrm{vanillin}) - 2{,}2
 \]</span></p>
 <p>Punkterne ligger tæt på linjen og tilfældigt omkring den, og <em>r</em><sup>2</sup> = 0,9998. Modellen beskriver målingerne godt.</p>
 <p>Top A har samme retentionstid som standarden med vanillin, 3,2 min, og arealet er 602. Arealet ligger mellem den mindste og den største standard. Koncentrationen i opløsning B er</p>
 <p><span class="math display">\[
-c(\mathrm{vanillin}) = \frac{602 - (-2{,}2)}{47{,}96\ \dfrac{\mathrm{L}}{\mathrm{mg}}} = 12{,}6\ \dfrac{\mathrm{mg}}{\mathrm{L}}
+c(\mathrm{vanillin}) = \frac{602 - (-2{,}2)}{47{,}96\ \left(\dfrac{\mathrm{mg}}{\mathrm{L}}\right)^{-1}} = 12{,}6\ \dfrac{\mathrm{mg}}{\mathrm{L}}
 \]</span></p>
 <p>Opløsning A er 10 gange så koncentreret som opløsning B:</p>
 <p><span class="math display">\[
@@ -4983,6 +4983,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // afsnit 1, opgaver 1, afsnit 2, opgaver 2 osv., og efter de sidste opgaver kommer fagord og repetition som før.
 
+  // Fra 4. dec. 2026 springer teorisiderne opgaverne over (se herunder).
+
   // Afsnit og opgaver parres efter filnavnet (kapitler/b5-3-....html og opgaver/b5-3-opgaver.html). Menuen er uændret.
 
   // Kører før lavKapitel, som omdøber og flytter opgavelinjerne i menuen.
@@ -5057,9 +5059,31 @@ document.addEventListener("DOMContentLoaded", function () {
 
     for (var j = sidsteOpgave + 1; j < punkter.length && !efter; j++) efter = punkter[j].querySelector("a.sidebar-link");
 
-    var forrige = her > 0 ? raekke[her - 1] : null;
+    // Teorisider (Niels 4. dec. 2026: pilene skal gå "hen til teorisiderne ... og ikke opgaverne"): forrige og næste
 
-    var naeste = her < raekke.length - 1 ? raekke[her + 1] : efter;
+    // afsnit, og efter kapitlets sidste afsnit fagord. Opgaverne har deres eget link lige over pilene. Første afsnit
+
+    // beholder Quartos pil tilbage til kapitelindledningen. Opgavesiderne er uændrede: tilbage til deres eget afsnit og
+
+    // frem til næste afsnit.
+
+    var i = afsnit.indexOf(raekke[her]);
+
+    var forrige, naeste;
+
+    if (i >= 0) {
+
+      forrige = i > 0 ? afsnit[i - 1] : null;
+
+      naeste = i < afsnit.length - 1 ? afsnit[i + 1] : efter;
+
+    } else {
+
+      forrige = her > 0 ? raekke[her - 1] : null;
+
+      naeste = her < raekke.length - 1 ? raekke[her + 1] : efter;
+
+    }
 
     if (forrige) saetPil(nav, "previous", forrige);
 
@@ -5067,9 +5091,125 @@ document.addEventListener("DOMContentLoaded", function () {
 
   }
 
-  function saetPil(nav, side, kilde) {
+  // Kuriøs kemi (Niels 6. dec. 2026: "Når man er i kuriosa-siderne skal pilene nede i bunden linke til næste sæt af
 
-    var tekst = (kilde.querySelector(".menu-text") || kilde).textContent.trim();
+  // kuriosa.. ikke til næste tema i bogen"; samme aften blev navnet Kuriøs kemi, og siderne kom under Øvrige
+
+  // materialer): pilene går fra forsiden (kuriosa/index.html) gennem siderne til hvert kapitel i menuens rækkefølge, og
+
+  // teksten er "Kuriøs kemi til kapitel 2". Forsiden har ingen pil tilbage og den sidste side ingen pil frem. Kør før
+
+  // start() tager siderne til hvert kapitel ud af menuen.
+
+  function kuriosaPile() {
+
+    var nav = document.querySelector("nav.page-navigation");
+
+    if (!nav) return;
+
+    var sider = Array.prototype.filter.call(document.querySelectorAll("#quarto-sidebar a.sidebar-link"), function (a) {
+
+      // Quarto skriver forsidens adresse som "kuriosa/" på hjemmesiden, så både "kuriosa/" og "kuriosa/index.html" tæller.
+
+      return /(^|\/)kuriosa\/((index|kapitel-[^\/#]*)\.html)?$/.test(a.getAttribute("href") || "");
+
+    });
+
+    var her = -1;
+
+    sider.forEach(function (a, i) { if (a.classList.contains("active")) her = i; });
+
+    if (her < 0) return;
+
+    if (her > 0) kuriosaTilbage(sider[0]);
+
+    function tekst(a) {
+
+      var m = (a.getAttribute("href") || "").match(/kapitel-([ab]?\d+)\.html/i);
+
+      return m ? "Kuriøs kemi til kapitel " + m[1].toUpperCase() : "Kuriøs kemi";
+
+    }
+
+    ["previous", "next"].forEach(function (side) {
+
+      var j = side === "previous" ? her - 1 : her + 1;
+
+      if (j >= 0 && j < sider.length) saetPil(nav, side, sider[j], tekst(sider[j]));
+
+      else {
+
+        var boks = nav.querySelector(".nav-page-" + side);
+
+        if (boks) boks.innerHTML = "";
+
+      }
+
+    });
+
+  }
+
+  // Vejen tilbage til oversigten (Niels 6. dec. 2026: "sørge for, at man nemt kan komme tilbage til hovedmenuen"): på
+
+  // siderne til hvert kapitel står linket "Alle historier i Kuriøs kemi" øverst og bliver stående, når man ruller (man
+
+  // lander ofte midt på siden ved én historie fra et afsnit). Brødkrummen får også Kuriøs kemi med.
+
+  function kuriosaTilbage(forside) {
+
+    var main = document.querySelector("main.content") || document.querySelector("main");
+
+    if (!main || main.querySelector(".kurioes-tilbage")) return;
+
+    var href = forside.getAttribute("href");
+
+    var bjaelke = document.createElement("div");
+
+    bjaelke.className = "kurioes-tilbage-bjaelke";
+
+    var a = document.createElement("a");
+
+    a.className = "kurioes-tilbage";
+
+    a.setAttribute("href", href);
+
+    var pil = document.createElement("i");
+
+    pil.className = "bi bi-arrow-left-short";
+
+    a.appendChild(pil);
+
+    a.appendChild(document.createTextNode(" Alle historier i Kuriøs kemi"));
+
+    bjaelke.appendChild(a);
+
+    main.insertBefore(bjaelke, main.firstChild);
+
+    var krumme = main.querySelector("ol.breadcrumb li.breadcrumb-item");
+
+    if (krumme) {
+
+      var li = document.createElement("li");
+
+      li.className = "breadcrumb-item";
+
+      var k = document.createElement("a");
+
+      k.setAttribute("href", href);
+
+      k.textContent = "Kuriøs kemi";
+
+      li.appendChild(k);
+
+      krumme.parentNode.insertBefore(li, krumme.nextSibling);
+
+    }
+
+  }
+
+  function saetPil(nav, side, kilde, egenTekst) {
+
+    var tekst = egenTekst || (kilde.querySelector(".menu-text") || kilde).textContent.trim();
 
     var boks = nav.querySelector(".nav-page-" + side);
 
@@ -5117,6 +5257,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
     Array.prototype.forEach.call(document.querySelectorAll("#quarto-sidebar ul.sidebar-section.depth1"), bundpile);
 
+    kuriosaPile();
+
     Array.prototype.forEach.call(document.querySelectorAll("#quarto-sidebar ul.sidebar-section.depth1"), lavKapitel);
 
     // De små temaer har ingen opgavesider, men fagordssiden hedder også bare "Fagord" dér.
@@ -5159,15 +5301,33 @@ document.addEventListener("DOMContentLoaded", function () {
 
       var aktiv = false;
 
+      // Kuriøs kemi til hvert kapitel tages også ud; står man på en af dem, er forsiden Kuriøs kemi fremhævet.
+
+      var kforside = Array.prototype.filter.call(del.querySelectorAll("a.sidebar-link"), function (a) {
+
+        return /(^|\/)kuriosa\/(index\.html)?$/.test(a.getAttribute("href") || "");
+
+      })[0];
+
+      var kaktiv = false;
+
       Array.prototype.slice.call(del.children).forEach(function (p) {
 
         var a = p.querySelector("a.sidebar-link");
 
         if (!a || a === liste) return;
 
-        if (/(^|\/)oevelser\/[^\/]*\.html/.test(a.getAttribute("href") || "")) {
+        var href = a.getAttribute("href") || "";
+
+        if (/(^|\/)oevelser\/[^\/]*\.html/.test(href)) {
 
           if (a.classList.contains("active")) aktiv = true;
+
+          p.remove();
+
+        } else if (kforside && /(^|\/)kuriosa\/kapitel-[^\/]*\.html/.test(href)) {
+
+          if (a.classList.contains("active")) kaktiv = true;
 
           p.remove();
 
@@ -5176,6 +5336,8 @@ document.addEventListener("DOMContentLoaded", function () {
       });
 
       if (aktiv) { liste.classList.add("active"); liste.setAttribute("aria-current", "page"); }
+
+      if (kaktiv) { kforside.classList.add("active"); kforside.setAttribute("aria-current", "page"); }
 
     }
 
