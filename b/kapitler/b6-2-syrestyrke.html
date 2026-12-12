@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-d94d5dc3a44457d656ad12ececd5f588.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-8ce425998c3aa0031b1790a8a1f9ca2b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -1285,6 +1285,12 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../oevelser/b4-2a-destillering-af-vin.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Demoforsøg B4.2a: Destillering af vin</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../oevelser/b4-3-dnph-og-tollens-test.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Øvelse B4.3: DNPH og Tollens’ test</span></a>
   </div>
@@ -1440,28 +1446,27 @@ window.Quarto = {
 </header>
 
 
-<p>På B-niveau beskrives både syrers og basers styrke med en ligevægtskonstant. Konstanterne bygger på ligevægtsloven og bruges til at beregne pH i resten af kapitlet.</p>
+<p>På B-niveau beskrives både syrers og basers styrke med en ligevægtskonstant, hvilket gør det muligt at beregne den præcise pH-værdi i en vandig opløsning med en syre.</p>
 <section id="syrestyrkekonstanten-viser-hvor-stærk-syren-er" class="level2">
 <h2 class="anchored" data-anchor-id="syrestyrkekonstanten-viser-hvor-stærk-syren-er">Syrestyrkekonstanten viser, hvor stærk syren er</h2>
-<p>En syre, S, reagerer med vand og danner sin korresponderende base, B, og en oxoniumion:</p>
+<p>En syre, S, reagerer med vand og danner sin korresponderende base, B, og en oxoniumion. Reaktionen er en kemisk ligevægt:</p>
 <div class="reaktion">
 <p>S(aq) + H<sub>2</sub>O(l) ⇌ B(aq) + H<sub>3</sub>O<sup>+</sup>(aq)</p>
 </div>
-<p>Ligevægtskonstanten for reaktionen kaldes <span id="ord-syrestyrkekonstanten" class="fagord-anker"><strong>syrestyrkekonstanten</strong></span>, <em>K</em><sub>s</sub>. Vand er opløsningsmidlet og indgår ikke i reaktionsbrøken.</p>
+<p>Ligevægtskonstanten for reaktionen kaldes <span id="ord-syrestyrkekonstanten" class="fagord-anker"><strong>syrestyrkekonstanten</strong></span>, <em>K</em><sub>s</sub>, og udtrykket for <em>K</em><sub>s</sub> opskrives efter ligevægtsloven. Vand er opløsningsmidlet og indgår ikke i reaktionsbrøken.</p>
 <p><span class="math display">\[
 K_\mathrm{s} = \frac{[\mathrm{B}] \cdot [\mathrm{H_3O^+}]}{[\mathrm{S}]}
 \]</span></p>
-<p>Enheden er M. For ethansyre gælder ved 25 °C:</p>
+<p><em>K</em><sub>s</sub> har enheden M, fordi der står to koncentrationer over brøkstregen og kun én under. For ethansyre, CH<sub>3</sub>COOH, er den korresponderende base ethanoat-ionen, CH<sub>3</sub>COO<sup>−</sup>. Ved 25 °C er syrestyrkekonstanten for ethansyre</p>
 <p><span class="math display">\[
 K_\mathrm{s} = \frac{[\mathrm{CH_3COO^-}] \cdot [\mathrm{H_3O^+}]}{[\mathrm{CH_3COOH}]} = 1{,}74 \cdot 10^{-5}\ \mathrm{M}
 \]</span></p>
 <p>Jo større <em>K</em><sub>s</sub> er, jo længere ligger ligevægten mod højre, og jo stærkere er syren.</p>
-<p>Syrestyrkekonstanter spænder over mange tierpotenser. Derfor bruger man ofte <span id="ord-syrestyrkeeksponenten" class="fagord-anker"><strong>syrestyrkeeksponenten</strong></span>, p<em>K</em><sub>s</sub>, som defineres på samme måde som pH:</p>
+<p>Syrestyrkekonstanter spænder over mange tierpotenser, fra 1 · 10<sup>7</sup> M for saltsyre til 4,7 · 10<sup>−11</sup> M for hydrogencarbonat. Derfor bruger man ofte <span id="ord-syrestyrkeeksponenten" class="fagord-anker"><strong>syrestyrkeeksponenten</strong></span>, p<em>K</em><sub>s</sub>, som defineres på samme måde som pH:</p>
 <p><span class="math display">\[
 \mathrm{p}K_\mathrm{s} = -\log K_\mathrm{s} \qquad\qquad K_\mathrm{s} = 10^{-\mathrm{p}K_\mathrm{s}}\ \mathrm{M}
 \]</span></p>
-<p>For ethansyre er p<em>K</em><sub>s</sub> = −log(1,74 · 10<sup>−5</sup>) = 4,76.</p>
-<p>En stor <em>K</em><sub>s</sub> giver en lille p<em>K</em><sub>s</sub>, så jo lavere p<em>K</em><sub>s</sub> er, jo stærkere er syren. Én enhed i p<em>K</em><sub>s</sub> svarer til en faktor 10 i <em>K</em><sub>s</sub>.</p>
+<p>For ethansyre er p<em>K</em><sub>s</sub> = −log(1,74 · 10<sup>−5</sup>) = 4,76. En stor <em>K</em><sub>s</sub> giver en lille p<em>K</em><sub>s</sub>, så jo lavere p<em>K</em><sub>s</sub> er, jo stærkere er syren. Én enhed i p<em>K</em><sub>s</sub> svarer til en faktor 10 i <em>K</em><sub>s</sub>. Methansyre har p<em>K</em><sub>s</sub> = 3,75, så dens <em>K</em><sub>s</sub> er omkring 10 gange større end ethansyres.</p>
 <p>Ud fra p<em>K</em><sub>s</sub> inddeles syrerne i stærke, middelstærke, svage og meget svage syrer.</p>
 <div id="fig-b6-pks-skala" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1552,8 +1557,12 @@ Figur&nbsp;B6.6: Inddelingen af syrer efter p<em>K</em><sub>s</sub> med syv syre
 </table>
 </div>
 <p>Værdierne gælder ved 25 °C. For de polyhydrone syrer gælder <em>K</em><sub>s</sub> og p<em>K</em><sub>s</sub> det første trin, hvor syren afgiver sin første hydron.</p>
-<p>En stærk syre har p<em>K</em><sub>s</sub> under 0. I en fortyndet opløsning har så godt som alle syremolekylerne afgivet deres hydron til vand. De <span id="ord-middelstaerke-syrer" class="fagord-anker"><strong>middelstærke syrer</strong></span> har p<em>K</em><sub>s</sub> mellem 0 og 4. En svag syre har p<em>K</em><sub>s</sub> mellem 4 og 10. I en vandig opløsning på for eksempel 0,1 M har højst nogle få procent af molekylerne afgivet deres hydron. Meget svage syrer har p<em>K</em><sub>s</sub>-værdier på over 10, og her reagerer kun få milliontedele med vand.</p>
-<p>I kemi C kaldes alle syrer, der ikke reagerer fuldstændigt med vand, for svage. Med p<em>K</em><sub>s</sub> deles de op i middelstærke, svage og meget svage syrer, så på B-niveau er en svag syre kun en syre med p<em>K</em><sub>s</sub> mellem 4 og 10.</p>
+<ul>
+<li>En <span id="ord-staerk-syre" class="fagord-anker"><strong>stærk syre</strong></span> har p<em>K</em><sub>s</sub> under 0. I en fortyndet opløsning har så godt som alle syremolekylerne afgivet deres hydron til vand.</li>
+<li>De <span id="ord-middelstaerke-syrer" class="fagord-anker"><strong>middelstærke syrer</strong></span> har p<em>K</em><sub>s</sub> mellem 0 og 4.</li>
+<li>En <span id="ord-svag-syre" class="fagord-anker"><strong>svag syre</strong></span> har p<em>K</em><sub>s</sub> mellem 4 og 10. I en vandig opløsning på for eksempel 0,1 M har højst nogle få procent af molekylerne afgivet deres hydron.</li>
+<li>Meget svage syrer har p<em>K</em><sub>s</sub>-værdier på over 10, og her reagerer kun få milliontedele med vand. Alligevel kan de ændre pH tydeligt, for i rent vand er [H<sub>3</sub>O<sup>+</sup>] kun 1,0 · 10<sup>−7</sup> M.</li>
+</ul>
 </section>
 <section id="formel-og-aktuel-koncentration" class="level2">
 <h2 class="anchored" data-anchor-id="formel-og-aktuel-koncentration">Formel og aktuel koncentration</h2>
@@ -1570,8 +1579,7 @@ Figur&nbsp;B6.6: Inddelingen af syrer efter p<em>K</em><sub>s</sub> med syv syre
 <p><span class="math display">\[
 \alpha = \frac{[\mathrm{B}]}{c_\mathrm{s}}
 \]</span></p>
-<p>For en stærk syre er α = 1, svarende til 100 %, men for en svag syre er α typisk kun nogle få procent.</p>
-<p>Omdannelsesgraden afhænger af den formelle koncentration. Figuren viser omdannelsesgraden og pH i tre opløsninger af ethansyre.</p>
+<p>For en stærk syre er α = 1, svarende til 100 %, men for en svag syre er α typisk kun nogle få procent og afhænger af den formelle koncentration. Figuren viser omdannelsesgraden og pH i tre opløsninger af ethansyre.</p>
 <div id="fig-b6-omdannelsesgrad" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-b6-omdannelsesgrad-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1583,9 +1591,12 @@ Figur&nbsp;B6.7: Jo mere ethansyren fortyndes, jo større del afgiver en hydron.
 </figure>
 </div>
 <p>Ved fortynding forskydes ligevægten mod den side, der har flest opløste partikler. En større del af syren afgiver derfor sin hydron. Alligevel stiger pH, fordi koncentrationen af oxoniumioner falder.</p>
-<p>Fra kemi C kender du reglen om, at pH stiger med 1, når en sur opløsning fortyndes 10 gange. Reglen gælder for en stærk syre, hvor så godt som alle syremolekylerne allerede har afgivet deres hydron. I en svag syre falder koncentrationen af oxoniumioner mindre, fordi en større del af syren afgiver sin hydron. Figuren viser, at pH i ethansyre kun stiger med omkring 0,5, hver gang opløsningen fortyndes 10 gange.</p>
-<div class="kuriosa-link">
-<p><strong>Kuriøs kemi:</strong> <a href="../kuriosa/kapitel-b6.html#kulsyre">Kulsyre er en stærkere syre end ethansyre</a></p>
+<div class="kuriosa-link kuriosa-margen">
+<p><strong>Kuriøs kemi</strong> <a href="../kuriosa/kapitel-b6.html#kulsyre">Kulsyre er en stærkere syre end ethansyre</a></p>
+</div>
+<p>Fra kemi C kendes reglen om, at pH stiger med 1, når en stærk syre fortyndes 10 gange. Her har så godt som alle syremolekylerne allerede afgivet deres hydron, så [H<sub>3</sub>O<sup>+</sup>] bliver 10 gange mindre. I en svag syre bliver [H<sub>3</sub>O<sup>+</sup>] ikke 10 gange mindre, fordi en større del af syren afgiver sin hydron. Figuren viser, at pH i ethansyre kun stiger med omkring 0,5, hver gang opløsningen fortyndes 10 gange.</p>
+<div class="kuriosa-link kuriosa-linje">
+<p><strong>Kuriøs kemi</strong> <a href="../kuriosa/kapitel-b6.html#kulsyre">Kulsyre er en stærkere syre end ethansyre</a></p>
 </div>
 </section>
 <section id="fra-målt-ph-til-ks" class="level2">
@@ -1680,7 +1691,7 @@ K_\mathrm{s} &amp;= \frac{\textcolor[RGB]{15,118,110}{[\mathrm{CH_3COO^-}]} \cdo
 </div>
 </div>
 </div>
-<p>En lille fejl i pH-målingen giver en stor fejl i <em>K</em><sub>s</sub>, fordi pH står i eksponenten. Måler pH-metret 0,05 for højt, bliver <em>K</em><sub>s</sub> omkring 20 % for lille.</p>
+<p>En lille fejl i pH-målingen giver en stor fejl i <em>K</em><sub>s</sub>, fordi pH står i eksponenten. Måler pH-metret 0,05 for højt, bliver <em>K</em><sub>s</sub> omkring 20 % for lille. Vil man bestemme <em>K</em><sub>s</sub> på denne måde, kræver det derfor et meget nøjagtigt pH-meter.</p>
 </section>
 <section id="sec-b-basestyrke" class="level2">
 <h2 class="anchored" data-anchor-id="sec-b-basestyrke">Basestyrkekonstanten viser, hvor stærk basen er</h2>
@@ -1703,7 +1714,7 @@ K_\mathrm{b} = \frac{[\mathrm{NH_4^+}] \cdot [\mathrm{OH^-}]}{[\mathrm{NH_3}]} =
 <p><span class="math display">\[
 \mathrm{p}K_\mathrm{b} = -\log K_\mathrm{b} \qquad\qquad K_\mathrm{b} = 10^{-\mathrm{p}K_\mathrm{b}}\ \mathrm{M}
 \]</span></p>
-<p>For ammoniak er p<em>K</em><sub>b</sub> = 4,75. Jo lavere p<em>K</em><sub>b</sub> er, jo stærkere er basen. Baser inddeles efter p<em>K</em><sub>b</sub> med samme grænser som syrer. En stærk base har p<em>K</em><sub>b</sub> under 0, en middelstærk mellem 0 og 4, en svag mellem 4 og 10 og en meget svag over 10.</p>
+<p>For ammoniak er p<em>K</em><sub>b</sub> = 4,75. Jo lavere p<em>K</em><sub>b</sub> er, jo stærkere er basen. Baser inddeles efter p<em>K</em><sub>b</sub> med samme grænser som syrer. En middelstærk base har p<em>K</em><sub>b</sub> mellem 0 og 4, en svag mellem 4 og 10 og en meget svag over 10.</p>
 <p>Den vigtigste <span id="ord-staerke-base" class="fagord-anker"><strong>stærke base</strong></span> er hydroxidionen, OH<sup>−</sup>, der findes i ionforbindelser som natriumhydroxid, NaOH, og kaliumhydroxid, KOH. Når de opløses i vand, frigøres alle hydroxidionerne straks.</p>
 <table class="caption-top table">
 <thead>
@@ -1718,7 +1729,7 @@ K_\mathrm{b} = \frac{[\mathrm{NH_4^+}] \cdot [\mathrm{OH^-}]}{[\mathrm{NH_3}]} =
 <tr class="odd">
 <td style="text-align: left;">hydroxid</td>
 <td style="text-align: left;">OH<sup>−</sup></td>
-<td style="text-align: center;"></td>
+<td style="text-align: center;">0,00</td>
 <td style="text-align: left;">stærk</td>
 </tr>
 <tr class="even">
@@ -1755,7 +1766,7 @@ K_\mathrm{b} = \frac{[\mathrm{NH_4^+}] \cdot [\mathrm{OH^-}]}{[\mathrm{NH_3}]} =
 <p><span class="math display">\[
 K_\mathrm{s} \cdot K_\mathrm{b} = \frac{[\mathrm{B}] \cdot [\mathrm{H_3O^+}]}{[\mathrm{S}]} \cdot \frac{[\mathrm{S}] \cdot [\mathrm{OH^-}]}{[\mathrm{B}]} = [\mathrm{H_3O^+}] \cdot [\mathrm{OH^-}]
 \]</span></p>
-<p>Resultatet er vands ionprodukt. For syren og basen i et par gælder derfor</p>
+<p>Resultatet er vands ionprodukt. For syren og basen i et korresponderende syre-basepar gælder derfor</p>
 <p><span class="math display">\[
 K_\mathrm{s} \cdot K_\mathrm{b} = K_\mathrm{v} \qquad\qquad \mathrm{p}K_\mathrm{s} + \mathrm{p}K_\mathrm{b} = 14{,}00 \quad \text{(ved 25 °C)}
 \]</span></p>
@@ -1821,7 +1832,7 @@ Figur&nbsp;B6.8: Seks korresponderende syre-basepar.
 </ol>
 </div>
 <div class="proev-selv">
-<p><strong>Prøv selv:</strong> <a href="https://kemiformler.dk/animationer/superanimationer/sb6.1_syrestyrke/index.html"><em>K</em><sub>s</sub> og p<em>K</em><sub>s</sub></a>: Læg syrerne på skalaen, regn mellem <em>K</em><sub>s</sub> og p<em>K</em><sub>s</sub>, og find en ukendt syre ud fra den målte pH.</p>
+<p><strong>Prøv selv:</strong> <a href="https://kemiformler.dk/animationer/superanimationer/syrestyrke/index.html"><em>K</em><sub>s</sub> og p<em>K</em><sub>s</sub></a>: Læg syrerne på skalaen, regn mellem <em>K</em><sub>s</sub> og p<em>K</em><sub>s</sub>, og find en ukendt syre ud fra den målte pH.</p>
 </div>
 <div class="til-opgaver">
 <p><a href="../opgaver/b6-2-opgaver.html">Se alle opgaver til emnet “Syre- og basestyrke” (B6.2)</a></p>
@@ -2808,12 +2819,14 @@ document.addEventListener("DOMContentLoaded", function () {
 // Trin for trin, Video og Åben), og den første udgave vises fra start. Sættes "#aaben" eller "#video" efter sidens
 // adresse, vises den udgave. Uden JavaScript står alle udgaver under hinanden med deres navn over
 // (se stil/kemibogen.scss). Kompendierne vælger udgaven for sig, se noter/kompendier.md.
+// En fjerde udgave, "::: {.udgave .fri}", står sidst (10. dec. 2026: Øvelse 2.4a har Kort, Lang og Åben, hvor
+// Åben er den frie udgave til de hurtige elever).
 document.addEventListener("DOMContentLoaded", function () {
   var bokse = Array.prototype.slice.call(document.querySelectorAll("main .udgave"));
   if (!bokse.length) return;
 
-  var RAEKKE = ["lukket", "video", "aaben"];
-  var STANDARD = { lukket: "Trin for trin", video: "Video", aaben: "Åben" };
+  var RAEKKE = ["lukket", "video", "aaben", "fri"];
+  var STANDARD = { lukket: "Trin for trin", video: "Video", aaben: "Åben", fri: "Fri" };
   function boksensUdgaver(boks) {
     var u = RAEKKE.filter(function (s) { return boks.classList.contains(s); });
     return u.length ? u : ["lukket"];
@@ -2840,8 +2853,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
   var knapper = {};
   function vis(slags, ret_adresse) {
-    // body.udgave-aaben bruges også af knappen Hent som PDF (stil/oevelsepdf.html).
+    // body.udgave-aaben og body.udgave-fri bruges også af knappen Hent som PDF (stil/oevelsepdf.html).
     document.body.classList.toggle("udgave-aaben", slags === "aaben");
+    document.body.classList.toggle("udgave-fri", slags === "fri");
     bokse.forEach(function (boks) {
       boks.classList.toggle("udgave-skjult", boksensUdgaver(boks).indexOf(slags) < 0);
     });
@@ -2927,17 +2941,19 @@ document.addEventListener("DOMContentLoaded", function () {
 
   var lukket = link.getAttribute("href");
   var aaben = boks.getAttribute("data-aaben");
+  // Den frie udgave (::: {.udgave .fri}, Øvelse 2.4a fra 10. dec. 2026) har sin egen PDF, ...-fri.pdf.
+  var fri = boks.getAttribute("data-fri");
   var navn = (link.getAttribute("download") || "").replace(/\.pdf$/, "");
   function opdater() {
-    if (!aaben || !valg) return;
+    if (!(aaben || fri) || !valg) return;
     var knap = valg.querySelector('button[aria-pressed="true"]');
-    var erAaben = document.body.classList.contains("udgave-aaben");
-    link.setAttribute("href", erAaben ? aaben : lukket);
+    var krop = document.body.classList;
+    link.setAttribute("href", krop.contains("udgave-fri") && fri ? fri : krop.contains("udgave-aaben") && aaben ? aaben : lukket);
     link.setAttribute("download", navn + (knap ? " (" + knap.textContent + ")" : "") + ".pdf");
     link.title = knap ? "Henter udgaven " + knap.textContent : "";
   }
   opdater();
-  if (aaben && valg && window.MutationObserver) {
+  if ((aaben || fri) && valg && window.MutationObserver) {
     new MutationObserver(opdater).observe(document.body, { attributes: true, attributeFilter: ["class"] });
   }
 });
@@ -3399,6 +3415,103 @@ document.addEventListener("DOMContentLoaded", function () {
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();
 })();
+</script>
+<!-- Stjerner i Kuriøs kemi (Niels 12. dec. 2026: "et rating-system, så man kunne give 1-3 stjerner, og så kunne vi på
+     den måde finde ud af hvor der skal tyndes ud"). Under hvert kort på siderne til hvert kapitel (body.kuriosa, ikke
+     forsiden) står tre stjerner. Et klik sendes til GoatCounter (se stil/goatcounter.html) som en hændelse med stien
+     stjerne/<side>/<kortets id>/<antal>, fx stjerne/kapitel-4/margarine/3. Ingen cookies: browseren husker kun selv i
+     localStorage, at kortet har fået stjerner, så samme elev ikke stemmer flere gange på samme kort. Tallene samles af
+     vaerktoej/hent_stjerner.py. GoatCounter tæller ikke fra localhost og file://, så stjernerne kan prøves lokalt
+     uden at give stemmer. -->
+<style>
+.kk-stjerner { display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.6rem; margin-top: 0.9rem;
+  padding-top: 0.6rem; border-top: 1px solid #ead8c2; font-size: 0.9em; color: #5c3714; }
+.kk-stjerner .kk-knapper { display: inline-flex; }
+.kk-stjerner button { background: none; border: 0; padding: 0 0.12rem; font-size: 1.7rem; line-height: 1;
+  color: #e3cfb6; cursor: pointer; }
+.kk-stjerner button.kk-fyldt { color: #e0a100; }
+.kk-stjerner button:focus-visible { outline: 2px solid #7a4a1f; border-radius: 4px; }
+.kk-stjerner.kk-afgivet button { cursor: default; }
+.kk-stjerner .kk-tak { color: #5b6b6a; }
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var krop = document.body.classList;
+  if (!krop.contains("kuriosa") || krop.contains("kurioes-forside")) return;
+  var side = (location.pathname.match(/(kapitel-[^\/]+)\.html$/) || [])[1];
+  if (!side) return;
+  var ord = ["", "Ikke så god", "God", "Rigtig god"];
+
+  document.querySelectorAll("section.level2 > .kuriosa-kort").forEach(function (kort) {
+    var id = kort.parentElement.id;
+    var celler = kort.querySelectorAll(".quarto-layout-cell");
+    var celle = celler[celler.length - 1];
+    if (!id || !celle) return;
+    var noegle = "kk-stjerne/" + side + "/" + id;
+    var gemt = 0;
+    try { gemt = parseInt(localStorage.getItem(noegle), 10) || 0; } catch (e) {}
+
+    var linje = document.createElement("div");
+    linje.className = "kk-stjerner";
+    var tekst = document.createElement("span");
+    tekst.textContent = "Hvor god var historien?";
+    var knapper = document.createElement("span");
+    knapper.className = "kk-knapper";
+    var tak = document.createElement("span");
+    tak.className = "kk-tak";
+    linje.append(tekst, knapper, tak);
+
+    var stjerner = [1, 2, 3].map(function (n) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = "★";
+      b.title = ord[n];
+      b.setAttribute("aria-label", n + " af 3 stjerner: " + ord[n]);
+      knapper.appendChild(b);
+      return b;
+    });
+    function vis(n) { stjerner.forEach(function (b, i) { b.classList.toggle("kk-fyldt", i < n); }); }
+    function afgivet(n) {
+      linje.classList.add("kk-afgivet");
+      tekst.textContent = "Din bedømmelse:";
+      tak.textContent = "Tak! " + ord[n] + ".";
+      stjerner.forEach(function (b) { b.disabled = true; });
+      vis(n);
+    }
+
+    stjerner.forEach(function (b, i) {
+      b.addEventListener("mouseenter", function () { if (!gemt) vis(i + 1); });
+      b.addEventListener("focus", function () { if (!gemt) vis(i + 1); });
+      b.addEventListener("click", function () {
+        if (gemt) return;
+        gemt = i + 1;
+        try { localStorage.setItem(noegle, String(gemt)); } catch (e) {}
+        var titel = kort.parentElement.querySelector("h2");
+        if (window.goatcounter && window.goatcounter.count) {
+          window.goatcounter.count({
+            path: "stjerne/" + side + "/" + id + "/" + gemt,
+            title: (titel ? titel.textContent : id) + " (" + gemt + ")",
+            event: true
+          });
+        }
+        afgivet(gemt);
+      });
+    });
+    knapper.addEventListener("mouseleave", function () { if (!gemt) vis(0); });
+
+    if (gemt) afgivet(gemt);
+    celle.appendChild(linje);
+  });
+});
+</script>
+<script>
+// Kuriøs kemi-noterne i højre margen (12. dec. 2026, se stil/kurioes-margen.lua og "Kuriøs kemi" i
+// stil/kemibogen.scss). Klassen column-kuriosa-right får Quartos script til at klappe "På denne side" sammen, mens en
+// note passerer menuen, ligesom ved Quartos egne margennoter. Den sættes først på her i browseren: står en klasse, der
+// begynder med column-, i den byggede side, gør Quarto hele siden til et gitter, så afstandene om overskrifter og
+// figurer bliver større. Navnet ender på -right, så Quarto ikke også klapper menuen til venstre sammen. Scriptet står
+// sidst på siden og kører, før Quartos eget script ser efter margenindhold.
+document.querySelectorAll('.kuriosa-margen').forEach(function (el) { el.classList.add('column-kuriosa-right'); });
 </script>
 <script>
 // Kernestofmærkaten ("Kernestof på kemi B", "Kernestof på kemi A" eller "Supplerende stof") står i .qmd-filen lige

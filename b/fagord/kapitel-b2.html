@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-d94d5dc3a44457d656ad12ececd5f588.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-8ce425998c3aa0031b1790a8a1f9ca2b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -82,35 +82,6 @@ ul.task-list li input[type="checkbox"] {
 <script>window.goatcounter = {path: function (p) { return location.host + p; }};</script>
 <script data-goatcounter="https://napoleon53.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 <meta property="og:title" content="Fagord til kapitel B2 – Kemibogen B">
 <meta property="og:description" content="Gratis lærebog til kemi på B-niveau med korte forklaringer, figurer og opgaver med hjælp og facit.">
@@ -1282,6 +1253,12 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../oevelser/b4-2a-destillering-af-vin.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Demoforsøg B4.2a: Destillering af vin</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../oevelser/b4-3-dnph-og-tollens-test.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Øvelse B4.3: DNPH og Tollens’ test</span></a>
   </div>
@@ -1465,7 +1442,7 @@ window.Quarto = {
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><a href="../kapitler/b2-1-kemisk-ligevaegt.html#ligevægtsloven">ligevægtsloven</a></td>
-<td style="text-align: left;">Siger, at reaktionsbrøken er lig med <em>K</em>, når koncentrationerne ikke længere ændrer sig. Kort skrives den <em>Y</em> = <em>K</em>. For en bestemt reaktion skrives reaktionsbrøken ud, for eksempel <span class="math inline">\(\dfrac{[\mathrm{NO_2}]^{2}}{[\mathrm{N_2O_4}]} = K\)</span>.</td>
+<td style="text-align: left;">Siger, at reaktionsbrøken er lig med <em>K</em>, når koncentrationerne ikke længere ændrer sig. Kort skrives den <em>Y</em> = <em>K</em>.</td>
 </tr>
 </tbody>
 </table>
@@ -2527,12 +2504,14 @@ document.addEventListener("DOMContentLoaded", function () {
 // Trin for trin, Video og Åben), og den første udgave vises fra start. Sættes "#aaben" eller "#video" efter sidens
 // adresse, vises den udgave. Uden JavaScript står alle udgaver under hinanden med deres navn over
 // (se stil/kemibogen.scss). Kompendierne vælger udgaven for sig, se noter/kompendier.md.
+// En fjerde udgave, "::: {.udgave .fri}", står sidst (10. dec. 2026: Øvelse 2.4a har Kort, Lang og Åben, hvor
+// Åben er den frie udgave til de hurtige elever).
 document.addEventListener("DOMContentLoaded", function () {
   var bokse = Array.prototype.slice.call(document.querySelectorAll("main .udgave"));
   if (!bokse.length) return;
 
-  var RAEKKE = ["lukket", "video", "aaben"];
-  var STANDARD = { lukket: "Trin for trin", video: "Video", aaben: "Åben" };
+  var RAEKKE = ["lukket", "video", "aaben", "fri"];
+  var STANDARD = { lukket: "Trin for trin", video: "Video", aaben: "Åben", fri: "Fri" };
   function boksensUdgaver(boks) {
     var u = RAEKKE.filter(function (s) { return boks.classList.contains(s); });
     return u.length ? u : ["lukket"];
@@ -2559,8 +2538,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
   var knapper = {};
   function vis(slags, ret_adresse) {
-    // body.udgave-aaben bruges også af knappen Hent som PDF (stil/oevelsepdf.html).
+    // body.udgave-aaben og body.udgave-fri bruges også af knappen Hent som PDF (stil/oevelsepdf.html).
     document.body.classList.toggle("udgave-aaben", slags === "aaben");
+    document.body.classList.toggle("udgave-fri", slags === "fri");
     bokse.forEach(function (boks) {
       boks.classList.toggle("udgave-skjult", boksensUdgaver(boks).indexOf(slags) < 0);
     });
@@ -2646,17 +2626,19 @@ document.addEventListener("DOMContentLoaded", function () {
 
   var lukket = link.getAttribute("href");
   var aaben = boks.getAttribute("data-aaben");
+  // Den frie udgave (::: {.udgave .fri}, Øvelse 2.4a fra 10. dec. 2026) har sin egen PDF, ...-fri.pdf.
+  var fri = boks.getAttribute("data-fri");
   var navn = (link.getAttribute("download") || "").replace(/\.pdf$/, "");
   function opdater() {
-    if (!aaben || !valg) return;
+    if (!(aaben || fri) || !valg) return;
     var knap = valg.querySelector('button[aria-pressed="true"]');
-    var erAaben = document.body.classList.contains("udgave-aaben");
-    link.setAttribute("href", erAaben ? aaben : lukket);
+    var krop = document.body.classList;
+    link.setAttribute("href", krop.contains("udgave-fri") && fri ? fri : krop.contains("udgave-aaben") && aaben ? aaben : lukket);
     link.setAttribute("download", navn + (knap ? " (" + knap.textContent + ")" : "") + ".pdf");
     link.title = knap ? "Henter udgaven " + knap.textContent : "";
   }
   opdater();
-  if (aaben && valg && window.MutationObserver) {
+  if ((aaben || fri) && valg && window.MutationObserver) {
     new MutationObserver(opdater).observe(document.body, { attributes: true, attributeFilter: ["class"] });
   }
 });
@@ -3118,6 +3100,103 @@ document.addEventListener("DOMContentLoaded", function () {
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();
 })();
+</script>
+<!-- Stjerner i Kuriøs kemi (Niels 12. dec. 2026: "et rating-system, så man kunne give 1-3 stjerner, og så kunne vi på
+     den måde finde ud af hvor der skal tyndes ud"). Under hvert kort på siderne til hvert kapitel (body.kuriosa, ikke
+     forsiden) står tre stjerner. Et klik sendes til GoatCounter (se stil/goatcounter.html) som en hændelse med stien
+     stjerne/<side>/<kortets id>/<antal>, fx stjerne/kapitel-4/margarine/3. Ingen cookies: browseren husker kun selv i
+     localStorage, at kortet har fået stjerner, så samme elev ikke stemmer flere gange på samme kort. Tallene samles af
+     vaerktoej/hent_stjerner.py. GoatCounter tæller ikke fra localhost og file://, så stjernerne kan prøves lokalt
+     uden at give stemmer. -->
+<style>
+.kk-stjerner { display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.6rem; margin-top: 0.9rem;
+  padding-top: 0.6rem; border-top: 1px solid #ead8c2; font-size: 0.9em; color: #5c3714; }
+.kk-stjerner .kk-knapper { display: inline-flex; }
+.kk-stjerner button { background: none; border: 0; padding: 0 0.12rem; font-size: 1.7rem; line-height: 1;
+  color: #e3cfb6; cursor: pointer; }
+.kk-stjerner button.kk-fyldt { color: #e0a100; }
+.kk-stjerner button:focus-visible { outline: 2px solid #7a4a1f; border-radius: 4px; }
+.kk-stjerner.kk-afgivet button { cursor: default; }
+.kk-stjerner .kk-tak { color: #5b6b6a; }
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var krop = document.body.classList;
+  if (!krop.contains("kuriosa") || krop.contains("kurioes-forside")) return;
+  var side = (location.pathname.match(/(kapitel-[^\/]+)\.html$/) || [])[1];
+  if (!side) return;
+  var ord = ["", "Ikke så god", "God", "Rigtig god"];
+
+  document.querySelectorAll("section.level2 > .kuriosa-kort").forEach(function (kort) {
+    var id = kort.parentElement.id;
+    var celler = kort.querySelectorAll(".quarto-layout-cell");
+    var celle = celler[celler.length - 1];
+    if (!id || !celle) return;
+    var noegle = "kk-stjerne/" + side + "/" + id;
+    var gemt = 0;
+    try { gemt = parseInt(localStorage.getItem(noegle), 10) || 0; } catch (e) {}
+
+    var linje = document.createElement("div");
+    linje.className = "kk-stjerner";
+    var tekst = document.createElement("span");
+    tekst.textContent = "Hvor god var historien?";
+    var knapper = document.createElement("span");
+    knapper.className = "kk-knapper";
+    var tak = document.createElement("span");
+    tak.className = "kk-tak";
+    linje.append(tekst, knapper, tak);
+
+    var stjerner = [1, 2, 3].map(function (n) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = "★";
+      b.title = ord[n];
+      b.setAttribute("aria-label", n + " af 3 stjerner: " + ord[n]);
+      knapper.appendChild(b);
+      return b;
+    });
+    function vis(n) { stjerner.forEach(function (b, i) { b.classList.toggle("kk-fyldt", i < n); }); }
+    function afgivet(n) {
+      linje.classList.add("kk-afgivet");
+      tekst.textContent = "Din bedømmelse:";
+      tak.textContent = "Tak! " + ord[n] + ".";
+      stjerner.forEach(function (b) { b.disabled = true; });
+      vis(n);
+    }
+
+    stjerner.forEach(function (b, i) {
+      b.addEventListener("mouseenter", function () { if (!gemt) vis(i + 1); });
+      b.addEventListener("focus", function () { if (!gemt) vis(i + 1); });
+      b.addEventListener("click", function () {
+        if (gemt) return;
+        gemt = i + 1;
+        try { localStorage.setItem(noegle, String(gemt)); } catch (e) {}
+        var titel = kort.parentElement.querySelector("h2");
+        if (window.goatcounter && window.goatcounter.count) {
+          window.goatcounter.count({
+            path: "stjerne/" + side + "/" + id + "/" + gemt,
+            title: (titel ? titel.textContent : id) + " (" + gemt + ")",
+            event: true
+          });
+        }
+        afgivet(gemt);
+      });
+    });
+    knapper.addEventListener("mouseleave", function () { if (!gemt) vis(0); });
+
+    if (gemt) afgivet(gemt);
+    celle.appendChild(linje);
+  });
+});
+</script>
+<script>
+// Kuriøs kemi-noterne i højre margen (12. dec. 2026, se stil/kurioes-margen.lua og "Kuriøs kemi" i
+// stil/kemibogen.scss). Klassen column-kuriosa-right får Quartos script til at klappe "På denne side" sammen, mens en
+// note passerer menuen, ligesom ved Quartos egne margennoter. Den sættes først på her i browseren: står en klasse, der
+// begynder med column-, i den byggede side, gør Quarto hele siden til et gitter, så afstandene om overskrifter og
+// figurer bliver større. Navnet ender på -right, så Quarto ikke også klapper menuen til venstre sammen. Scriptet står
+// sidst på siden og kører, før Quartos eget script ser efter margenindhold.
+document.querySelectorAll('.kuriosa-margen').forEach(function (el) { el.classList.add('column-kuriosa-right'); });
 </script>
 <script>
 // Kernestofmærkaten ("Kernestof på kemi B", "Kernestof på kemi A" eller "Supplerende stof") står i .qmd-filen lige
@@ -4507,9 +4586,9 @@ mark.kb-mark.kb-blink { animation: kb-blink 1.6s ease-out; }
 // skærmen, udskrives og deles med et link. "Kort og godt" åbner spillet på kemiformler.dk (vendekort,
 // vendespil og parring) med fagordene som et sæt: hele sættet står i linket. "Bundfald" åbner spillet
 // af samme navn på kemiformler.dk med det samme sæt: forklaringerne synker ned gennem et bægerglas, og
-// eleven skriver fagordet, før de når bunden (27. nov. 2026). "Kemihammeren" åbner et muldvarpespil
-// med det samme sæt: forklaringen står på et bånd, og eleven slår fagordet (2. dec. 2026). Er hele
-// kapitlet valgt, åbner det kapitlet med en top 10. "Quizlet" viser
+// eleven skriver fagordet, før de når bunden (27. nov. 2026). Flisen "Kemihammeren" (2. dec. 2026) er
+// fjernet igen 11. dec. 2026 (Niels: "Den egner sig faktisk ikke så godt til fagord i den simple
+// form.. Måske skal den udgå fra fagordsdelen"); spillet har kun kategorierne. "Quizlet" viser
 // fagordene som tekst, der passer til Quizlet (fagord, tabulator, forklaring), med en knap, der
 // kopierer den. Uden JavaScript og på print er siden bare tabellerne.
 document.addEventListener("DOMContentLoaded", function () {
@@ -4554,7 +4633,7 @@ document.addEventListener("DOMContentLoaded", function () {
         // Synonymer står i en parentes efter linket: "mobil fase (løbevæske)" (Niels 2. dec. 2026: "en
         // slags synonymer, hvor begge svar ofte bliver godtaget"). ord er hovedordet, som krydsordet,
         // quizzens regler og Speedtalks tider bruger; visning er det hele, som quizzen, tavlen, Quizlet,
-        // Kort og godt, Bundfald og Kemihammeren viser.
+        // Kort og godt og Bundfald viser.
         var hel = ren(tr.cells[0]), hoved = link ? ren(link) : hel;
         var syn = /^\((.+)\)$/.exec(hel.slice(hoved.length).trim());
         syn = syn ? syn[1].split(/,\s*/).filter(Boolean) : [];
@@ -5016,7 +5095,7 @@ document.addEventListener("DOMContentLoaded", function () {
   // udvalg. Flisen siger det i en gul bjælke ("Bruger alle fagord"), den kan åbnes uden valgte
   // fagord, og feltet har en knap pr. afsnit. Er der valgt fagord, er knapperne til de afsnit, de
   // kommer fra, fyldt ud. Kun kapitler med en figur får flisen (C 1 til 8 og B1 til B4 indtil videre).
-  var BYG_FIGUREN = { "1": "byg_figuren_c1", "2": "sc2.7_byg_figuren", "3": "byg_figuren_c3", "4": "byg_figuren_c4", "5": "byg_figuren_c5", "6": "byg_figuren_c6", "7": "byg_figuren_c7", "8": "byg_figuren_c8", "b1": "sb1.5_byg_figuren", "b2": "sb2.9_byg_figuren", "b3": "sb3.6_byg_figuren", "b4": "sb4.10_byg_figuren", "b5": "sb5.6_byg_figuren", "b6": "sb6.3_byg_figuren", "b7": "sb7.4_byg_figuren", "b8": "sb8.7_byg_figuren" };
+  var BYG_FIGUREN = { "1": "byg_figuren_c1", "2": "byg_figuren_c2", "3": "byg_figuren_c3", "4": "byg_figuren_c4", "5": "byg_figuren_c5", "6": "byg_figuren_c6", "7": "byg_figuren_c7", "8": "byg_figuren_c8", "b1": "byg_figuren_b1", "b2": "byg_figuren_b2", "b3": "byg_figuren_b3", "b4": "byg_figuren_b4", "b5": "byg_figuren_b5", "b6": "byg_figuren_b6", "b7": "byg_figuren_b7", "b8": "byg_figuren_b8" };
   // C-bogen: c/fagord/kapitel-7.html giver "7"; B-bogen: b/fagord/kapitel-b1.html giver "b1"
   var bygKapitel = (/\/(?:c|b)\/fagord\/kapitel-(b?\d+)\.html$/.exec(location.pathname) || [])[1];
   if (BYG_FIGUREN[bygKapitel]) {
@@ -5046,25 +5125,8 @@ document.addEventListener("DOMContentLoaded", function () {
     };
   }
 
-  // Kemihammeren (Niels 2. dec. 2026: "der skal være en udgave til alle kapitler i fagordpanelerne..
-  // hvor man vælger.. fag.. Hvis man tager hele kapitlet (altså fx c.1.1-1.4), så skal der også være en
-  // highscore til hvert kapitel"): forklaringen står på et grønt bånd, fagordene dukker op i ni huller,
-  // og eleven slår det, der passer. Linket har de valgte fagord som Kort og godt (#kort=...). Er hele
-  // kapitlet valgt og intet andet, åbner det kapitlet (#c1 til #c8, #b1 til #b8) i spillets egen kopi
-  // af listerne, og så er der en top 10. Linket bygges af spil() under Kort og godt.
-  var hammerAkt = aktivitet("Kemihammeren", "hammer", "Slå det fagord, der passer til forklaringen.", "Mindst 4 fagord",
-    "Spillet Kemihammeren på kemiformler.dk åbner i en ny fane med de valgte fagord. Forklaringen står på et grønt bånd, " +
-    "fagordene dukker op i ni huller, og eleven slår det, der passer. Afsnittene er niveauerne, og hastigheden vælges i spillet.");
-  var hammerHandling = el("div", "fe-handling");
-  var tilHammer = el("a", "fe-knap fe-fyldt fe-stor", "Åbn Kemihammeren");
-  tilHammer.target = "_blank";
-  tilHammer.rel = "noopener";
-  var hammerNote = el("span", "fe-note");
-  hammerHandling.appendChild(tilHammer);
-  hammerHandling.appendChild(hammerNote);
-  hammerAkt.panel.appendChild(hammerHandling);
   // Syntesemester havde en flise på B4 fra 30. nov.; Niels 2. dec. 2026: "Syntesemester skal udgå fra
-  // fagordslisten". Den findes som fane 1 i selve spillet (sb4.7_syntesemester, #lag1).
+  // fagordslisten". Den findes som fane 1 i selve spillet (syntesemester, #lag1).
 
   var foerste = main.querySelector("section.level2");
   foerste.parentNode.insertBefore(boks, foerste);
@@ -5132,7 +5194,6 @@ document.addEventListener("DOMContentLoaded", function () {
   var SPIL = "https://kemiformler.dk/animationer/superanimationer/spil_kemikort/index.html";
   var SPIL_FANE = "parring";
   var BUNDFALD = "https://kemiformler.dk/animationer/superanimationer/spil_bundfald/index.html";
-  var HAMMER = "https://kemiformler.dk/animationer/superanimationer/spil_kemihammer/index.html";
   var KORT_TEGN = 90, KORT_MINDST = 4;
   var FORKORTELSER = /(^|[\s(])(pr|ca|nr|kl|jf|dvs|evt|inkl|vha|pga|mht|bl\.a|f\.eks)$/i;
 
@@ -5171,7 +5232,7 @@ document.addEventListener("DOMContentLoaded", function () {
       if (o.visning.length > KORT_TEGN || bagside.length > KORT_TEGN) { udeladt.push(o.ord); return; }
       set[o.ord] = true;
       if (bagside !== o.forklaring) afkortet++;
-      // Med synonymet i parentes: Bundfald og Kemihammeren godtager begge svar.
+      // Med synonymet i parentes: Bundfald godtager begge svar.
       kort.push(o.visning + "\t" + bagside);
     });
     var navn = bogtitel + ": " + valgNavn();
@@ -5180,24 +5241,8 @@ document.addEventListener("DOMContentLoaded", function () {
     return {
       antal: kort.length, udeladt: udeladt, afkortet: afkortet,
       link: kort.length >= KORT_MINDST ? SPIL + "#kort=" + kode + "&" + SPIL_FANE : null,
-      bundfald: kort.length >= KORT_MINDST ? BUNDFALD + "#kort=" + kode : null,
-      hammer: kort.length >= KORT_MINDST ? HAMMER + "#kort=" + kode : null
+      bundfald: kort.length >= KORT_MINDST ? BUNDFALD + "#kort=" + kode : null
     };
-  }
-
-  // Hele kapitlet: alle fagord fra ét kapitel i C- eller B-bogen er valgt og intet andet. Giver
-  // spillets navn for kapitlet ("c7" for c/fagord/kapitel-7.html, "b1" for b/fagord/kapitel-b1.html)
-  // eller null. Temaerne og A-bogen har ingen top 10 i Kemihammeren.
-  var bogBogstav = (/\/(c|b)\/fagord\/[a-z0-9\-]+\.html$/.exec(location.pathname) || [])[1];
-  function heleKapitel() {
-    if (!bogBogstav) return null;
-    var med = kapitler.filter(function (k) {
-      return k.afsnit.some(function (a) { return a.ord.some(function (o) { return o.valgt; }); });
-    });
-    if (med.length !== 1) return null;
-    if (!med[0].afsnit.every(function (a) { return a.ord.every(function (o) { return o.valgt; }); })) return null;
-    var m = /^kapitel-(b?)([1-8])$/.exec(med[0].slug);
-    return m && (m[1] ? "b" : "c") === bogBogstav ? bogBogstav + m[2] : null;
   }
 
   // Linket følger valget af fagord. Er der for få fagord til et sæt, er knappen mat, og teksten ved
@@ -5240,28 +5285,6 @@ document.addEventListener("DOMContentLoaded", function () {
   }
   bundfaldAkt.aabn = bundfaldAkt.opdater = opdaterBundfald;
   tilBundfald.addEventListener("click", function (e) { if (!tilBundfald.getAttribute("href")) e.preventDefault(); });
-
-  // Kemihammeren: samme sæt og samme grænser som Kort og godt. Hele kapitlet åbner kapitlet i spillet
-  // med en top 10; adressen står i HAMMER ved siden af SPIL.
-  function opdaterHammer() {
-    var s = spil(), hel = s.hammer ? heleKapitel() : null;
-    var link = hel ? HAMMER + "#" + hel : s.hammer;
-    if (link) tilHammer.href = link; else tilHammer.removeAttribute("href");
-    tilHammer.classList.toggle("fe-tom", !link);
-    tilHammer.setAttribute("aria-disabled", link ? "false" : "true");
-    var t;
-    if (!link) {
-      t = "Kemihammeren skal have mindst " + KORT_MINDST + " fagord, og der er valgt " + s.antal + ". Vælg flere fagord.";
-    } else if (hel) {
-      t = "Hele kapitlet er valgt, så rekorden kommer på kapitlets top 10.";
-    } else {
-      t = s.antal + " fagord kommer med. Top 10 er kun til hele kapitler.";
-      if (s.udeladt.length) t += " Ikke med: " + s.udeladt.join(", ") + ".";
-    }
-    hammerNote.textContent = t;
-  }
-  hammerAkt.aabn = hammerAkt.opdater = opdaterHammer;
-  tilHammer.addEventListener("click", function (e) { if (!tilHammer.getAttribute("href")) e.preventDefault(); });
 
   // Knappen Kopiér under Quizlet og Crossword Labs. Kan teksten ikke kopieres direkte, markeres
   // den i feltet, så den kan kopieres i hånden.
@@ -5545,7 +5568,7 @@ document.addEventListener("DOMContentLoaded", function () {
       "lineært område", "monohydron", "middelstærk syre", "fructose", "aldose", "ketose",
       "essentiel aminosyre", "dipeptid", "α-helix", "β-foldeblad", "disulfidbro",
       "virksomt stof", "bindingslomme", "kiralt center", "ethansyreanhydrid", "filtrering",
-      "destillat", "væskefront", "salicylat", "totaltryk", "molbrøk", "homogen", "heterogen",
+      "væskefront", "salicylat", "totaltryk", "molbrøk", "homogen", "heterogen",
       "system", "omgivelser", "standardtegn", "naturstof", "alkylgruppe", "test", "reagens", "positiv test",
       "negativ test", "asymmetrisk", "planpolariseret", "drejning", "højredrejende", "venstredrejende",
       "infrarødt lys", "radiobølger", "bånd", "stræk", "bøjning", "transmittans", "TMS", "ppm",
@@ -5574,7 +5597,7 @@ document.addEventListener("DOMContentLoaded", function () {
       "omslagsområde", "glucose", "ringslutning", "glykosidbinding", "stivelse", "cellulose", "Fehlings væske",
       "mættet fedtsyre", "umættet fedtsyre", "transfedtsyre", "fordelingsdiagram",
       "isoelektrisk punkt", "peptidbinding", "sekundær struktur", "tertiær struktur", "denaturering",
-      "fordelingsforhold", "log D", "omkrystallisering", "destillation", "tyndtlagschromatografi", "kompleks",
+      "fordelingsforhold", "log D", "omkrystallisering", "tyndtlagschromatografi", "kompleks",
       "SÆL-skema", "fælles ion-effekten", "bjerrumdiagram", "tilvæksten i entalpi", "kalorimeter", "spontan",
       "elementaranalyse", "dobbeltbindingsækvivalenter", "optisk aktiv", "polaritetsanalyse",
       "fordelingsligevægt", "ekstraktion", "orbital", "elektronkonfiguration", "sp²-hybridiseret", "π-binding",

@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-d94d5dc3a44457d656ad12ececd5f588.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-8ce425998c3aa0031b1790a8a1f9ca2b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -1285,6 +1285,12 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../oevelser/b4-2a-destillering-af-vin.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Demoforsøg B4.2a: Destillering af vin</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../oevelser/b4-3-dnph-og-tollens-test.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Øvelse B4.3: DNPH og Tollens’ test</span></a>
   </div>
@@ -1442,8 +1448,8 @@ window.Quarto = {
 <div class="kernestofmaerke kemi-a">
 <p>Kernestof på kemi A</p>
 </div>
-<p>Når stoffer reagerer i en lukket beholder, vil man ofte vide, hvad beholderen indeholder bagefter. Hvis reaktionen forløber fuldstændig, finder du svaret med en mængdeberegning som i <a href="../../c/kapitler/5-5-maengdeberegning.html">afsnit 5.5 i bogen til C-niveau</a>. Hvis der indstiller sig en ligevægt, bliver en del af reaktanterne tilbage. Ligevægtskonstanten afgør da, hvor meget der bliver omdannet.</p>
-<p>Tidligere i kapitlet kendte du koncentrationerne ved ligevægt og beregnede <em>K</em>. Her er det omvendt. Du kender startkoncentrationerne og <em>K</em> og skal beregne koncentrationerne ved ligevægt.</p>
+<p>Når stoffer reagerer i en lukket beholder, vil man ofte vide, hvad beholderen indeholder bagefter. Hvis reaktionen forløber fuldstændig, findes svaret med en mængdeberegning som i <a href="../../c/kapitler/5-5-maengdeberegning.html">afsnit 5.5 i bogen til C-niveau</a>. Hvis der indstiller sig en ligevægt, bliver en del af reaktanterne tilbage. Ligevægtskonstanten afgør da, hvor meget der bliver omdannet.</p>
+<p>Tidligere i kapitlet blev <em>K</em> beregnet ud fra koncentrationerne ved ligevægt. Her er det omvendt. Ud fra startkoncentrationerne og <em>K</em> beregnes koncentrationerne ved ligevægt.</p>
 <section id="beregning-af-ligevægtskoncentrationer" class="level2">
 <h2 class="anchored" data-anchor-id="beregning-af-ligevægtskoncentrationer">Beregning af ligevægtskoncentrationer</h2>
 <p>Når sulfurylchlorid, SO<sub>2</sub>Cl<sub>2</sub>, opvarmes i en lukket beholder, spaltes en del af det til SO<sub>2</sub> og Cl<sub>2</sub>, indtil der er ligevægt:</p>
@@ -1451,8 +1457,7 @@ window.Quarto = {
 <p>SO<sub>2</sub>Cl<sub>2</sub>(g) ⇌ SO<sub>2</sub>(g) + Cl<sub>2</sub>(g)</p>
 </div>
 <p>Hver gang ét SO<sub>2</sub>Cl<sub>2</sub> spaltes, dannes der ét SO<sub>2</sub> og ét Cl<sub>2</sub>. Derfor ændrer koncentrationerne af alle tre stoffer sig lige meget, så én ubekendt er nok til at beskrive hele ændringen.</p>
-<p>I en beregning kender du ikke ændringen på forhånd. Derfor indføres en ubekendt, <em>x</em>, der angiver koncentrationsændringen af ét af stofferne. De øvrige stoffers ændringer bestemmes ud fra antalsforholdet i reaktionen.</p>
-<p>Med <em>x</em> kan du skrive et udtryk for hver koncentration ved ligevægt i et skema med rækkerne start, ændring og ligevægt. Når udtrykkene sættes ind i ligevægtsloven, får du én ligning med <em>x</em> som eneste ubekendte. Ligningen løses med et CAS-værktøj.</p>
+<p>I en beregning er ændringen ikke kendt på forhånd. Derfor indføres en ubekendt, <em>x</em>, der angiver koncentrationsændringen af ét af stofferne. De øvrige stoffers ændringer bestemmes ud fra antalsforholdet i reaktionen. Med <em>x</em> kan hver koncentration ved ligevægt skrives som et udtryk i et skema med rækkerne start, ændring og ligevægt. Sættes udtrykkene ind i ligevægtsloven, giver det én ligning med <em>x</em> som eneste ubekendte. Ligningen løses med et CAS-værktøj.</p>
 <p>Beregningen bygger på reaktionsbrøken og ligevægtsloven. Figuren gentager dem for spaltningen af SO<sub>2</sub>Cl<sub>2</sub>.</p>
 <div id="fig-b26-y-og-k" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1756,7 +1761,7 @@ Y = \frac{(0{,}100\ \mathrm{M})^{\textcolor[RGB]{180,83,9}{2}}}{0{,}050\ \mathrm
 </section>
 <section id="ligevægtsberegninger-med-stofmængde" class="level2">
 <h2 class="anchored" data-anchor-id="ligevægtsberegninger-med-stofmængde">Ligevægtsberegninger med stofmængde</h2>
-<p>I ligevægtsloven indgår koncentrationer. Hvis opgaven oplyser stofmængder og volumen, skal du først regne stofmængderne om til koncentrationer med formlen</p>
+<p>I ligevægtsloven indgår koncentrationer. Hvis opgaven oplyser stofmængder og volumen, skal stofmængderne først regnes om til koncentrationer med formlen</p>
 <p><span class="math display">\[
 c = \frac{n}{V}
 \]</span></p>
@@ -1892,7 +1897,7 @@ K = \frac{x}{(0{,}10\ \mathrm{M} - x)^{2}} = 3{,}0\ \mathrm{M^{-1}}
 </ol>
 </div>
 <div class="proev-selv">
-<p><strong>Prøv selv:</strong> <a href="https://kemiformler.dk/animationer/superanimationer/sb2.4_ligevaegtsberegninger/index.html">Ligevægtsberegninger</a>: Træk i <em>x</em>, og regn opgaver trin for trin.</p>
+<p><strong>Prøv selv:</strong> <a href="https://kemiformler.dk/animationer/superanimationer/ligevaegtsberegninger/index.html">Ligevægtsberegninger</a>: Træk i <em>x</em>, og regn opgaver trin for trin.</p>
 </div>
 <div class="til-opgaver">
 <p><a href="../opgaver/b2-5-opgaver.html">Se alle opgaver til emnet “Ligevægtsberegninger” (B2.5)</a></p>
@@ -2879,12 +2884,14 @@ document.addEventListener("DOMContentLoaded", function () {
 // Trin for trin, Video og Åben), og den første udgave vises fra start. Sættes "#aaben" eller "#video" efter sidens
 // adresse, vises den udgave. Uden JavaScript står alle udgaver under hinanden med deres navn over
 // (se stil/kemibogen.scss). Kompendierne vælger udgaven for sig, se noter/kompendier.md.
+// En fjerde udgave, "::: {.udgave .fri}", står sidst (10. dec. 2026: Øvelse 2.4a har Kort, Lang og Åben, hvor
+// Åben er den frie udgave til de hurtige elever).
 document.addEventListener("DOMContentLoaded", function () {
   var bokse = Array.prototype.slice.call(document.querySelectorAll("main .udgave"));
   if (!bokse.length) return;
 
-  var RAEKKE = ["lukket", "video", "aaben"];
-  var STANDARD = { lukket: "Trin for trin", video: "Video", aaben: "Åben" };
+  var RAEKKE = ["lukket", "video", "aaben", "fri"];
+  var STANDARD = { lukket: "Trin for trin", video: "Video", aaben: "Åben", fri: "Fri" };
   function boksensUdgaver(boks) {
     var u = RAEKKE.filter(function (s) { return boks.classList.contains(s); });
     return u.length ? u : ["lukket"];
@@ -2911,8 +2918,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
   var knapper = {};
   function vis(slags, ret_adresse) {
-    // body.udgave-aaben bruges også af knappen Hent som PDF (stil/oevelsepdf.html).
+    // body.udgave-aaben og body.udgave-fri bruges også af knappen Hent som PDF (stil/oevelsepdf.html).
     document.body.classList.toggle("udgave-aaben", slags === "aaben");
+    document.body.classList.toggle("udgave-fri", slags === "fri");
     bokse.forEach(function (boks) {
       boks.classList.toggle("udgave-skjult", boksensUdgaver(boks).indexOf(slags) < 0);
     });
@@ -2998,17 +3006,19 @@ document.addEventListener("DOMContentLoaded", function () {
 
   var lukket = link.getAttribute("href");
   var aaben = boks.getAttribute("data-aaben");
+  // Den frie udgave (::: {.udgave .fri}, Øvelse 2.4a fra 10. dec. 2026) har sin egen PDF, ...-fri.pdf.
+  var fri = boks.getAttribute("data-fri");
   var navn = (link.getAttribute("download") || "").replace(/\.pdf$/, "");
   function opdater() {
-    if (!aaben || !valg) return;
+    if (!(aaben || fri) || !valg) return;
     var knap = valg.querySelector('button[aria-pressed="true"]');
-    var erAaben = document.body.classList.contains("udgave-aaben");
-    link.setAttribute("href", erAaben ? aaben : lukket);
+    var krop = document.body.classList;
+    link.setAttribute("href", krop.contains("udgave-fri") && fri ? fri : krop.contains("udgave-aaben") && aaben ? aaben : lukket);
     link.setAttribute("download", navn + (knap ? " (" + knap.textContent + ")" : "") + ".pdf");
     link.title = knap ? "Henter udgaven " + knap.textContent : "";
   }
   opdater();
-  if (aaben && valg && window.MutationObserver) {
+  if ((aaben || fri) && valg && window.MutationObserver) {
     new MutationObserver(opdater).observe(document.body, { attributes: true, attributeFilter: ["class"] });
   }
 });
@@ -3470,6 +3480,103 @@ document.addEventListener("DOMContentLoaded", function () {
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();
 })();
+</script>
+<!-- Stjerner i Kuriøs kemi (Niels 12. dec. 2026: "et rating-system, så man kunne give 1-3 stjerner, og så kunne vi på
+     den måde finde ud af hvor der skal tyndes ud"). Under hvert kort på siderne til hvert kapitel (body.kuriosa, ikke
+     forsiden) står tre stjerner. Et klik sendes til GoatCounter (se stil/goatcounter.html) som en hændelse med stien
+     stjerne/<side>/<kortets id>/<antal>, fx stjerne/kapitel-4/margarine/3. Ingen cookies: browseren husker kun selv i
+     localStorage, at kortet har fået stjerner, så samme elev ikke stemmer flere gange på samme kort. Tallene samles af
+     vaerktoej/hent_stjerner.py. GoatCounter tæller ikke fra localhost og file://, så stjernerne kan prøves lokalt
+     uden at give stemmer. -->
+<style>
+.kk-stjerner { display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.6rem; margin-top: 0.9rem;
+  padding-top: 0.6rem; border-top: 1px solid #ead8c2; font-size: 0.9em; color: #5c3714; }
+.kk-stjerner .kk-knapper { display: inline-flex; }
+.kk-stjerner button { background: none; border: 0; padding: 0 0.12rem; font-size: 1.7rem; line-height: 1;
+  color: #e3cfb6; cursor: pointer; }
+.kk-stjerner button.kk-fyldt { color: #e0a100; }
+.kk-stjerner button:focus-visible { outline: 2px solid #7a4a1f; border-radius: 4px; }
+.kk-stjerner.kk-afgivet button { cursor: default; }
+.kk-stjerner .kk-tak { color: #5b6b6a; }
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var krop = document.body.classList;
+  if (!krop.contains("kuriosa") || krop.contains("kurioes-forside")) return;
+  var side = (location.pathname.match(/(kapitel-[^\/]+)\.html$/) || [])[1];
+  if (!side) return;
+  var ord = ["", "Ikke så god", "God", "Rigtig god"];
+
+  document.querySelectorAll("section.level2 > .kuriosa-kort").forEach(function (kort) {
+    var id = kort.parentElement.id;
+    var celler = kort.querySelectorAll(".quarto-layout-cell");
+    var celle = celler[celler.length - 1];
+    if (!id || !celle) return;
+    var noegle = "kk-stjerne/" + side + "/" + id;
+    var gemt = 0;
+    try { gemt = parseInt(localStorage.getItem(noegle), 10) || 0; } catch (e) {}
+
+    var linje = document.createElement("div");
+    linje.className = "kk-stjerner";
+    var tekst = document.createElement("span");
+    tekst.textContent = "Hvor god var historien?";
+    var knapper = document.createElement("span");
+    knapper.className = "kk-knapper";
+    var tak = document.createElement("span");
+    tak.className = "kk-tak";
+    linje.append(tekst, knapper, tak);
+
+    var stjerner = [1, 2, 3].map(function (n) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = "★";
+      b.title = ord[n];
+      b.setAttribute("aria-label", n + " af 3 stjerner: " + ord[n]);
+      knapper.appendChild(b);
+      return b;
+    });
+    function vis(n) { stjerner.forEach(function (b, i) { b.classList.toggle("kk-fyldt", i < n); }); }
+    function afgivet(n) {
+      linje.classList.add("kk-afgivet");
+      tekst.textContent = "Din bedømmelse:";
+      tak.textContent = "Tak! " + ord[n] + ".";
+      stjerner.forEach(function (b) { b.disabled = true; });
+      vis(n);
+    }
+
+    stjerner.forEach(function (b, i) {
+      b.addEventListener("mouseenter", function () { if (!gemt) vis(i + 1); });
+      b.addEventListener("focus", function () { if (!gemt) vis(i + 1); });
+      b.addEventListener("click", function () {
+        if (gemt) return;
+        gemt = i + 1;
+        try { localStorage.setItem(noegle, String(gemt)); } catch (e) {}
+        var titel = kort.parentElement.querySelector("h2");
+        if (window.goatcounter && window.goatcounter.count) {
+          window.goatcounter.count({
+            path: "stjerne/" + side + "/" + id + "/" + gemt,
+            title: (titel ? titel.textContent : id) + " (" + gemt + ")",
+            event: true
+          });
+        }
+        afgivet(gemt);
+      });
+    });
+    knapper.addEventListener("mouseleave", function () { if (!gemt) vis(0); });
+
+    if (gemt) afgivet(gemt);
+    celle.appendChild(linje);
+  });
+});
+</script>
+<script>
+// Kuriøs kemi-noterne i højre margen (12. dec. 2026, se stil/kurioes-margen.lua og "Kuriøs kemi" i
+// stil/kemibogen.scss). Klassen column-kuriosa-right får Quartos script til at klappe "På denne side" sammen, mens en
+// note passerer menuen, ligesom ved Quartos egne margennoter. Den sættes først på her i browseren: står en klasse, der
+// begynder med column-, i den byggede side, gør Quarto hele siden til et gitter, så afstandene om overskrifter og
+// figurer bliver større. Navnet ender på -right, så Quarto ikke også klapper menuen til venstre sammen. Scriptet står
+// sidst på siden og kører, før Quartos eget script ser efter margenindhold.
+document.querySelectorAll('.kuriosa-margen').forEach(function (el) { el.classList.add('column-kuriosa-right'); });
 </script>
 <script>
 // Kernestofmærkaten ("Kernestof på kemi B", "Kernestof på kemi A" eller "Supplerende stof") står i .qmd-filen lige
