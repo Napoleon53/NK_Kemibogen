@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-8ce425998c3aa0031b1790a8a1f9ca2b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-60dbffd2a0878fb7d3ab88a3421f4896.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -1479,7 +1479,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="efterbehandling" class="level2">
 <h2 class="anchored" data-anchor-id="efterbehandling">Efterbehandling</h2>
-<div class="ved-siden quarto-layout-panel" data-bredde="9.5" data-layout="[45,55]">
+<div class="ved-siden quarto-layout-panel" data-layout="[45,55]" data-bredde="9.5">
 <div class="quarto-layout-row">
 <div class="quarto-layout-cell" style="flex-basis: 45.0%;justify-content: flex-start;">
 <ol type="1">
@@ -2743,7 +2743,8 @@ document.addEventListener("DOMContentLoaded", function () {
 // materialer, se start()): efter repetitionen står siden "Øvelser til kapitel 7", som bliver til "Øvelser", og
 // bagefter kapitlets øvelser (oevelser/7-5-....html). Øvelserne selv tages ud af menuen; står man på en af dem, er
 // "Øvelser" fremhævet. Kapitlernes navne mister ordet "Kapitel" ("7: Syrer og baser"), så de kan stå på én linje, og
-// delen Materialer (den fulde liste over øvelser) flyttes ned under Bilag.
+// delen Materialer (den fulde liste over øvelser) flyttes ned under Bilag. Temaerne samles under én linje "Temaer"
+// (12. dec. 2026, se samlTemaer()).
 (function () {
   // Modulplanerne står ikke i menuen, kun i tabellen Til læreren på forsiden (Niels 4. nov. 2026: "Menuen er jo
   // egentlig til elever"). Lad listen være tom; skriv kun et kapitels nummer her, hvis Niels beder om planen i menuen.
@@ -3069,6 +3070,38 @@ document.addEventListener("DOMContentLoaded", function () {
     boks.appendChild(a);
   }
 
+  // Temaerne samlet under én linje "Temaer" (Niels 12. dec. 2026: "der er lidt for meget ud i menuen.. og ... ingen
+  // adskilning af temaerne", og navnene skulle kunne stå på én linje; han valgte forslag A af to). Over linjen står en
+  // tynd streg, så kapitlerne står over stregen og Temaer, Bilag og Øvrige materialer under den. Linjen er lukket, og
+  // den åbner sig selv, når man står på en temaside. Temaernes navne mister "Tema 6:" i menuen ("Fyrværkeri"); siden
+  // hedder stadig "Tema 6: Fyrværkeri". Et tema er en del, hvis første link er temaets forside (temaer/fyrvaerkeri.html),
+  // så et nyt tema kommer selv med. A-bogen har ingen temaer og får hverken linje eller streg.
+  function samlTemaer() {
+    var temaer = Array.prototype.filter.call(document.querySelectorAll("#quarto-sidebar li.sidebar-item-section"), function (li) {
+      var c = li.querySelector(":scope > .sidebar-item-container");
+      var a = c && c.querySelector("a.sidebar-link");
+      return a && /(^|\/)temaer\/[a-z-]+\.html$/.test(a.getAttribute("href") || "");
+    });
+    if (!temaer.length) return;
+    var aaben = temaer.some(function (li) { return li.querySelector("a.sidebar-link.active"); });
+    var lukket = aaben ? "" : " collapsed";
+    var gruppe = document.createElement("li");
+    gruppe.className = "sidebar-item sidebar-item-section kapitelmenu-temaer";
+    gruppe.innerHTML = '<div class="sidebar-item-container">' +
+      '<a class="sidebar-item-text sidebar-link kapitelmenu-temaer-knap' + lukket + '" role="button" tabindex="0" data-bs-toggle="collapse" data-bs-target="#kapitelmenu-temaer" aria-expanded="' + aaben + '">' +
+      '<span class="menu-text">Temaer</span></a>' +
+      '<a class="sidebar-item-toggle text-start' + lukket + '" role="button" data-bs-toggle="collapse" data-bs-target="#kapitelmenu-temaer" aria-expanded="' + aaben + '" aria-label="Vis temaerne">' +
+      '<i class="bi bi-chevron-right ms-2"></i></a></div>' +
+      '<ul id="kapitelmenu-temaer" class="collapse list-unstyled sidebar-section depth1' + (aaben ? " show" : "") + '"></ul>';
+    temaer[0].parentNode.insertBefore(gruppe, temaer[0]);
+    var liste = gruppe.querySelector("ul");
+    temaer.forEach(function (li) {
+      liste.appendChild(li);
+      var t = li.querySelector(":scope > .sidebar-item-container .menu-text");
+      if (t) t.textContent = t.textContent.trim().replace(/^Tema\s+\d+:\s*/, "");
+    });
+  }
+
   function start() {
     Array.prototype.forEach.call(document.querySelectorAll("#quarto-sidebar ul.sidebar-section.depth1"), bundpile);
     kuriosaPile();
@@ -3087,6 +3120,7 @@ document.addEventListener("DOMContentLoaded", function () {
     Array.prototype.forEach.call(document.querySelectorAll("#quarto-sidebar li.sidebar-item-section > .sidebar-item-container .menu-text"), function (t) {
       t.textContent = t.textContent.trim().replace(/^Kapitel\s+([AB]?\d+):/, "$1:");
     });
+    samlTemaer();
     // Øvrige materialer står sidst i menuen, under Bilag. Kun Laboratorieøvelser vises; kapitlernes øvelsessider og
     // øvelserne selv tages ud, og står man på en af dem, er Laboratorieøvelser fremhævet (Niels 4. nov. 2026).
     var liste = document.querySelector('#quarto-sidebar a.sidebar-link[href$="oevelser/oversigt.html"]');

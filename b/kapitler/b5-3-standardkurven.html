@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-8ce425998c3aa0031b1790a8a1f9ca2b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-60dbffd2a0878fb7d3ab88a3421f4896.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -1419,7 +1419,6 @@ window.Quarto = {
   <li><a href="#standardopløsninger" id="toc-standardopløsninger" class="nav-link active" data-scroll-target="#standardopløsninger">Standardopløsninger</a></li>
   <li><a href="#standardkurven-er-en-ret-linje" id="toc-standardkurven-er-en-ret-linje" class="nav-link" data-scroll-target="#standardkurven-er-en-ret-linje">Standardkurven er en ret linje</a></li>
   <li><a href="#hældningen-giver-ekstinktionskoefficienten" id="toc-hældningen-giver-ekstinktionskoefficienten" class="nav-link" data-scroll-target="#hældningen-giver-ekstinktionskoefficienten">Hældningen giver ekstinktionskoefficienten</a></li>
-  <li><a href="#fra-målinger-til-koncentration" id="toc-fra-målinger-til-koncentration" class="nav-link" data-scroll-target="#fra-målinger-til-koncentration">Fra målinger til koncentration</a></li>
   <li><a href="#det-lineære-område" id="toc-det-lineære-område" class="nav-link" data-scroll-target="#det-lineære-område">Det lineære område</a></li>
   <li><a href="#stoffer-uden-farve" id="toc-stoffer-uden-farve" class="nav-link" data-scroll-target="#stoffer-uden-farve">Stoffer uden farve</a></li>
   <li><a href="#massekoncentration-er-masse-pr.-volumen" id="toc-massekoncentration-er-masse-pr.-volumen" class="nav-link" data-scroll-target="#massekoncentration-er-masse-pr.-volumen">Massekoncentration er masse pr. volumen</a></li>
@@ -1450,7 +1449,6 @@ window.Quarto = {
 
 
 <p>Varedeklarationen på en rød sodavand oplyser, hvilke farvestoffer sodavanden indeholder, men ikke hvor meget. Indholdet kan bestemmes ved at sammenligne sodavandens absorbans med absorbansen af opløsninger med kendt koncentration. Metoden kaldes spektrofotometrisk analyse.</p>
-<p>Eksemplerne handler om farvestoffet E129, målt ved λ<sub>max</sub>&nbsp;=&nbsp;504&nbsp;nm i kuvetter med lysvejen 1,00 cm. Koncentrationerne er i mikromolær, µM, hvor 1 µM = 10<sup>−6</sup> M.</p>
 <section id="standardopløsninger" class="level2">
 <h2 class="anchored" data-anchor-id="standardopløsninger">Standardopløsninger</h2>
 <p>En <span id="ord-standardoploesning" class="fagord-anker"><strong>standardopløsning</strong></span> har en præcist kendt koncentration af det stof, der skal bestemmes. En analyse bruger flere standardopløsninger med stigende koncentration.</p>
@@ -1465,7 +1463,7 @@ window.Quarto = {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>5,00 mL stamopløsning med 100 µM E129 pipetteres over i en målekolbe på 100,0 mL, som fyldes op med vand. Hvad er koncentrationen i kolben?</p>
+<p>5,00 mL stamopløsning med 100 µM E129 pipetteres over i en målekolbe på 100,0 mL, som fyldes op med vand. Koncentrationerne er i mikromolær, µM, hvor 1 µM = 10<sup>−6</sup> M. Hvad er koncentrationen i kolben?</p>
 <p><span id="ord-kendte-stoerrelser" class="fagord-anker"><strong>Kendte størrelser</strong></span></p>
 <div class="kendte">
 <p><em>c</em><sub>før</sub> = 100 µM</p>
@@ -1489,26 +1487,6 @@ c_{\text{efter}} = \frac{c_{\text{før}} \cdot V_{\text{før}}}{V_{\text{efter}}
 </section>
 <section id="standardkurven-er-en-ret-linje" class="level2">
 <h2 class="anchored" data-anchor-id="standardkurven-er-en-ret-linje">Standardkurven er en ret linje</h2>
-<p><span id="ord-standardkurven" class="fagord-anker"><strong>Standardkurven</strong></span> er en graf, hvor standardopløsningernes absorbans er afbildet som funktion af koncentrationen. Hver standardopløsning giver ét punkt.</p>
-<p>Ifølge Lambert-Beers lov er <span class="math inline">\(A = \varepsilon \cdot l \cdot c\)</span>. Når alle målinger foretages ved samme bølgelængde og lysvej, er <span class="math inline">\(\varepsilon \cdot l\)</span> en konstant. Absorbansen stiger da i samme forhold som koncentrationen. Punkterne ligger på en ret linje gennem (0,&nbsp;0) med hældningen <span class="math inline">\(a = \varepsilon \cdot l\)</span>:</p>
-<p><span class="math display">\[
-A = a \cdot c
-\]</span></p>
-</section>
-<section id="hældningen-giver-ekstinktionskoefficienten" class="level2">
-<h2 class="anchored" data-anchor-id="hældningen-giver-ekstinktionskoefficienten">Hældningen giver ekstinktionskoefficienten</h2>
-<p>Ekstinktionskoefficienten findes ved at dividere hældningen med lysvejen. Eksemplet herunder giver hældningen 0,0260 µM<sup>−1</sup> og forklarer enheden i trin 2. Hældningen betyder, at absorbansen stiger med 0,0260, når koncentrationen af E129 stiger med 1 µM. Lysvejen er 1,00 cm, så ekstinktionskoefficienten bliver</p>
-<p><span class="math display">\[
-\varepsilon = \frac{a}{l} = \frac{0{,}0260\ \text{µM}^{-1}}{1{,}00\ \mathrm{cm}} = 0{,}0260\ \text{µM}^{-1} \cdot \mathrm{cm^{-1}}
-\]</span></p>
-<p>Tabellen over ekstinktionskoefficienter i <a href="../kapitler/b5-2-absorbans-og-lambert-beers-lov.html#ekstinktionskoefficienten">afsnit B5.2</a> angiver <em>ε</em> i M<sup>−1</sup> · cm<sup>−1</sup>. Da 1 M er det samme som 10<sup>6</sup> µM, er absorbansen pr. M en million gange større end absorbansen pr. µM. Tallet 0,0260 ganges derfor med 10<sup>6</sup>:</p>
-<p><span class="math display">\[
-\varepsilon = 0{,}0260 \cdot 10^{6}\ \mathrm{M^{-1} \cdot cm^{-1}} = 2{,}60 \cdot 10^{4}\ \mathrm{M^{-1} \cdot cm^{-1}}
-\]</span></p>
-<p>Ekstinktionskoefficienten for E129 i tabellen har samme værdi.</p>
-</section>
-<section id="fra-målinger-til-koncentration" class="level2">
-<h2 class="anchored" data-anchor-id="fra-målinger-til-koncentration">Fra målinger til koncentration</h2>
 <p>Målingerne er foretaget ved λ<sub>max</sub> efter nulstilling med vand som blindprøve.</p>
 <div id="fig-standardraekke" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1520,9 +1498,11 @@ Figur&nbsp;B5.11: Blindprøven, de fem standardopløsninger og prøven med de m�
 </figcaption>
 </figure>
 </div>
-<div class="ny-side">
-
-</div>
+<p><span id="ord-standardkurven" class="fagord-anker"><strong>Standardkurven</strong></span> er en graf, hvor standardopløsningernes absorbans er afbildet som funktion af koncentrationen. Hver standardopløsning giver ét punkt på kurven.</p>
+<p>Ifølge Lambert-Beers lov er <span class="math inline">\(A = \varepsilon \cdot l \cdot c\)</span>. Når alle målinger foretages ved samme bølgelængde og lysvej, er <span class="math inline">\(\varepsilon \cdot l\)</span> en konstant. Absorbansen stiger da i samme forhold som koncentrationen. Punkterne ligger på en ret linje gennem (0,&nbsp;0) med hældningen <span class="math inline">\(a = \varepsilon \cdot l\)</span>:</p>
+<p><span class="math display">\[
+A = a \cdot c
+\]</span></p>
 <div id="eks-sodavand" class="eksempelboks callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1598,6 +1578,18 @@ A = 0{,}0260\ \mathrm{µM^{-1}} \cdot [\mathrm{E129}] + 0{,}012
 </div>
 <p>Er prøven fortyndet før målingen, regnes koncentrationen bagefter tilbage med fortyndingsformlen. Det kan du øve i <a href="../opgaver/b5-3-opgaver.html#B5.3.7">opgave B5.3.7</a>.</p>
 </section>
+<section id="hældningen-giver-ekstinktionskoefficienten" class="level2">
+<h2 class="anchored" data-anchor-id="hældningen-giver-ekstinktionskoefficienten">Hældningen giver ekstinktionskoefficienten</h2>
+<p>Ekstinktionskoefficienten findes ved at dividere hældningen med lysvejen. Eksemplet ovenfor giver hældningen 0,0260 µM<sup>−1</sup>. Hældningen betyder, at absorbansen stiger med 0,0260, når koncentrationen af E129 stiger med 1 µM. Lysvejen er 1,00 cm, så ekstinktionskoefficienten bliver</p>
+<p><span class="math display">\[
+\varepsilon = \frac{a}{l} = \frac{0{,}0260\ \text{µM}^{-1}}{1{,}00\ \mathrm{cm}} = 0{,}0260\ \text{µM}^{-1} \cdot \mathrm{cm^{-1}}
+\]</span></p>
+<p>Tabellen over ekstinktionskoefficienter i <a href="../kapitler/b5-2-absorbans-og-lambert-beers-lov.html#ekstinktionskoefficienten">afsnit B5.2</a> angiver <em>ε</em> i M<sup>−1</sup> · cm<sup>−1</sup>. Da 1 M er det samme som 10<sup>6</sup> µM, er absorbansen pr. M en million gange større end absorbansen pr. µM. Tallet 0,0260 ganges derfor med 10<sup>6</sup>:</p>
+<p><span class="math display">\[
+\varepsilon = 0{,}0260 \cdot 10^{6}\ \mathrm{M^{-1} \cdot cm^{-1}} = 2{,}60 \cdot 10^{4}\ \mathrm{M^{-1} \cdot cm^{-1}}
+\]</span></p>
+<p>Ekstinktionskoefficienten for E129 i tabellen har samme værdi.</p>
+</section>
 <section id="det-lineære-område" class="level2">
 <h2 class="anchored" data-anchor-id="det-lineære-område">Det lineære område</h2>
 <p>Lambert-Beers lov gælder kun for fortyndede opløsninger. Ved høje koncentrationer ligger punkterne under den rette linje.</p>
@@ -1616,8 +1608,7 @@ Figur&nbsp;B5.12: Ved høje koncentrationer bøjer standardkurven af.
 </section>
 <section id="stoffer-uden-farve" class="level2">
 <h2 class="anchored" data-anchor-id="stoffer-uden-farve">Stoffer uden farve</h2>
-<p>Mange stoffer absorberer ikke synligt lys eller kun meget svagt. Grundvand indeholder for eksempel ofte jern(II)ioner, men de absorberer for lidt lys til, at koncentrationen kan bestemmes ud fra absorbansen.</p>
-<p>Tilsættes et passende reagens, dannes et stof med en kraftig orangerød farve. Reagenset tilsættes i overskud, så alle jern(II)ionerne omdannes til det farvede stof. Standardopløsningerne har kendte koncentrationer af jern(II)ioner og behandles med det samme reagens som prøven. Standardkurven viser derfor absorbansen som funktion af koncentrationen af jern(II)ioner. Blindprøven er vand med reagens, men uden jern.</p>
+<p>Mange stoffer absorberer ikke synligt lys eller kun meget svagt. Grundvand indeholder for eksempel ofte jern(II)ioner, men de absorberer for lidt lys til, at koncentrationen kan bestemmes ud fra absorbansen. Tilsættes et passende reagens, reagerer jern(II)ionerne dog og danner et stof med en kraftig orangerød farve. Reagenset tilsættes i overskud, så alle jern(II)ionerne omdannes til det farvede stof. Standardopløsningerne har kendte koncentrationer af jern(II)ioner og behandles med det samme reagens som prøven. Standardkurven viser derfor absorbansen som funktion af koncentrationen af jern(II)ioner. Blindprøven er vand med reagens, men uden jern.</p>
 <div class="kuriosa-link kuriosa-margen">
 <p><strong>Kuriøs kemi</strong> <a href="../kuriosa/kapitel-b5.html#jaffe">Sprængstof i blodprøven</a></p>
 </div>
@@ -2928,7 +2919,8 @@ document.addEventListener("DOMContentLoaded", function () {
 // materialer, se start()): efter repetitionen står siden "Øvelser til kapitel 7", som bliver til "Øvelser", og
 // bagefter kapitlets øvelser (oevelser/7-5-....html). Øvelserne selv tages ud af menuen; står man på en af dem, er
 // "Øvelser" fremhævet. Kapitlernes navne mister ordet "Kapitel" ("7: Syrer og baser"), så de kan stå på én linje, og
-// delen Materialer (den fulde liste over øvelser) flyttes ned under Bilag.
+// delen Materialer (den fulde liste over øvelser) flyttes ned under Bilag. Temaerne samles under én linje "Temaer"
+// (12. dec. 2026, se samlTemaer()).
 (function () {
   // Modulplanerne står ikke i menuen, kun i tabellen Til læreren på forsiden (Niels 4. nov. 2026: "Menuen er jo
   // egentlig til elever"). Lad listen være tom; skriv kun et kapitels nummer her, hvis Niels beder om planen i menuen.
@@ -3254,6 +3246,38 @@ document.addEventListener("DOMContentLoaded", function () {
     boks.appendChild(a);
   }
 
+  // Temaerne samlet under én linje "Temaer" (Niels 12. dec. 2026: "der er lidt for meget ud i menuen.. og ... ingen
+  // adskilning af temaerne", og navnene skulle kunne stå på én linje; han valgte forslag A af to). Over linjen står en
+  // tynd streg, så kapitlerne står over stregen og Temaer, Bilag og Øvrige materialer under den. Linjen er lukket, og
+  // den åbner sig selv, når man står på en temaside. Temaernes navne mister "Tema 6:" i menuen ("Fyrværkeri"); siden
+  // hedder stadig "Tema 6: Fyrværkeri". Et tema er en del, hvis første link er temaets forside (temaer/fyrvaerkeri.html),
+  // så et nyt tema kommer selv med. A-bogen har ingen temaer og får hverken linje eller streg.
+  function samlTemaer() {
+    var temaer = Array.prototype.filter.call(document.querySelectorAll("#quarto-sidebar li.sidebar-item-section"), function (li) {
+      var c = li.querySelector(":scope > .sidebar-item-container");
+      var a = c && c.querySelector("a.sidebar-link");
+      return a && /(^|\/)temaer\/[a-z-]+\.html$/.test(a.getAttribute("href") || "");
+    });
+    if (!temaer.length) return;
+    var aaben = temaer.some(function (li) { return li.querySelector("a.sidebar-link.active"); });
+    var lukket = aaben ? "" : " collapsed";
+    var gruppe = document.createElement("li");
+    gruppe.className = "sidebar-item sidebar-item-section kapitelmenu-temaer";
+    gruppe.innerHTML = '<div class="sidebar-item-container">' +
+      '<a class="sidebar-item-text sidebar-link kapitelmenu-temaer-knap' + lukket + '" role="button" tabindex="0" data-bs-toggle="collapse" data-bs-target="#kapitelmenu-temaer" aria-expanded="' + aaben + '">' +
+      '<span class="menu-text">Temaer</span></a>' +
+      '<a class="sidebar-item-toggle text-start' + lukket + '" role="button" data-bs-toggle="collapse" data-bs-target="#kapitelmenu-temaer" aria-expanded="' + aaben + '" aria-label="Vis temaerne">' +
+      '<i class="bi bi-chevron-right ms-2"></i></a></div>' +
+      '<ul id="kapitelmenu-temaer" class="collapse list-unstyled sidebar-section depth1' + (aaben ? " show" : "") + '"></ul>';
+    temaer[0].parentNode.insertBefore(gruppe, temaer[0]);
+    var liste = gruppe.querySelector("ul");
+    temaer.forEach(function (li) {
+      liste.appendChild(li);
+      var t = li.querySelector(":scope > .sidebar-item-container .menu-text");
+      if (t) t.textContent = t.textContent.trim().replace(/^Tema\s+\d+:\s*/, "");
+    });
+  }
+
   function start() {
     Array.prototype.forEach.call(document.querySelectorAll("#quarto-sidebar ul.sidebar-section.depth1"), bundpile);
     kuriosaPile();
@@ -3272,6 +3296,7 @@ document.addEventListener("DOMContentLoaded", function () {
     Array.prototype.forEach.call(document.querySelectorAll("#quarto-sidebar li.sidebar-item-section > .sidebar-item-container .menu-text"), function (t) {
       t.textContent = t.textContent.trim().replace(/^Kapitel\s+([AB]?\d+):/, "$1:");
     });
+    samlTemaer();
     // Øvrige materialer står sidst i menuen, under Bilag. Kun Laboratorieøvelser vises; kapitlernes øvelsessider og
     // øvelserne selv tages ud, og står man på en af dem, er Laboratorieøvelser fremhævet (Niels 4. nov. 2026).
     var liste = document.querySelector('#quarto-sidebar a.sidebar-link[href$="oevelser/oversigt.html"]');
