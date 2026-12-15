@@ -48,7 +48,10 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-f42213863b07122eca6d859ed1d651b5.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-945e484884b6debf7fc4a85e92e84a1e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -1815,25 +1818,14 @@ window.MathJax = {
    
   <ul class="collapse">
   <li><a href="#4.3.1" id="toc-4.3.1" class="nav-link active" data-scroll-target="#4.3.1">Opgave 4.3.1: Hvad dannes der?</a></li>
-  <li><a href="#4.3.2" id="toc-4.3.2" class="nav-link" data-scroll-target="#4.3.2">Opgave 4.3.2: Er skemaet afstemt?</a></li>
-  <li><a href="#4.3.3" id="toc-4.3.3" class="nav-link" data-scroll-target="#4.3.3">Opgave 4.3.3: Afstem forbrændingen</a></li>
-  <li><a href="#4.3.4" id="toc-4.3.4" class="nav-link" data-scroll-target="#4.3.4">Opgave 4.3.4: Når det ikke går op</a></li>
-  <li><a href="#4.3.5" id="toc-4.3.5" class="nav-link" data-scroll-target="#4.3.5">Opgave 4.3.5: Ufuldstændig forbrænding</a></li>
-  <li><a href="#4.3.6" id="toc-4.3.6" class="nav-link" data-scroll-target="#4.3.6">Opgave 4.3.6: Substitution</a></li>
-  <li><a href="#4.3.7" id="toc-4.3.7" class="nav-link" data-scroll-target="#4.3.7">Opgave 4.3.7: To reagensglas</a></li>
-  <li><a href="#opgaver-med-fødevaretema" id="toc-opgaver-med-fødevaretema" class="nav-link" data-scroll-target="#opgaver-med-fødevaretema">Opgaver med fødevaretema</a></li>
-  <li><a href="#4.3.mad.1" id="toc-4.3.mad.1" class="nav-link" data-scroll-target="#4.3.mad.1">Opgave 4.3.mad.1: En aften ved gasgrillen</a></li>
-  <li><a href="#4.3.mad.2" id="toc-4.3.mad.2" class="nav-link" data-scroll-target="#4.3.mad.2">Opgave 4.3.mad.2: Grillkul</a></li>
-  <li><a href="#4.3.mad.3" id="toc-4.3.mad.3" class="nav-link" data-scroll-target="#4.3.mad.3">Opgave 4.3.mad.3: Forbrænding i kroppen</a></li>
-  <li><a href="#4.3.mad.4" id="toc-4.3.mad.4" class="nav-link" data-scroll-target="#4.3.mad.4">Opgave 4.3.mad.4: Den sorte gryde</a></li>
-  <li><a href="#opgaver-med-klimatema" id="toc-opgaver-med-klimatema" class="nav-link" data-scroll-target="#opgaver-med-klimatema">Opgaver med klimatema</a></li>
-  <li><a href="#4.3.klima.1" id="toc-4.3.klima.1" class="nav-link" data-scroll-target="#4.3.klima.1">Opgave 4.3.klima.1: Hvad kommer der ud af udstødningen?</a></li>
-  <li><a href="#4.3.klima.2" id="toc-4.3.klima.2" class="nav-link" data-scroll-target="#4.3.klima.2">Opgave 4.3.klima.2: Er forbrændingen afstemt?</a></li>
-  <li><a href="#4.3.klima.3" id="toc-4.3.klima.3" class="nav-link" data-scroll-target="#4.3.klima.3">Opgave 4.3.klima.3: Afstem tre brændstoffer</a></li>
-  <li><a href="#4.3.klima.4" id="toc-4.3.klima.4" class="nav-link" data-scroll-target="#4.3.klima.4">Opgave 4.3.klima.4: Når det ikke går op i benzin og diesel</a></li>
-  <li><a href="#4.3.klima.5" id="toc-4.3.klima.5" class="nav-link" data-scroll-target="#4.3.klima.5">Opgave 4.3.klima.5: For lidt dioxygen</a></li>
-  <li><a href="#4.3.klima.6" id="toc-4.3.klima.6" class="nav-link" data-scroll-target="#4.3.klima.6">Opgave 4.3.klima.6: Kølemidler og ozonlaget</a></li>
-  <li><a href="#4.3.klima.7" id="toc-4.3.klima.7" class="nav-link" data-scroll-target="#4.3.klima.7">Opgave 4.3.klima.7: To glas med benzin</a></li>
+  <li><a href="#4.3.2" id="toc-4.3.2" class="nav-link" data-scroll-target="#4.3.2">Opgave 4.3.2: Afstem forbrændingen</a></li>
+  <li><a href="#4.3.3" id="toc-4.3.3" class="nav-link" data-scroll-target="#4.3.3">Opgave 4.3.3: Ufuldstændig forbrænding</a></li>
+  <li><a href="#4.3.4" id="toc-4.3.4" class="nav-link" data-scroll-target="#4.3.4">Opgave 4.3.4: Substitution</a></li>
+  <li><a href="#4.3.5" id="toc-4.3.5" class="nav-link" data-scroll-target="#4.3.5">Opgave 4.3.5: To reagensglas</a></li>
+  <li><a href="#4.3.6" id="toc-4.3.6" class="nav-link" data-scroll-target="#4.3.6">Opgave 4.3.6: Den sorte gryde</a></li>
+  <li><a href="#4.3.7" id="toc-4.3.7" class="nav-link" data-scroll-target="#4.3.7">Opgave 4.3.7: Grillkul</a></li>
+  <li><a href="#4.3.8" id="toc-4.3.8" class="nav-link" data-scroll-target="#4.3.8">Opgave 4.3.8: Forbrænding i kroppen</a></li>
+  <li><a href="#4.3.9" id="toc-4.3.9" class="nav-link" data-scroll-target="#4.3.9">Opgave 4.3.9: To produkter fra propan</a></li>
   </ul>
 </nav>
     </div>
@@ -1862,6 +1854,9 @@ window.MathJax = {
 <p>Opgaverne hører til afsnit <a href="../kapitler/4-3-alkaners-reaktioner.html">4.3 Alkaners reaktioner</a>. Prøv selv, før du åbner hjælpen under opgaven.</p>
 <section id="4.3.1" class="level2">
 <h2 class="anchored" data-anchor-id="4.3.1">Opgave 4.3.1: Hvad dannes der?</h2>
+<div class="forloebsmaerke ekstra traening" title="Mere træning i det samme. Opgaven er ikke med i kompendiet">
+Ekstraopgave · mere træning
+</div>
 <ol type="a">
 <li>Hvilke to stoffer dannes der ved en fuldstændig forbrænding af et carbonhydrid?</li>
 <li>Hvilke to stoffer kan der også dannes, når forbrændingen er ufuldstændig?</li>
@@ -1923,12 +1918,19 @@ window.MathJax = {
 </div>
 </section>
 <section id="4.3.2" class="level2">
-<h2 class="anchored" data-anchor-id="4.3.2">Opgave 4.3.2: Er skemaet afstemt?</h2>
-<p>Tæl atomerne på begge sider af pilen, og afgør, om reaktionsskemaet er afstemt.</p>
+<h2 class="anchored" data-anchor-id="4.3.2">Opgave 4.3.2: Afstem forbrændingen</h2>
+<p>Tæl atomerne på begge sider af pilen i a og b, og afgør, om reaktionsskemaet er afstemt. Ret tallet foran O<sub>2</sub>, hvis det ikke er.</p>
 <ol type="a">
-<li>CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(g)</li>
-<li>C<sub>2</sub>H<sub>4</sub>(g) + 2 O<sub>2</sub>(g) → 2 CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(g)</li>
-<li>C<sub>3</sub>H<sub>8</sub>(g) + 5 O<sub>2</sub>(g) → 3 CO<sub>2</sub>(g) + 4 H<sub>2</sub>O(g)</li>
+<li><p>Forbrændingen af methan:</p>
+<div class="reaktion">
+<p>CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(g)</p>
+</div></li>
+<li><p>Forbrændingen af propan:</p>
+<div class="reaktion">
+<p>C<sub>3</sub>H<sub>8</sub>(g) + 4 O<sub>2</sub>(g) → 3 CO<sub>2</sub>(g) + 4 H<sub>2</sub>O(g)</p>
+</div></li>
+<li><p>Skriv og afstem reaktionsskemaet for den fuldstændige forbrænding af heptan, C<sub>7</sub>H<sub>16</sub>.</p></li>
+<li><p>Skriv og afstem reaktionsskemaet for den fuldstændige forbrænding af octan, C<sub>8</sub>H<sub>18</sub>.</p></li>
 </ol>
 <div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
@@ -1942,7 +1944,7 @@ window.MathJax = {
 </div>
 <div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Lav et lille skema for hvert reaktionsskema med antallet af C, H og O på venstre side og på højre side.</p>
+<p>Tallet foran en formel ganges med de små tal i formlen. 2 H<sub>2</sub>O indeholder altså 4 hydrogenatomer og 2 oxygenatomer. Til c og d: Skriv først stofferne op, alkanen og O<sub>2</sub> til venstre og CO<sub>2</sub> og H<sub>2</sub>O til højre. Afstem derefter i rækkefølgen carbon, hydrogen og oxygen.</p>
 </div>
 </div>
 </div>
@@ -1958,7 +1960,7 @@ window.MathJax = {
 </div>
 <div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Tallet foran en formel ganges med de små tal i formlen. 2 H<sub>2</sub>O indeholder altså 4 hydrogenatomer og 2 oxygenatomer.</p>
+<p>Heptan har 7 carbonatomer, så der dannes 7 CO<sub>2</sub>, og 16 hydrogenatomer, så der dannes 8 H<sub>2</sub>O. For octan bliver antallet af oxygenatomer til højre et ulige tal, nemlig 16 i CO<sub>2</sub> og 9 i H<sub>2</sub>O, i alt 25. Det svarer til 12½ O<sub>2</sub>, så gang alle tallene i skemaet med 2, så de bliver hele.</p>
 </div>
 </div>
 </div>
@@ -1976,135 +1978,16 @@ window.MathJax = {
 <div class="callout-body-container callout-body">
 <ol type="a">
 <li>Afstemt. Der er 1 C, 4 H og 4 O på begge sider.</li>
-<li>Ikke afstemt. Der er 4 O til venstre og 6 O til højre. Der skal stå 3 O<sub>2</sub>.</li>
-<li>Afstemt. Der er 3 C, 8 H og 10 O på begge sider.</li>
-</ol>
-</div>
-</div>
-</div>
-</section>
-<section id="4.3.3" class="level2">
-<h2 class="anchored" data-anchor-id="4.3.3">Opgave 4.3.3: Afstem forbrændingen</h2>
-<p>Skriv og afstem reaktionsskemaet for den fuldstændige forbrænding af de tre alkaner.</p>
-<ol type="a">
-<li>Pentan, C<sub>5</sub>H<sub>12</sub></li>
-<li>Heptan, C<sub>7</sub>H<sub>16</sub></li>
-<li>Nonan, C<sub>9</sub>H<sub>20</sub></li>
-</ol>
-<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Hjælp 1
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-7" class="callout-7-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Skriv først stofferne op: Alkanen og O<sub>2</sub> til venstre, CO<sub>2</sub> og H<sub>2</sub>O til højre. Afstem derefter i rækkefølgen carbon, hydrogen og oxygen.</p>
-</div>
-</div>
-</div>
-<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 2">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Hjælp 2
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-8" class="callout-8-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Pentan har 5 carbonatomer, så der dannes 5 CO<sub>2</sub>. Pentan har 12 hydrogenatomer, så der dannes 6 H<sub>2</sub>O. Til højre er der nu 10 oxygenatomer i CO<sub>2</sub> og 6 i H<sub>2</sub>O, i alt 16. Hvor mange O<sub>2</sub> svarer det til?</p>
-</div>
-</div>
-</div>
-<div class="facit callout callout-style-default callout-note callout-titled" title="Facit">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Facit
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-9" class="callout-9-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<ol type="a">
-<li>C<sub>5</sub>H<sub>12</sub>(l) + 8 O<sub>2</sub>(g) → 5 CO<sub>2</sub>(g) + 6 H<sub>2</sub>O(g)</li>
+<li>Ikke afstemt. Der er 8 O til venstre og 10 O til højre. Der skal stå 5 O<sub>2</sub>.</li>
 <li>C<sub>7</sub>H<sub>16</sub>(l) + 11 O<sub>2</sub>(g) → 7 CO<sub>2</sub>(g) + 8 H<sub>2</sub>O(g)</li>
-<li>C<sub>9</sub>H<sub>20</sub>(l) + 14 O<sub>2</sub>(g) → 9 CO<sub>2</sub>(g) + 10 H<sub>2</sub>O(g)</li>
-</ol>
-</div>
-</div>
-</div>
-</section>
-<section id="4.3.4" class="level2">
-<h2 class="anchored" data-anchor-id="4.3.4">Opgave 4.3.4: Når det ikke går op</h2>
-<p>Skriv og afstem reaktionsskemaet for den fuldstændige forbrænding af de to alkaner.</p>
-<ol type="a">
-<li>Butan, C<sub>4</sub>H<sub>10</sub></li>
-<li>Octan, C<sub>8</sub>H<sub>18</sub></li>
-</ol>
-<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Hjælp 1
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-10" class="callout-10-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Afstem carbon og hydrogen som i opgave 4.3.3. Antallet af oxygenatomer til højre bliver et ulige tal.</p>
-</div>
-</div>
-</div>
-<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 2">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Hjælp 2
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-11" class="callout-11-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>For butan er der 4 CO<sub>2</sub> og 5 H<sub>2</sub>O til højre. Det er 13 oxygenatomer, og det svarer til 6½ O<sub>2</sub>. Gang alle tallene i skemaet med 2, så de bliver hele.</p>
-</div>
-</div>
-</div>
-<div class="facit callout callout-style-default callout-note callout-titled" title="Facit">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Facit
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-12" class="callout-12-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<ol type="a">
-<li>2 C<sub>4</sub>H<sub>10</sub>(g) + 13 O<sub>2</sub>(g) → 8 CO<sub>2</sub>(g) + 10 H<sub>2</sub>O(g)</li>
 <li>2 C<sub>8</sub>H<sub>18</sub>(l) + 25 O<sub>2</sub>(g) → 16 CO<sub>2</sub>(g) + 18 H<sub>2</sub>O(g)</li>
 </ol>
 </div>
 </div>
 </div>
 </section>
-<section id="4.3.5" class="level2">
-<h2 class="anchored" data-anchor-id="4.3.5">Opgave 4.3.5: Ufuldstændig forbrænding</h2>
+<section id="4.3.3" class="level2">
+<h2 class="anchored" data-anchor-id="4.3.3">Opgave 4.3.3: Ufuldstændig forbrænding</h2>
 <div class="forloebsmaerke ekstra traening" title="Mere træning i det samme. Opgaven er ikke med i kompendiet">
 Ekstraopgave · mere træning
 </div>
@@ -2124,6 +2007,130 @@ Ekstraopgave · mere træning
 <li>Forklar, hvorfor det er farligt at bruge en gasvarmer i et lukket telt.</li>
 </ol>
 <div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Hjælp 1
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Brug den samme rækkefølge som før: Carbon, hydrogen og oxygen. Husk, at CO kun har ét oxygenatom, og at sod slet ikke har nogen.</p>
+</div>
+</div>
+</div>
+<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 2">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Hjælp 2
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>I spørgsmål a er der 3 CO og 4 H<sub>2</sub>O til højre. Det er 7 oxygenatomer, altså 3½ O<sub>2</sub>. Gang alle tallene med 2.</p>
+</div>
+</div>
+</div>
+<div class="facit callout callout-style-default callout-note callout-titled" title="Facit">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Facit
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-9" class="callout-9-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="a">
+<li>2 C<sub>3</sub>H<sub>8</sub>(g) + 7 O<sub>2</sub>(g) → 6 CO(g) + 8 H<sub>2</sub>O(g)</li>
+<li>2 C<sub>2</sub>H<sub>6</sub>(g) + 3 O<sub>2</sub>(g) → 4 C(s) + 6 H<sub>2</sub>O(g)</li>
+<li>Gasvarmeren bruger dioxygenet i teltet. Når der bliver for lidt dioxygen, bliver forbrændingen ufuldstændig, og der dannes carbonmonoxid. Gassen er giftig og kan hverken ses eller lugtes.</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<section id="4.3.4" class="level2">
+<h2 class="anchored" data-anchor-id="4.3.4">Opgave 4.3.4: Substitution</h2>
+<p>Ethan reagerer med dichlor, når der er lys.</p>
+<p><a href="../figurer/opg-ethan-dichlor.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../figurer/opg-ethan-dichlor.svg" class="img-fluid" alt="Ethan og dichlor som stregformler, en pil med ordet lys og en tom, stiplet ramme til produkterne."></a></p>
+<ol type="a">
+<li>Hvad kaldes reaktionstypen?</li>
+<li>Gør reaktionsskemaet færdigt. Tegn produkterne som stregformler.</li>
+<li>Hvorfor sker reaktionen ikke i mørke?</li>
+</ol>
+<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Hjælp 1
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-10" class="callout-10-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Se på <a href="../kapitler/4-3-alkaners-reaktioner.html#fig-substitution">figuren med hexan og dibrom</a>. Her sker det samme, bare med ethan og dichlor.</p>
+</div>
+</div>
+</div>
+<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 2">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Hjælp 2
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-11" class="callout-11-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Der dannes to stoffer. Det ene chloratom tager pladsen efter et hydrogenatom i ethan. Det andet chloratom binder sig til det hydrogenatom, der blev skiftet ud. Tegn begge stoffer med alle atomer og bindinger.</p>
+</div>
+</div>
+</div>
+<div class="facit callout callout-style-default callout-note callout-titled" title="Facit">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Facit
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-12" class="callout-12-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="a">
+<li><p>En substitution</p></li>
+<li><p>Der dannes chlorethan og hydrogenchlorid:</p>
+<p><a href="../figurer/opg-ethan-dichlor-facit.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="../figurer/opg-ethan-dichlor-facit.svg" class="img-fluid" alt="Ethan og dichlor bliver i lys til chlorethan og hydrogenchlorid. Alle stoffer er tegnet som stregformler."></a></p>
+<p>Med molekylformler: C<sub>2</sub>H<sub>6</sub>(g) + Cl<sub>2</sub>(g) → C<sub>2</sub>H<sub>5</sub>Cl(g) + HCl(g)</p></li>
+<li><p>Lyset slår dichlormolekylerne i stykker til løse chloratomer. Uden dem kan reaktionen ikke komme i gang.</p></li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<section id="4.3.5" class="level2">
+<h2 class="anchored" data-anchor-id="4.3.5">Opgave 4.3.5: To reagensglas</h2>
+<p>Der hældes octan og lidt dibrom i to reagensglas, så væsken i begge glas er gul. Glas 1 stilles ind i et mørkt skab. Glas 2 stilles i vindueskarmen i solen. Efter en time er væsken i glas 1 stadig gul, mens væsken i glas 2 er farveløs.</p>
+<ol type="a">
+<li>Hvad hedder reaktionen i glas 2, og hvad skal der til, før den sker?</li>
+<li>Skriv reaktionsskemaet for reaktionen i glas 2. Octan har molekylformlen C<sub>8</sub>H<sub>18</sub>.</li>
+</ol>
+<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -2135,7 +2142,7 @@ Ekstraopgave · mere træning
 </div>
 <div id="callout-13" class="callout-13-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Brug den samme rækkefølge som før: Carbon, hydrogen og oxygen. Husk, at CO kun har ét oxygenatom, og at sod slet ikke har nogen.</p>
+<p>Den gule farve kommer fra dibrom. Når farven forsvinder, er dibrommolekylerne blevet brugt i en reaktion.</p>
 </div>
 </div>
 </div>
@@ -2151,7 +2158,7 @@ Ekstraopgave · mere træning
 </div>
 <div id="callout-14" class="callout-14-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>I spørgsmål a er der 3 CO og 4 H<sub>2</sub>O til højre. Det er 7 oxygenatomer, altså 3½ O<sub>2</sub>. Gang alle tallene med 2.</p>
+<p>Reaktionen er en substitution, og den kræver lys. Der dannes to stoffer: Et molekyle som octan, hvor ét hydrogenatom er skiftet ud med et bromatom, og et lille molekyle med hydrogen og brom.</p>
 </div>
 </div>
 </div>
@@ -2168,26 +2175,22 @@ Ekstraopgave · mere træning
 <div id="callout-15" class="callout-15-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="a">
-<li>2 C<sub>3</sub>H<sub>8</sub>(g) + 7 O<sub>2</sub>(g) → 6 CO(g) + 8 H<sub>2</sub>O(g)</li>
-<li>2 C<sub>2</sub>H<sub>6</sub>(g) + 3 O<sub>2</sub>(g) → 4 C(s) + 6 H<sub>2</sub>O(g)</li>
-<li>Gasvarmeren bruger dioxygenet i teltet. Når der bliver for lidt dioxygen, bliver forbrændingen ufuldstændig, og der dannes carbonmonoxid. Gassen er giftig og kan hverken ses eller lugtes.</li>
+<li>Reaktionen er en substitution, og den kræver lys. I skabet sker der ingen reaktion, så dibrom beholder sin farve. I solen reagerer dibrom med octan, og farven forsvinder.</li>
+<li>C<sub>8</sub>H<sub>18</sub> + Br<sub>2</sub> → C<sub>8</sub>H<sub>17</sub>Br + HBr</li>
 </ol>
 </div>
 </div>
 </div>
 </section>
 <section id="4.3.6" class="level2">
-<h2 class="anchored" data-anchor-id="4.3.6">Opgave 4.3.6: Substitution</h2>
-<p>Ethan reagerer med dichlor, når der er lys.</p>
-<ol type="a">
-<li>Hvad kaldes reaktionstypen?</li>
-<li>Gør reaktionsskemaet færdigt:</li>
-</ol>
-<div class="reaktion">
-<p>C<sub>2</sub>H<sub>6</sub>(g) + Cl<sub>2</sub>(g) → …</p>
+<h2 class="anchored" data-anchor-id="4.3.6">Opgave 4.3.6: Den sorte gryde</h2>
+<div class="forloebsmaerke mad">
+Velegnet til fødevareforløb
 </div>
-<ol start="3" type="a">
-<li>Hvorfor sker reaktionen ikke i mørke?</li>
+<p>En gryde, der har hængt over et bål, er sort i bunden. En gryde, der har stået på et gasblus, er ren.</p>
+<ol type="a">
+<li>Hvad er det sorte stof?</li>
+<li>Hvilken slags forbrænding sker der i bålet, og hvilken sker der i gasblusset?</li>
 </ol>
 <div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
@@ -2201,7 +2204,7 @@ Ekstraopgave · mere træning
 </div>
 <div id="callout-16" class="callout-16-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Se på <a href="../kapitler/4-3-alkaners-reaktioner.html#fig-substitution">figuren med hexan og dibrom</a>. Her sker det samme, bare med ethan og dichlor.</p>
+<p>Flammerne fra et bål er gule. Hvad fortæller farven om forbrændingen?</p>
 </div>
 </div>
 </div>
@@ -2217,7 +2220,7 @@ Ekstraopgave · mere træning
 </div>
 <div id="callout-17" class="callout-17-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Der dannes to stoffer. Det ene chloratom tager pladsen efter et hydrogenatom i ethan. Det andet chloratom binder sig til det hydrogenatom, der blev skiftet ud.</p>
+<p>Sod dannes kun, når forbrændingen er ufuldstændig. I gasblusset blandes gassen med luft, før den brænder.</p>
 </div>
 </div>
 </div>
@@ -2234,20 +2237,27 @@ Ekstraopgave · mere træning
 <div id="callout-18" class="callout-18-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="a">
-<li>En substitution</li>
-<li>C<sub>2</sub>H<sub>6</sub>(g) + Cl<sub>2</sub>(g) → C<sub>2</sub>H<sub>5</sub>Cl(g) + HCl(g)</li>
-<li>Lyset slår dichlormolekylerne i stykker til løse chloratomer. Uden dem kan reaktionen ikke komme i gang.</li>
+<li>Sod, som er carbon</li>
+<li>Forbrændingen er ufuldstændig i bålet og fuldstændig i gasblusset. I bålet kommer der ikke dioxygen nok ind til alle dele af flammen, så der dannes sod, som sætter sig på gryden. I gasblusset blandes gassen med luft, før den brænder, så der dannes kun carbondioxid og vand.</li>
 </ol>
 </div>
 </div>
 </div>
 </section>
 <section id="4.3.7" class="level2">
-<h2 class="anchored" data-anchor-id="4.3.7">Opgave 4.3.7: To reagensglas</h2>
-<p>Der hældes octan og lidt dibrom i to reagensglas, så væsken i begge glas er gul. Glas 1 stilles ind i et mørkt skab. Glas 2 stilles i vindueskarmen i solen. Efter en time er væsken i glas 1 stadig gul, mens væsken i glas 2 er farveløs.</p>
+<h2 class="anchored" data-anchor-id="4.3.7">Opgave 4.3.7: Grillkul</h2>
+<div class="forloebsmaerke mad">
+Velegnet til fødevareforløb
+</div>
+<p>Grillkul består næsten kun af carbon, C.</p>
 <ol type="a">
-<li>Hvad hedder reaktionen i glas 2, og hvad skal der til, før den sker?</li>
-<li>Skriv reaktionsskemaet for reaktionen i glas 2. Octan har formlen C<sub>8</sub>H<sub>18</sub>.</li>
+<li>Når gløderne ligger tæt, og der ikke kommer luft nok til, dannes der carbonmonoxid. Afstem reaktionsskemaet:</li>
+</ol>
+<div class="reaktion">
+<p>C(s) + O<sub>2</sub>(g) → CO(g)</p>
+</div>
+<ol start="2" type="a">
+<li>Forklar, hvorfor man aldrig må tage en grill med glødende kul med ind i et telt eller en stue for at holde varmen.</li>
 </ol>
 <div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
@@ -2261,7 +2271,7 @@ Ekstraopgave · mere træning
 </div>
 <div id="callout-19" class="callout-19-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Den gule farve kommer fra dibrom. Når farven forsvinder, er dibrommolekylerne blevet brugt i en reaktion.</p>
+<p>Tæl oxygenatomerne på begge sider af pilen. Til spørgsmål b: Tænk på, hvilken gas der dannes, når kullene ikke får luft nok.</p>
 </div>
 </div>
 </div>
@@ -2277,7 +2287,7 @@ Ekstraopgave · mere træning
 </div>
 <div id="callout-20" class="callout-20-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Reaktionen er en substitution, og den kræver lys. Der dannes to stoffer: Et molekyle som octan, hvor ét hydrogenatom er skiftet ud med et bromatom, og et lille molekyle med hydrogen og brom.</p>
+<p>I spørgsmål a er der 2 oxygenatomer til venstre og kun 1 til højre. Sæt et 2-tal foran CO, og afstem derefter carbon.</p>
 </div>
 </div>
 </div>
@@ -2294,24 +2304,31 @@ Ekstraopgave · mere træning
 <div id="callout-21" class="callout-21-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="a">
-<li>Reaktionen er en substitution, og den kræver lys. I skabet sker der ingen reaktion, så dibrom beholder sin farve. I solen reagerer dibrom med octan, og farven forsvinder.</li>
-<li>C<sub>8</sub>H<sub>18</sub> + Br<sub>2</sub> → C<sub>8</sub>H<sub>17</sub>Br + HBr</li>
+<li>2 C(s) + O<sub>2</sub>(g) → 2 CO(g)</li>
+<li>Gløderne bruger dioxygenet i rummet, og der dannes carbonmonoxid. Gassen er giftig og kan hverken ses eller lugtes, så man opdager ikke faren i tide.</li>
 </ol>
 </div>
 </div>
 </div>
 </section>
-<section id="opgaver-med-fødevaretema" class="level2 tema">
-<h2 class="tema anchored" data-anchor-id="opgaver-med-fødevaretema">Opgaver med fødevaretema</h2>
-<p>Når vi laver mad over ild, er det en forbrænding. Det er det også, når kroppen henter energi ud af maden.</p>
-</section>
-<section id="4.3.mad.1" class="level2">
-<h2 class="anchored" data-anchor-id="4.3.mad.1">Opgave 4.3.mad.1: En aften ved gasgrillen</h2>
-<p>En gasgrill brænder propan, C<sub>3</sub>H<sub>8</sub>.</p>
+<section id="4.3.8" class="level2">
+<h2 class="anchored" data-anchor-id="4.3.8">Opgave 4.3.8: Forbrænding i kroppen</h2>
+<div class="forloebsmaerke mad">
+Velegnet til fødevareforløb
+</div>
+<div class="forloebsmaerke ekstra traening" title="Mere træning i det samme. Opgaven er ikke med i kompendiet">
+Ekstraopgave · mere træning
+</div>
+<p>Kroppen henter energi ved at forbrænde glucose fra maden. Der dannes de samme to stoffer som ved forbrænding af en alkan.</p>
 <ol type="a">
-<li>Skriv og afstem reaktionsskemaet for den fuldstændige forbrænding af propan.</li>
-<li>Flammen i en gasgrill skal være blå. Hvad betyder det, hvis den bliver gul?</li>
-<li>Hvilke to stoffer dannes der ud over carbondioxid og vand, når der er for lidt dioxygen?</li>
+<li>Hvilke to stoffer dannes der?</li>
+<li>Afstem reaktionsskemaet:</li>
+</ol>
+<div class="reaktion">
+<p>C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>(aq) + O<sub>2</sub>(aq) → CO<sub>2</sub>(aq) + H<sub>2</sub>O(l)</p>
+</div>
+<ol start="3" type="a">
+<li>Hvordan kommer kroppen af med den carbondioxid, der dannes?</li>
 </ol>
 <div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-22-contents" aria-controls="callout-22" aria-expanded="false" aria-label="Toggle callout">
@@ -2325,7 +2342,7 @@ Ekstraopgave · mere træning
 </div>
 <div id="callout-22" class="callout-22-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Afstem i rækkefølgen carbon, hydrogen og oxygen. Til spørgsmål b og c skal du læse om ufuldstændig forbrænding.</p>
+<p>Afstem i rækkefølgen carbon, hydrogen og oxygen. Læg mærke til, at der også er oxygenatomer i glucose.</p>
 </div>
 </div>
 </div>
@@ -2341,7 +2358,7 @@ Ekstraopgave · mere træning
 </div>
 <div id="callout-23" class="callout-23-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Der skal 3 CO<sub>2</sub> og 4 H<sub>2</sub>O til højre. Den gule farve kommer fra små partikler, der gløder i flammen.</p>
+<p>Der dannes 6 CO<sub>2</sub> og 6 H<sub>2</sub>O. Til højre er der 12 oxygenatomer i CO<sub>2</sub> og 6 i H<sub>2</sub>O, i alt 18. Glucose har selv 6 oxygenatomer med, så O<sub>2</sub> skal kun levere de sidste 12.</p>
 </div>
 </div>
 </div>
@@ -2358,26 +2375,20 @@ Ekstraopgave · mere træning
 <div id="callout-24" class="callout-24-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="a">
-<li>C<sub>3</sub>H<sub>8</sub>(g) + 5 O<sub>2</sub>(g) → 3 CO<sub>2</sub>(g) + 4 H<sub>2</sub>O(g)</li>
-<li>En gul flamme betyder, at forbrændingen er ufuldstændig, fordi der er for lidt dioxygen. Den gule farve kommer fra små sodpartikler, der gløder.</li>
-<li>Carbonmonoxid, CO, og sod, som er rent carbon, C.</li>
+<li>Carbondioxid og vand</li>
+<li>C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>(aq) + 6 O<sub>2</sub>(aq) → 6 CO<sub>2</sub>(aq) + 6 H<sub>2</sub>O(l)</li>
+<li>Blodet fører carbondioxiden til lungerne, og vi ånder den ud.</li>
 </ol>
 </div>
 </div>
 </div>
 </section>
-<section id="4.3.mad.2" class="level2">
-<h2 class="anchored" data-anchor-id="4.3.mad.2">Opgave 4.3.mad.2: Grillkul</h2>
-<p>Grillkul består næsten kun af carbon, C.</p>
+<section id="4.3.9" class="level2">
+<h2 class="anchored" data-anchor-id="4.3.9">Opgave 4.3.9: To produkter fra propan</h2>
+<p>Propan reagerer med dibrom, når der er lys. Et af hydrogenatomerne i propan bliver skiftet ud med et bromatom.</p>
 <ol type="a">
-<li>Skriv reaktionsskemaet for den fuldstændige forbrænding af carbon.</li>
-<li>Når gløderne ligger tæt, og der ikke kommer luft nok til, dannes der carbonmonoxid. Afstem reaktionsskemaet:</li>
-</ol>
-<div class="reaktion">
-<p>C(s) + O<sub>2</sub>(g) → CO(g)</p>
-</div>
-<ol start="3" type="a">
-<li>Forklar, hvorfor man aldrig må tage en grill med glødende kul med ind i et telt eller en stue for at holde varmen.</li>
+<li>Skriv reaktionsskemaet med molekylformler.</li>
+<li>Bromatomet kan sidde på et af de yderste carbonatomer eller på det midterste carbonatom. Tegn de to produkter med brom som stregformler.</li>
 </ol>
 <div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-25-contents" aria-controls="callout-25" aria-expanded="false" aria-label="Toggle callout">
@@ -2391,7 +2402,7 @@ Ekstraopgave · mere træning
 </div>
 <div id="callout-25" class="callout-25-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Ved en fuldstændig forbrænding bliver alt carbon til carbondioxid. Der er ingen hydrogen i kul, så der dannes ikke vand.</p>
+<p>Det hydrogenatom, der bliver skiftet ud, danner hydrogenbromid, HBr, sammen med det andet bromatom fra dibrom. Se <a href="../kapitler/4-3-alkaners-reaktioner.html#fig-substitution">figuren med hexan og dibrom</a>.</p>
 </div>
 </div>
 </div>
@@ -2407,7 +2418,7 @@ Ekstraopgave · mere træning
 </div>
 <div id="callout-26" class="callout-26-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>I spørgsmål b er der 2 oxygenatomer til venstre og kun 1 til højre. Sæt et 2-tal foran CO, og afstem derefter carbon.</p>
+<p>Propan, C<sub>3</sub>H<sub>8</sub>, mister ét hydrogenatom og får ét bromatom. Tegn propan med alle atomer og bindinger to gange, og sæt Br i stedet for et H på det yderste carbonatom i den ene tegning og på det midterste i den anden.</p>
 </div>
 </div>
 </div>
@@ -2424,578 +2435,9 @@ Ekstraopgave · mere træning
 <div id="callout-27" class="callout-27-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="a">
-<li>C(s) + O<sub>2</sub>(g) → CO<sub>2</sub>(g)</li>
-<li>2 C(s) + O<sub>2</sub>(g) → 2 CO(g)</li>
-<li>Gløderne bruger dioxygenet i rummet, og der dannes carbonmonoxid. Gassen er giftig og kan hverken ses eller lugtes, så man opdager ikke faren i tide.</li>
-</ol>
-</div>
-</div>
-</div>
-</section>
-<section id="4.3.mad.3" class="level2">
-<h2 class="anchored" data-anchor-id="4.3.mad.3">Opgave 4.3.mad.3: Forbrænding i kroppen</h2>
-<p>Kroppen henter energi ved at forbrænde glucose fra maden. Der dannes de samme to stoffer som ved forbrænding af en alkan.</p>
-<ol type="a">
-<li>Hvilke to stoffer dannes der?</li>
-<li>Afstem reaktionsskemaet:</li>
-</ol>
-<div class="reaktion">
-<p>C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>(aq) + O<sub>2</sub>(aq) → CO<sub>2</sub>(aq) + H<sub>2</sub>O(l)</p>
-</div>
-<ol start="3" type="a">
-<li>Hvordan kommer kroppen af med den carbondioxid, der dannes?</li>
-</ol>
-<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-28-contents" aria-controls="callout-28" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Hjælp 1
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-28" class="callout-28-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Afstem i rækkefølgen carbon, hydrogen og oxygen. Læg mærke til, at der også er oxygenatomer i glucose.</p>
-</div>
-</div>
-</div>
-<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 2">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-29-contents" aria-controls="callout-29" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Hjælp 2
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-29" class="callout-29-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Der dannes 6 CO<sub>2</sub> og 6 H<sub>2</sub>O. Til højre er der 12 oxygenatomer i CO<sub>2</sub> og 6 i H<sub>2</sub>O, i alt 18. Glucose har selv 6 oxygenatomer med, så O<sub>2</sub> skal kun levere de sidste 12.</p>
-</div>
-</div>
-</div>
-<div class="facit callout callout-style-default callout-note callout-titled" title="Facit">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-30-contents" aria-controls="callout-30" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Facit
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-30" class="callout-30-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<ol type="a">
-<li>Carbondioxid og vand</li>
-<li>C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>(aq) + 6 O<sub>2</sub>(aq) → 6 CO<sub>2</sub>(aq) + 6 H<sub>2</sub>O(l)</li>
-<li>Blodet fører carbondioxiden til lungerne, og vi ånder den ud.</li>
-</ol>
-</div>
-</div>
-</div>
-</section>
-<section id="4.3.mad.4" class="level2">
-<h2 class="anchored" data-anchor-id="4.3.mad.4">Opgave 4.3.mad.4: Den sorte gryde</h2>
-<p>En gryde, der har hængt over et bål, er sort i bunden. En gryde, der har stået på et gasblus, er ren.</p>
-<ol type="a">
-<li>Hvad er det sorte stof?</li>
-<li>Hvilken slags forbrænding sker der i bålet, og hvilken sker der i gasblusset?</li>
-</ol>
-<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-31-contents" aria-controls="callout-31" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Hjælp 1
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-31" class="callout-31-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Flammerne fra et bål er gule. Hvad fortæller farven om forbrændingen?</p>
-</div>
-</div>
-</div>
-<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 2">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-32-contents" aria-controls="callout-32" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Hjælp 2
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-32" class="callout-32-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Sod dannes kun, når forbrændingen er ufuldstændig. I gasblusset blandes gassen med luft, før den brænder.</p>
-</div>
-</div>
-</div>
-<div class="facit callout callout-style-default callout-note callout-titled" title="Facit">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-33-contents" aria-controls="callout-33" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Facit
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-33" class="callout-33-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<ol type="a">
-<li>Sod, som er carbon</li>
-<li>Forbrændingen er ufuldstændig i bålet og fuldstændig i gasblusset. I bålet kommer der ikke dioxygen nok ind til alle dele af flammen, så der dannes sod, som sætter sig på gryden. I gasblusset blandes gassen med luft, før den brænder, så der dannes kun carbondioxid og vand.</li>
-</ol>
-</div>
-</div>
-</div>
-</section>
-<section id="opgaver-med-klimatema" class="level2 tema klima">
-<h2 class="tema klima anchored" data-anchor-id="opgaver-med-klimatema">Opgaver med klimatema</h2>
-<p>Når benzin, diesel og gas brænder, bliver carbonatomerne til carbondioxid. Opgaverne træner det samme som opgave 4.3.1 til 4.3.7, men handler alle om fossile brændstoffer. Baggrunden står på siderne <a href="../temaer/t2-4-naar-plast-braender.html">T2.4 Når plast brænder</a> og <a href="../temaer/t3-3-carbonets-kredsloeb.html">T3.3 Carbonets kredsløb</a>.</p>
-</section>
-<section id="4.3.klima.1" class="level2">
-<h2 class="anchored" data-anchor-id="4.3.klima.1">Opgave 4.3.klima.1: Hvad kommer der ud af udstødningen?</h2>
-<ol type="a">
-<li>Hvilke to stoffer dannes der, når benzin brænder fuldstændigt i en bilmotor?</li>
-<li>Hvilke to stoffer kan der også dannes, når forbrændingen er ufuldstændig?</li>
-<li>Hvad er årsagen til, at en forbrænding bliver ufuldstændig?</li>
-<li>En gammel dieselbil sender sort røg ud af udstødningen. Hvad fortæller det om forbrændingen?</li>
-</ol>
-<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-34-contents" aria-controls="callout-34" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Hjælp 1
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-34" class="callout-34-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Læs afsnittene <em>Forbrænding</em> og <em>Ufuldstændig forbrænding</em> i afsnit 4.3.</p>
-</div>
-</div>
-</div>
-<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 2">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-35-contents" aria-controls="callout-35" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Hjælp 2
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-35" class="callout-35-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Carbonatomerne i brændstoffet bliver til CO<sub>2</sub>, når der er dioxygen nok. Er der for lidt dioxygen, får hvert carbonatom kun ét oxygenatom eller slet ingen. Sod er sort.</p>
-</div>
-</div>
-</div>
-<div class="facit callout callout-style-default callout-note callout-titled" title="Facit">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-36-contents" aria-controls="callout-36" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Facit
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-36" class="callout-36-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<ol type="a">
-<li>Carbondioxid, CO<sub>2</sub>, og vand, H<sub>2</sub>O</li>
-<li>Carbonmonoxid, CO, og sod, som er carbon, C</li>
-<li>Der er for lidt dioxygen.</li>
-<li>Den sorte røg er sod. Forbrændingen er altså ufuldstændig.</li>
-</ol>
-</div>
-</div>
-</div>
-</section>
-<section id="4.3.klima.2" class="level2">
-<h2 class="anchored" data-anchor-id="4.3.klima.2">Opgave 4.3.klima.2: Er forbrændingen afstemt?</h2>
-<p>Tæl atomerne på begge sider af pilen, og afgør, om reaktionsskemaet er afstemt.</p>
-<ol type="a">
-<li>Ethan fra naturgas: C<sub>2</sub>H<sub>6</sub>(g) + 3 O<sub>2</sub>(g) → 2 CO<sub>2</sub>(g) + 3 H<sub>2</sub>O(g)</li>
-<li>Pentan fra benzin: C<sub>5</sub>H<sub>12</sub>(l) + 8 O<sub>2</sub>(g) → 5 CO<sub>2</sub>(g) + 6 H<sub>2</sub>O(g)</li>
-<li>Bioethanol: C<sub>2</sub>H<sub>5</sub>OH(l) + 3 O<sub>2</sub>(g) → 2 CO<sub>2</sub>(g) + 3 H<sub>2</sub>O(g)</li>
-</ol>
-<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-37-contents" aria-controls="callout-37" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Hjælp 1
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-37" class="callout-37-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Tæl carbon, hydrogen og oxygen hver for sig. Tallet foran en formel skal ganges med det lille tal i formlen.</p>
-</div>
-</div>
-</div>
-<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 2">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-38-contents" aria-controls="callout-38" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Hjælp 2
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-38" class="callout-38-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>I skema a er der 6 oxygenatomer til venstre i de 3 O<sub>2</sub>. Til højre er der 4 i de 2 CO<sub>2</sub> og 3 i vand. I skema c skal du huske oxygenatomet i ethanol.</p>
-</div>
-</div>
-</div>
-<div class="facit callout callout-style-default callout-note callout-titled" title="Facit">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-39-contents" aria-controls="callout-39" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Facit
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-39" class="callout-39-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<ol type="a">
-<li>Nej. Der er 6 oxygenatomer til venstre og 7 til højre.</li>
-<li>Ja. Der er 5 C, 12 H og 16 O på begge sider.</li>
-<li>Ja. Der er 2 C, 6 H og 7 O på begge sider.</li>
-</ol>
-</div>
-</div>
-</div>
-</section>
-<section id="4.3.klima.3" class="level2">
-<h2 class="anchored" data-anchor-id="4.3.klima.3">Opgave 4.3.klima.3: Afstem tre brændstoffer</h2>
-<p>Skriv og afstem reaktionsskemaet for den fuldstændige forbrænding af de tre alkaner.</p>
-<ol type="a">
-<li>Propan fra flaskegas, C<sub>3</sub>H<sub>8</sub></li>
-<li>Undecan fra flybrændstof, C<sub>11</sub>H<sub>24</sub></li>
-<li>Pentadecan fra dieselolie, C<sub>15</sub>H<sub>32</sub></li>
-</ol>
-<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-40-contents" aria-controls="callout-40" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Hjælp 1
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-40" class="callout-40-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Følg rækkefølgen i afsnit 4.3: Først carbon, så hydrogen og til sidst oxygen.</p>
-</div>
-</div>
-</div>
-<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 2">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-41-contents" aria-controls="callout-41" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Hjælp 2
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-41" class="callout-41-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>For propan giver 3 carbonatomer 3 CO<sub>2</sub>, og 8 hydrogenatomer giver 4 H<sub>2</sub>O. Til højre er der så 6 oxygenatomer i CO<sub>2</sub> og 4 i H<sub>2</sub>O, i alt 10, og det svarer til 5 O<sub>2</sub>.</p>
-</div>
-</div>
-</div>
-<div class="facit callout callout-style-default callout-note callout-titled" title="Facit">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-42-contents" aria-controls="callout-42" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Facit
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-42" class="callout-42-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<ol type="a">
-<li>C<sub>3</sub>H<sub>8</sub>(g) + 5 O<sub>2</sub>(g) → 3 CO<sub>2</sub>(g) + 4 H<sub>2</sub>O(g)</li>
-<li>C<sub>11</sub>H<sub>24</sub>(l) + 17 O<sub>2</sub>(g) → 11 CO<sub>2</sub>(g) + 12 H<sub>2</sub>O(g)</li>
-<li>C<sub>15</sub>H<sub>32</sub>(l) + 23 O<sub>2</sub>(g) → 15 CO<sub>2</sub>(g) + 16 H<sub>2</sub>O(g)</li>
-</ol>
-</div>
-</div>
-</div>
-</section>
-<section id="4.3.klima.4" class="level2">
-<h2 class="anchored" data-anchor-id="4.3.klima.4">Opgave 4.3.klima.4: Når det ikke går op i benzin og diesel</h2>
-<p>Skriv og afstem reaktionsskemaet for den fuldstændige forbrænding af de to alkaner.</p>
-<ol type="a">
-<li>Hexan fra benzin, C<sub>6</sub>H<sub>14</sub></li>
-<li>Decan fra dieselolie, C<sub>10</sub>H<sub>22</sub></li>
-</ol>
-<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-43-contents" aria-controls="callout-43" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Hjælp 1
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-43" class="callout-43-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Afstem carbon og hydrogen som i opgave 4.3.klima.3. Antallet af oxygenatomer til højre bliver et ulige tal.</p>
-</div>
-</div>
-</div>
-<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 2">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-44-contents" aria-controls="callout-44" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Hjælp 2
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-44" class="callout-44-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>For hexan er der 6 CO<sub>2</sub> og 7 H<sub>2</sub>O til højre. Det er 19 oxygenatomer, og det svarer til 9½ O<sub>2</sub>. Gang alle tallene i skemaet med 2, så de bliver hele.</p>
-</div>
-</div>
-</div>
-<div class="facit callout callout-style-default callout-note callout-titled" title="Facit">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-45-contents" aria-controls="callout-45" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Facit
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-45" class="callout-45-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<ol type="a">
-<li>2 C<sub>6</sub>H<sub>14</sub>(l) + 19 O<sub>2</sub>(g) → 12 CO<sub>2</sub>(g) + 14 H<sub>2</sub>O(g)</li>
-<li>2 C<sub>10</sub>H<sub>22</sub>(l) + 31 O<sub>2</sub>(g) → 20 CO<sub>2</sub>(g) + 22 H<sub>2</sub>O(g)</li>
-</ol>
-</div>
-</div>
-</div>
-</section>
-<section id="4.3.klima.5" class="level2">
-<h2 class="anchored" data-anchor-id="4.3.klima.5">Opgave 4.3.klima.5: For lidt dioxygen</h2>
-<ol type="a">
-<li>Afstem reaktionsskemaet, hvor naturgas brænder med for lidt dioxygen, og der dannes carbonmonoxid:</li>
-</ol>
-<div class="reaktion">
-<p>CH<sub>4</sub>(g) + O<sub>2</sub>(g) → CO(g) + H<sub>2</sub>O(g)</p>
-</div>
-<ol start="2" type="a">
-<li>Afstem reaktionsskemaet, hvor propan brænder med meget lidt dioxygen, og der dannes sod:</li>
-</ol>
-<div class="reaktion">
-<p>C<sub>3</sub>H<sub>8</sub>(g) + O<sub>2</sub>(g) → C(s) + H<sub>2</sub>O(g)</p>
-</div>
-<ol start="3" type="a">
-<li>Forklar, hvorfor en bil ikke må stå med motoren tændt i en lukket garage.</li>
-</ol>
-<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-46-contents" aria-controls="callout-46" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Hjælp 1
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-46" class="callout-46-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Afstem carbon først, så hydrogen og til sidst oxygen. Læg mærke til, at der kun er ét oxygenatom i CO og slet ingen i C.</p>
-</div>
-</div>
-</div>
-<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 2">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-47-contents" aria-controls="callout-47" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Hjælp 2
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-47" class="callout-47-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>I skema a giver 1 CO og 2 H<sub>2</sub>O i alt 3 oxygenatomer. Det svarer til 1½ O<sub>2</sub>, så alle tal skal ganges med 2. Til spørgsmål c: Tænk på, hvad der sker med mængden af dioxygen i et lukket rum.</p>
-</div>
-</div>
-</div>
-<div class="facit callout callout-style-default callout-note callout-titled" title="Facit">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-48-contents" aria-controls="callout-48" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Facit
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-48" class="callout-48-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<ol type="a">
-<li>2 CH<sub>4</sub>(g) + 3 O<sub>2</sub>(g) → 2 CO(g) + 4 H<sub>2</sub>O(g)</li>
-<li>C<sub>3</sub>H<sub>8</sub>(g) + 2 O<sub>2</sub>(g) → 3 C(s) + 4 H<sub>2</sub>O(g)</li>
-<li>Motoren bruger dioxygenet i garagen. Når der er for lidt dioxygen, bliver forbrændingen ufuldstændig, og der dannes carbonmonoxid. Gassen er giftig, og den kan hverken ses eller lugtes.</li>
-</ol>
-</div>
-</div>
-</div>
-</section>
-<section id="4.3.klima.6" class="level2">
-<h2 class="anchored" data-anchor-id="4.3.klima.6">Opgave 4.3.klima.6: Kølemidler og ozonlaget</h2>
-<p>Methan reagerer med dichlor, når der er lys.</p>
-<ol type="a">
-<li>Hvad kaldes reaktionstypen?</li>
-<li>Gør reaktionsskemaet færdigt:</li>
-</ol>
-<div class="reaktion">
-<p>CH<sub>4</sub>(g) + Cl<sub>2</sub>(g) → …</p>
-</div>
-<ol start="3" type="a">
-<li>Hvorfor sker reaktionen ikke i mørke?</li>
-<li>I gamle køleskabe brugte man kølemidlet CCl<sub>2</sub>F<sub>2</sub>, som skadede ozonlaget. Hvor mange af hydrogenatomerne i methan er skiftet ud med andre atomer i det stof?</li>
-</ol>
-<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-49-contents" aria-controls="callout-49" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Hjælp 1
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-49" class="callout-49-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Se på <a href="../kapitler/4-3-alkaners-reaktioner.html#fig-substitution">figuren med substitution</a>. Ét hydrogenatom bliver skiftet ud med et chloratom.</p>
-</div>
-</div>
-</div>
-<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 2">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-50-contents" aria-controls="callout-50" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Hjælp 2
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-50" class="callout-50-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Der dannes to stoffer. Det hydrogenatom, der forlader methan, binder sig til det andet chloratom. Til spørgsmål d: Methan har fire hydrogenatomer.</p>
-</div>
-</div>
-</div>
-<div class="facit callout callout-style-default callout-note callout-titled" title="Facit">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-51-contents" aria-controls="callout-51" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Facit
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-51" class="callout-51-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<ol type="a">
-<li>Substitution</li>
-<li>CH<sub>4</sub>(g) + Cl<sub>2</sub>(g) → CH<sub>3</sub>Cl(g) + HCl(g)</li>
-<li>Lyset skal til for at sætte reaktionen i gang.</li>
-<li>Alle fire. To er skiftet ud med chlor, og to er skiftet ud med fluor.</li>
-</ol>
-</div>
-</div>
-</div>
-</section>
-<section id="4.3.klima.7" class="level2">
-<h2 class="anchored" data-anchor-id="4.3.klima.7">Opgave 4.3.klima.7: To glas med benzin</h2>
-<p>Der hældes heptan, som findes i benzin, og lidt dibrom i to reagensglas, så væsken i begge glas er gul. Glas 1 pakkes ind i sølvpapir. Glas 2 stilles under en kraftig lampe. Efter en time er væsken i glas 1 stadig gul, mens væsken i glas 2 er farveløs.</p>
-<ol type="a">
-<li>Hvad hedder reaktionen i glas 2, og hvad skal der til, før den sker?</li>
-<li>Skriv reaktionsskemaet for reaktionen i glas 2. Heptan har formlen C<sub>7</sub>H<sub>16</sub>.</li>
-</ol>
-<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-52-contents" aria-controls="callout-52" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Hjælp 1
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-52" class="callout-52-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Den gule farve kommer fra dibrom. Når farven forsvinder, er dibrommolekylerne blevet brugt i en reaktion.</p>
-</div>
-</div>
-</div>
-<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 2">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-53-contents" aria-controls="callout-53" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Hjælp 2
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-53" class="callout-53-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Reaktionen er en substitution, og den kræver lys. Der dannes to stoffer: Et molekyle som heptan, hvor ét hydrogenatom er skiftet ud med et bromatom, og et lille molekyle med hydrogen og brom.</p>
-</div>
-</div>
-</div>
-<div class="facit callout callout-style-default callout-note callout-titled" title="Facit">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-54-contents" aria-controls="callout-54" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Facit
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-54" class="callout-54-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<ol type="a">
-<li>Reaktionen er en substitution, og den kræver lys. I sølvpapiret sker der ingen reaktion, så dibrom beholder sin farve. Under lampen reagerer dibrom med heptan, og farven forsvinder.</li>
-<li>C<sub>7</sub>H<sub>16</sub> + Br<sub>2</sub> → C<sub>7</sub>H<sub>15</sub>Br + HBr</li>
+<li><p>C<sub>3</sub>H<sub>8</sub> + Br<sub>2</sub> → C<sub>3</sub>H<sub>7</sub>Br + HBr</p></li>
+<li><p>Produkterne er 1-brompropan og 2-brompropan:</p>
+<p><a href="../figurer/opg-propan-dibrom-facit.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="../figurer/opg-propan-dibrom-facit.svg" class="img-fluid" alt="Stregformlerne for 1-brompropan med bromatomet på det yderste carbonatom og 2-brompropan med bromatomet på det midterste carbonatom."></a></p></li>
 </ol>
 </div>
 </div>
@@ -6643,6 +6085,38 @@ mark.kb-mark.kb-blink { animation: kb-blink 1.6s ease-out; }
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

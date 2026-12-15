@@ -48,7 +48,10 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-f42213863b07122eca6d859ed1d651b5.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-945e484884b6debf7fc4a85e92e84a1e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -1819,6 +1822,7 @@ window.MathJax = {
   <li><a href="#3.3.3" id="toc-3.3.3" class="nav-link" data-scroll-target="#3.3.3">Opgave 3.3.3: Bindinger i krop og medicin</a></li>
   <li><a href="#3.3.4" id="toc-3.3.4" class="nav-link" data-scroll-target="#3.3.4">Opgave 3.3.4: Hvilket atom får δ−?</a></li>
   <li><a href="#3.3.5" id="toc-3.3.5" class="nav-link" data-scroll-target="#3.3.5">Opgave 3.3.5: Bindingerne i fem molekyler</a></li>
+  <li><a href="#3.3.6" id="toc-3.3.6" class="nav-link" data-scroll-target="#3.3.6">Opgave 3.3.6: Skyerne om HCl og HF</a></li>
   </ul>
 </nav>
     </div>
@@ -1847,9 +1851,6 @@ window.MathJax = {
 <p>Opgaverne hører til afsnit <a href="../kapitler/3-3-elektronegativitet-og-polaere-bindinger.html">3.3 Elektronegativitet og polære bindinger</a>. Prøv selv, før du åbner hjælpen under opgaven. Elektronegativiteterne står i <a href="../kapitler/3-3-elektronegativitet-og-polaere-bindinger.html#fig-elektronegativitet">figuren i afsnit 3.3</a>.</p>
 <section id="3.3.1" class="level2">
 <h2 class="anchored" data-anchor-id="3.3.1">Opgave 3.3.1: Find elektronegativiteten</h2>
-<div class="forloebsmaerke ekstra traening" title="Mere træning i det samme. Opgaven er ikke med i kompendiet">
-Ekstraopgave · mere træning
-</div>
 <ol type="a">
 <li>Find elektronegativiteten for hvert grundstof.</li>
 </ol>
@@ -2132,9 +2133,6 @@ Ekstraopgave · mere træning
 <div class="forloebsmaerke sundhed">
 Velegnet til sundhedsforløb
 </div>
-<div class="forloebsmaerke ekstra traening" title="Mere træning i det samme. Opgaven er ikke med i kompendiet">
-Ekstraopgave · mere træning
-</div>
 <p>Beregn forskellen i elektronegativitet, og afgør, om bindingen er upolær, polær eller en ionbinding. Første række er vist som eksempel.</p>
 <table class="caption-top table">
 <thead>
@@ -2155,22 +2153,8 @@ Ekstraopgave · mere træning
 <td style="text-align: center;">polær</td>
 </tr>
 <tr class="even">
-<td style="text-align: center;">O−H</td>
-<td style="text-align: left;">vand</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr class="odd">
 <td style="text-align: center;">C−H</td>
 <td style="text-align: left;">fedt</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: center;">N−H</td>
-<td style="text-align: left;">ammoniak</td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: center;"></td>
@@ -2268,25 +2252,11 @@ Ekstraopgave · mere træning
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: center;">O−H</td>
-<td style="text-align: left;">vand</td>
-<td style="text-align: center;">3,5 − 2,1</td>
-<td style="text-align: center;">1,4</td>
-<td style="text-align: center;">polær</td>
-</tr>
-<tr class="even">
 <td style="text-align: center;">C−H</td>
 <td style="text-align: left;">fedt</td>
 <td style="text-align: center;">2,5 − 2,1</td>
 <td style="text-align: center;">0,4</td>
 <td style="text-align: center;">upolær</td>
-</tr>
-<tr class="odd">
-<td style="text-align: center;">N−H</td>
-<td style="text-align: left;">ammoniak</td>
-<td style="text-align: center;">3,0 − 2,1</td>
-<td style="text-align: center;">0,9</td>
-<td style="text-align: center;">polær</td>
 </tr>
 <tr class="even">
 <td style="text-align: center;">S−H</td>
@@ -2599,6 +2569,108 @@ Ekstraopgave · mere træning
 </tbody>
 </table>
 <p>Dihydrogensulfid ligner vand, men bindingerne er upolære. Hydrogenperoxid har både polære og upolære bindinger.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="3.3.6" class="level2">
+<h2 class="anchored" data-anchor-id="3.3.6">Opgave 3.3.6: Skyerne om HCl og HF</h2>
+<p>Figuren viser hydrogenchlorid, HCl, og hydrogenfluorid, HF. Skyen om molekylet er blå, hvor molekylet er negativt, og rød, hvor det er positivt.</p>
+<p><a href="../figurer/opg-sky-hcl-hf.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../figurer/opg-sky-hcl-hf.svg" class="img-fluid" alt="Hydrogenchlorid og hydrogenfluorid som kugler og pinde under en gennemsigtig sky. Skyen om HCl er svagt blå ved chlor og svagt rød ved hydrogen. Skyen om HF er kraftigt blå ved fluor og kraftigt rød ved hydrogen."></a></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;">Molekyle</th>
+<th style="text-align: center;">ΔEN</th>
+<th style="text-align: center;">Atomet med δ−</th>
+<th style="text-align: center;">Atomet med δ+</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">HCl</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">HF</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+<p>Hvorfor har skyen om HF kraftigere farver end skyen om HCl?</p>
+<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Hjælp 1
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-16" class="callout-16-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Find de to elektronegativiteter for hver binding, og træk den mindste fra den største. Blå i skyen betyder negativ, og rød betyder positiv.</p>
+</div>
+</div>
+</div>
+<div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 2">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Hjælp 2
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-17" class="callout-17-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Atomet med den højeste elektronegativitet trækker elektronerne til sig og får δ−. Jo større ΔEN er, jo skævere ligger elektronerne i bindingen.</p>
+</div>
+</div>
+</div>
+<div class="facit callout callout-style-default callout-note callout-titled" title="Facit">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Facit
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-18" class="callout-18-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;">Molekyle</th>
+<th style="text-align: center;">ΔEN</th>
+<th style="text-align: center;">Atomet med δ−</th>
+<th style="text-align: center;">Atomet med δ+</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">HCl</td>
+<td style="text-align: center;">3,0 − 2,1 = 0,9</td>
+<td style="text-align: center;">Cl</td>
+<td style="text-align: center;">H</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">HF</td>
+<td style="text-align: center;">4,0 − 2,1 = 1,9</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">H</td>
+</tr>
+</tbody>
+</table>
+<p>ΔEN er størst for bindingen H−F, så elektronerne ligger skævest i HF. Derfor er HF mere negativt ved fluor og mere positivt ved hydrogen, og farverne bliver kraftigere.</p>
 </div>
 </div>
 </div>
@@ -6245,6 +6317,38 @@ mark.kb-mark.kb-blink { animation: kb-blink 1.6s ease-out; }
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 
