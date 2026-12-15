@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-60dbffd2a0878fb7d3ab88a3421f4896.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-fd238ad6bd628f570df01e4876bef690.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -231,7 +231,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b2-1-kemisk-ligevaegt.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B2.1 Kemisk ligevægt og ligevægtsloven</span></a>
+ <span class="menu-text">B2.1 Kemisk ligevægt</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -569,7 +569,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b6-2-syrestyrke.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B6.2 Syre- og basestyrke</span></a>
+ <span class="menu-text">B6.2 Syrestyrke</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -581,7 +581,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b6-4-ph-i-baser.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B6.4 pH i opløsninger af baser</span></a>
+ <span class="menu-text">B6.4 Beregninger med baser</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -789,7 +789,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b8-5-hvor-meget-virksomt-stof.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B8.5 Hvor meget virksomt stof?</span></a>
+ <span class="menu-text">B8.5 Spektrofotometri af lægemidler</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -1389,6 +1389,7 @@ ul.task-list li input[type="checkbox"] {
   <ul class="collapse">
   <li><a href="#substitution" id="toc-substitution" class="nav-link active" data-scroll-target="#substitution">Substitution</a></li>
   <li><a href="#addition" id="toc-addition" class="nav-link" data-scroll-target="#addition">Addition</a></li>
+  <li><a href="#alkener-bliver-til-plast" id="toc-alkener-bliver-til-plast" class="nav-link" data-scroll-target="#alkener-bliver-til-plast">Alkener bliver til plast</a></li>
   <li><a href="#aromatiske-stoffer" id="toc-aromatiske-stoffer" class="nav-link" data-scroll-target="#aromatiske-stoffer">Aromatiske stoffer</a></li>
   <li><a href="#elimination" id="toc-elimination" class="nav-link" data-scroll-target="#elimination">Elimination</a></li>
   <li><a href="#sådan-genkendes-reaktionstypen" id="toc-sådan-genkendes-reaktionstypen" class="nav-link" data-scroll-target="#sådan-genkendes-reaktionstypen">Sådan genkendes reaktionstypen</a></li>
@@ -1417,9 +1418,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Råolie er en blanding af carbonhydrider, som den kemiske industri bruger til at fremstille plast, opløsningsmidler, lægemidler og mange andre produkter. Det kræver, at carbonhydriderne først omdannes til stoffer med funktionelle grupper. Til det bruges tre reaktionstyper.</p>
-<p><a href="../figurer/b4-tre-reaktionstyper.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../figurer/b4-tre-reaktionstyper.svg" id="mol-b4-tre-reaktionstyper" class="img-fluid" alt="Ved addition bliver to stoffer til ét, ved elimination ét stof til to."></a></p>
-<p>Substitution og addition er gennemgået i <a href="../../c/kapitler/4-3-alkaners-reaktioner.html">afsnit 4.3</a> og <a href="../../c/kapitler/4-4-alkener.html">afsnit 4.4 i bogen til C-niveau</a>, men elimination er en ny reaktionstype.</p>
+<p>Råolie er en blanding af carbonhydrider, som den kemiske industri bruger til at fremstille plast, opløsningsmidler, lægemidler og mange andre produkter. Det kræver, at carbonhydriderne først omdannes til stoffer med funktionelle grupper. Reaktionstyperne <a href="../../c/kapitler/4-3-alkaners-reaktioner.html">substitution</a> og <a href="../../c/kapitler/4-4-alkener.html">addition</a> kendes allerede fra kemi C. Dette afsnit bygger videre på dem og tilføjer en ny reaktionstype, elimination.</p>
 <section id="substitution" class="level2">
 <h2 class="anchored" data-anchor-id="substitution">Substitution</h2>
 <p>Alkaner har kun enkeltbindinger og er meget lidt reaktionsvillige, men de kan reagere med dichlor og dibrom, når blandingen bliver belyst. Et hydrogenatom bliver da skiftet ud med et halogenatom. Reaktionen kaldes en <span id="ord-substitution" class="fagord-anker"><strong>substitution</strong></span>.</p>
@@ -1428,77 +1427,55 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <p>Det organiske produkt kaldes en halogenalkan. Halogenatomet står som forled i navnet, for eksempel i chlormethan, 2-brompropan og 1,2-dibromethan.</p>
 <p>I en længere alkan kan halogenatomet bindes til forskellige carbonatomer, og derfor dannes der en blanding af stillingsisomerer.</p>
-<p><a href="../figurer/b4-substitution.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="../figurer/b4-substitution.svg" id="mol-b4-substitution" class="img-fluid" alt="Substitution i propan. Bromatomet kan bindes til et af de yderste carbonatomer eller til det midterste."></a></p>
+<p><a href="../figurer/b4-substitution.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../figurer/b4-substitution.svg" id="mol-b4-substitution" class="img-fluid" alt="Substitution i propan. Bromatomet kan bindes til et af de yderste carbonatomer eller til det midterste."></a></p>
 <p>Er der overskud af dichlor, fortsætter substitutionen. Chlormethan reagerer videre til dichlormethan, CH<sub>2</sub>Cl<sub>2</sub>, trichlormethan, CHCl<sub>3</sub>, og til sidst tetrachlormethan, CCl<sub>4</sub>, hvor alle hydrogenatomer er skiftet ud.</p>
 </section>
 <section id="addition" class="level2">
 <h2 class="anchored" data-anchor-id="addition">Addition</h2>
 <p>Alkener og alkyner kaldes <span id="ord-umaettede" class="fagord-anker"><strong>umættede</strong></span>, fordi de har en dobbeltbinding eller en tripelbinding mellem to carbonatomer. Dobbeltbindingen og tripelbindingen gør stofferne reaktionsvillige. Ved en <span id="ord-addition" class="fagord-anker"><strong>addition</strong></span> åbner dobbeltbindingen sig, og der bindes et atom eller en atomgruppe til hvert af de to carbonatomer. To stoffer bliver til ét.</p>
-<p><a href="../figurer/b4-addition-fire.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="../figurer/b4-addition-fire.svg" id="mol-b4-addition-fire" class="img-fluid" alt="Addition af fire forskellige stoffer til alkenen but-2-en."></a></p>
-<table class="tekst-tabel caption-top table">
-<colgroup>
-<col style="width: 51%">
-<col style="width: 20%">
-<col style="width: 27%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Alkenen reagerer med</th>
-<th style="text-align: left;">Produkt</th>
-<th style="text-align: left;">Bruges til</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">dibrom, Br<sub>2</sub></td>
-<td style="text-align: left;">en alkan med to bromatomer</td>
-<td style="text-align: left;">test for umættede stoffer</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">dihydrogen, H<sub>2</sub></td>
-<td style="text-align: left;">en alkan</td>
-<td style="text-align: left;">hærdning af planteolie</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">hydrogenbromid, HBr</td>
-<td style="text-align: left;">en bromalkan</td>
-<td style="text-align: left;">fremstilling af halogenalkaner</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">vand, H<sub>2</sub>O</td>
-<td style="text-align: left;">en alkohol</td>
-<td style="text-align: left;">fremstilling af ethanol ud fra ethen</td>
-</tr>
-</tbody>
-</table>
-<p>Addition af dihydrogen og vand kræver en katalysator. Addition af dibrom forløber ved stuetemperatur uden katalysator, og derfor bruges dibrom i en test for umættede stoffer.</p>
-<p>Bromvand er gult. Rystes det med et stof, der har en dobbeltbinding eller en tripelbinding, forsvinder farven med det samme, fordi dibrom forbruges ved additionen.</p>
-<p>But-2-en er symmetrisk om dobbeltbindingen, så addition af for eksempel HBr giver kun ét produkt, 2-brombutan. Propen er ikke symmetrisk. Adderes HBr til propen, kan bromatomet bindes til carbonatom 1 eller 2, og der kan dannes både 1-brompropan og 2-brompropan. I kemi B skal du kunne tegne begge produkter.</p>
-<p>En alkyn kan addere to gange. Ved den første addition bliver tripelbindingen til en dobbeltbinding, og ved den anden bliver dobbeltbindingen til en enkeltbinding:</p>
-<div class="reaktion">
-<p>HC≡CH + Br<sub>2</sub> → CHBr=CHBr</p>
+<div id="fig-b4-addition-oversigt" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-b4-addition-oversigt-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../figurer/b4-addition-oversigt.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figur&nbsp;B4.1: Fire additioner til but-2-en, og hvad additionerne bruges til."><img src="../figurer/b4-addition-oversigt.svg" class="img-fluid figure-img"></a>
 </div>
-<div class="reaktion">
-<p>CHBr=CHBr + Br<sub>2</sub> → CHBr<sub>2</sub>−CHBr<sub>2</sub></p>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-b4-addition-oversigt-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figur&nbsp;B4.1: Fire additioner til but-2-en, og hvad additionerne bruges til.
+</figcaption>
+</figure>
 </div>
-<p>Alkener kan også addere til hinanden. Dobbeltbindingerne åbner sig, og tusindvis af alkenmolekyler bindes sammen til ét langt kædeformet molekyle. Reaktionen kaldes <span id="ord-polyaddition" class="fagord-anker"><strong>polyaddition</strong></span>. I kemi C blev den kaldt polymerisation. Alkenen kaldes monomeren, og produktet kaldes en polymer.</p>
-<div class="reaktion">
-<p>n CH<sub>2</sub>=CH<sub>2</sub> → −(CH<sub>2</sub>−CH<sub>2</sub>)<sub>n</sub>−</p>
+<p>Addition af dihydrogen og vand kræver en katalysator. Addition af dibrom forløber ved stuetemperatur uden katalysator, og derfor kan gult bromvand bruges til at teste for umættede stoffer. Rystes bromvandet med et stof, der har en dobbeltbinding eller en tripelbinding, forsvinder farven med det samme, fordi dibrom forbruges ved additionen.</p>
+<p>En alkyn kan addere to gange. Ved den første addition bliver tripelbindingen til en dobbeltbinding, og ved den anden bliver dobbeltbindingen til en enkeltbinding.</p>
+<p><a href="../figurer/b4-alkyn-addition.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="../figurer/b4-alkyn-addition.svg" id="mol-b4-alkyn-addition" class="img-fluid" alt="Ethyn adderer dibrom to gange og bliver først til trans-1,2-dibromethen og derefter til 1,1,2,2-tetrabromethan."></a></p>
+</section>
+<section id="alkener-bliver-til-plast" class="level2">
+<h2 class="anchored" data-anchor-id="alkener-bliver-til-plast">Alkener bliver til plast</h2>
+<p>Alkener kan også addere til hinanden. Dobbeltbindingerne åbner sig, og tusindvis af alkenmolekyler bindes sammen til ét langt, kædeformet molekyle. Reaktionen kaldes <span id="ord-polyaddition" class="fagord-anker"><strong>polyaddition</strong></span>. I kemi C blev den kaldt polymerisation. Alkenen kaldes monomeren, og produktet kaldes en polymer.</p>
+<p><a href="../figurer/b4-polyaddition.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-4"><img src="../figurer/b4-polyaddition.svg" id="mol-b4-polyaddition" class="img-fluid" alt="n ethenmolekyler bliver til polyethen. Den del af kæden, der gentages, står i en kantet parentes."></a></p>
+<p>I reaktionsskemaet står den del af kæden, der gentages, i en kantet parentes. Tallet <em>n</em> er antallet af monomerer, der bindes sammen, typisk flere tusinde. Polymeren af ethen hedder polyethen og er den mest brugte slags plast. Den bruges blandt andet til poser, folie, dunke og rør.</p>
+<p>Polyethen består kun af carbon og hydrogen, så kæderne er upolære ligesom alkanerne. Kæderne er dog så lange, at londonbindingerne mellem dem gør polyethen til et fast stof ved stuetemperatur.</p>
+<p>Afhængigt af fremstillingen får polyethen lige kæder eller kæder med mange korte forgreninger. Lige kæder kan ligge tæt op ad hinanden og får en stor kontaktflade, så plasten bliver hård og stiv. Forgreningerne holder kæderne på afstand af hinanden. Londonbindingerne bliver derfor svagere, og plasten bliver blød og kan strækkes.</p>
+<div id="fig-b4-plast-kaeder" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-b4-plast-kaeder-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../figurer/b4-plast-kaeder.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="Figur&nbsp;B4.2: Lige kæder ligger tæt, mens forgrenede kæder ligger med større afstand."><img src="../figurer/b4-plast-kaeder.svg" class="img-fluid figure-img"></a>
 </div>
-<p>Polymeren af ethen er polyethen, som bruges til plastposer og flasker.</p>
-<div class="ny-side">
-
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-b4-plast-kaeder-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figur&nbsp;B4.2: Lige kæder ligger tæt, mens forgrenede kæder ligger med større afstand.
+</figcaption>
+</figure>
 </div>
+<p>Kæderne er ikke bundet til hinanden med elektronparbindinger. Ved opvarmning kan de derfor glide forbi hinanden, så plasten bliver blød og til sidst smelter. Det udnyttes, når plast bliver smeltet om og genbrugt.</p>
+<p>Ligesom en alkan har polyethen kun enkeltbindinger mellem carbonatomerne og reagerer derfor meget lidt. Det gør plasten holdbar, men plast, der ender i naturen, bliver kun nedbrudt meget langsomt.</p>
 </section>
 <section id="aromatiske-stoffer" class="level2">
 <h2 class="anchored" data-anchor-id="aromatiske-stoffer">Aromatiske stoffer</h2>
 <p>Stoffer med en benzenring kaldes <span id="ord-aromatiske" class="fagord-anker"><strong>aromatiske</strong></span>. Mange lægemidler og farvestoffer er aromatiske. Benzen, C<sub>6</sub>H<sub>6</sub>, består af en ring af seks carbonatomer, som tegnes med tre dobbeltbindinger. Alligevel affarver benzen ikke bromvand, og aromatiske stoffer regnes derfor ikke som alkener.</p>
-<p>Benzenringen er særlig stabil, fordi elektronerne fra de tre dobbeltbindinger ikke hører til to bestemte carbonatomer, men deles af alle seks carbonatomer i ringen. En addition ville bryde dette fælles system af elektroner, og derfor adderer benzen ikke dibrom, sådan som en alken gør.</p>
-<p>Med en katalysator som jern(III)bromid reagerer benzen i stedet ved en substitution. Et hydrogenatom på ringen bliver skiftet ud med et bromatom, og den aromatiske ring bevares.</p>
+<p><a href="../figurer/b4-benzen-addition.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-6"><img src="../figurer/b4-benzen-addition.svg" id="mol-b4-benzen-addition" class="img-fluid" alt="Cyclohexen adderer dibrom og bliver til 1,2-dibromcyclohexan, mens benzen ikke reagerer med dibrom."></a></p>
+<p>Benzenringen er særlig stabil, fordi elektronerne fra de tre dobbeltbindinger ikke hører til to bestemte carbonatomer, men deles af alle seks carbonatomer i ringen. Efter en addition ville elektronerne ikke længere være fælles for hele ringen, og derfor adderer benzen ikke dibrom, sådan som en alken gør.</p>
 <div class="kuriosa-link kuriosa-margen">
 <p><strong>Kuriøs kemi</strong> <a href="../kuriosa/kapitel-b4.html#lonsdale">Seks lige lange bindinger i benzen</a></p>
 </div>
-<p><a href="../figurer/b4-benzen-substitution.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-4"><img src="../figurer/b4-benzen-substitution.svg" id="mol-b4-benzen-substitution" class="img-fluid" alt="Cyclohexen adderer dibrom, men benzen reagerer ved en substitution, når der er en katalysator."></a></p>
+<p>I gymnasiekemi regnes benzenringen ikke som en funktionel gruppe. Har et aromatisk stof funktionelle grupper, er det dem, der reagerer, mens ringen bevares.</p>
 <div class="kuriosa-link kuriosa-linje">
 <p><strong>Kuriøs kemi</strong> <a href="../kuriosa/kapitel-b4.html#lonsdale">Seks lige lange bindinger i benzen</a></p>
 </div>
@@ -1506,13 +1483,14 @@ ul.task-list li input[type="checkbox"] {
 <section id="elimination" class="level2">
 <h2 class="anchored" data-anchor-id="elimination">Elimination</h2>
 <p>En <span id="ord-elimination" class="fagord-anker"><strong>elimination</strong></span> er det modsatte af en addition. To atomer eller atomgrupper på to nabocarbonatomer fraspaltes, og der dannes en dobbeltbinding mellem de to carbonatomer. Ét stof bliver til to.</p>
-<p><a href="../figurer/b4-elimination.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-5"><img src="../figurer/b4-elimination.svg" id="mol-b4-elimination" class="img-fluid" alt="Elimination af vand fra propan-2-ol. OH-gruppen og et hydrogenatom fra nabocarbonatomet bliver til vand."></a></p>
+<p><a href="../figurer/b4-elimination.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-7"><img src="../figurer/b4-elimination.svg" id="mol-b4-elimination" class="img-fluid" alt="Elimination af vand fra propan-2-ol. OH-gruppen og et hydrogenatom fra nabocarbonatomet bliver til vand."></a></p>
 <p>Ved eliminationen på tegningen fraspaltes vand fra alkoholen propan-2-ol, så der dannes propen. Det kræver opvarmning og en katalysator som koncentreret svovlsyre. Reaktionen er den modsatte af additionen af vand til en alken. Betingelserne afgør, hvilken vej ligevægten mellem alkohol og alken forskydes.</p>
 </section>
 <section id="sådan-genkendes-reaktionstypen" class="level2">
 <h2 class="anchored" data-anchor-id="sådan-genkendes-reaktionstypen">Sådan genkendes reaktionstypen</h2>
-<p>Reaktionstypen kan afgøres ud fra reaktionsskemaet, hvis stofferne tælles på begge sider af pilen. Ved en addition bliver to stoffer til ét, fordi en dobbelt- eller tripelbinding mellem to carbonatomer brydes. Ved en elimination bliver ét stof til to, og der dannes en dobbeltbinding. Ved en substitution er der to stoffer på hver side af pilen, og et atom bliver skiftet ud med et andet. Tabellen samler kendetegnene.</p>
-<table class="tekst-tabel caption-top table">
+<p>Reaktionstypen kan afgøres ud fra reaktionsskemaet, hvis stofferne tælles på begge sider af pilen. Tegningen viser et eksempel på hver type, og tabellen samler kendetegnene.</p>
+<p><a href="../figurer/b4-tre-reaktionstyper.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-8"><img src="../figurer/b4-tre-reaktionstyper.svg" id="mol-b4-tre-reaktionstyper" class="img-fluid" alt="Substitution, addition og elimination med et eksempel på hver. Ved substitution bliver to stoffer til to nye, ved addition bliver to stoffer til ét, og ved elimination bliver ét stof til to."></a></p>
+<table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
 <col style="width: 16%">
@@ -1526,7 +1504,7 @@ ul.task-list li input[type="checkbox"] {
 <th style="text-align: center;">Reaktanter</th>
 <th style="text-align: center;">Produkter</th>
 <th style="text-align: center;">C=C eller C≡C</th>
-<th style="text-align: left;">Organisk reaktant</th>
+<th style="text-align: center;">Organisk reaktant</th>
 </tr>
 </thead>
 <tbody>
@@ -1535,21 +1513,21 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: center;">2</td>
 <td style="text-align: center;">2</td>
 <td style="text-align: center;">uændret</td>
-<td style="text-align: left;">alkan eller benzen</td>
+<td style="text-align: center;">alkan</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>Addition</strong></td>
 <td style="text-align: center;">2</td>
 <td style="text-align: center;">1</td>
 <td style="text-align: center;">brydes</td>
-<td style="text-align: left;">alken eller alkyn</td>
+<td style="text-align: center;">alken eller alkyn</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><strong>Elimination</strong></td>
 <td style="text-align: center;">1</td>
 <td style="text-align: center;">2</td>
 <td style="text-align: center;">dannes</td>
-<td style="text-align: left;">alkohol</td>
+<td style="text-align: center;">alkohol</td>
 </tr>
 </tbody>
 </table>
@@ -1566,8 +1544,8 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li>Ved substitution i lys skiftes et H i en alkan ud med et halogenatom.</li>
 <li>Ved en addition åbner en dobbeltbinding sig, og to stoffer bliver til ét.</li>
-<li>Alkener og alkyner affarver bromvand, fordi de adderer dibrom.</li>
-<li>Benzen er aromatisk og reagerer ved substitution og ikke ved addition.</li>
+<li>Alkener og alkyner affarver bromvand, men det gør benzen ikke.</li>
+<li>Ved polyaddition bindes tusindvis af alkenmolekyler sammen til en polymer.</li>
 <li>Ved en elimination fraspaltes for eksempel vand, og der dannes en C=C.</li>
 </ul>
 </div>
@@ -1576,8 +1554,8 @@ ul.task-list li input[type="checkbox"] {
 <ol type="1">
 <li>Hvad sker der ved en substitution, og hvilke stoffer reagerer på den måde?</li>
 <li>Hvad er en addition, og hvilke stoffer kan en alken addere?</li>
-<li>Hvad er polyaddition, og hvordan bliver alkener til plast?</li>
-<li>Hvorfor reagerer benzen ved en substitution og ikke ved en addition?</li>
+<li>Hvad er polyaddition, og hvorfor er nogle slags polyethen hårde og andre bløde?</li>
+<li>Hvorfor adderer benzen ikke dibrom, og hvad sker der med benzenringen, når et aromatisk stof reagerer?</li>
 <li>Hvad er en elimination, og hvorfor er den det modsatte af en addition?</li>
 <li>Hvordan kan du se på et reaktionsskema, om det viser en substitution, en addition eller en elimination?</li>
 </ol>

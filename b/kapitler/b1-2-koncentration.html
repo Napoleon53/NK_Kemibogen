@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-60dbffd2a0878fb7d3ab88a3421f4896.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-fd238ad6bd628f570df01e4876bef690.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -260,7 +260,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b2-1-kemisk-ligevaegt.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B2.1 Kemisk ligevægt og ligevægtsloven</span></a>
+ <span class="menu-text">B2.1 Kemisk ligevægt</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -598,7 +598,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b6-2-syrestyrke.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B6.2 Syre- og basestyrke</span></a>
+ <span class="menu-text">B6.2 Syrestyrke</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -610,7 +610,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b6-4-ph-i-baser.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B6.4 pH i opløsninger af baser</span></a>
+ <span class="menu-text">B6.4 Beregninger med baser</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -818,7 +818,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b8-5-hvor-meget-virksomt-stof.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B8.5 Hvor meget virksomt stof?</span></a>
+ <span class="menu-text">B8.5 Spektrofotometri af lægemidler</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -1528,7 +1528,7 @@ Figur&nbsp;B1.6: Uret stoppes, når der er dannet så meget fast svovl, at kryds
 </section>
 <section id="hastighedsudtrykket" class="level2">
 <h2 class="anchored" data-anchor-id="hastighedsudtrykket">Hastighedsudtrykket</h2>
-<p>Måleresultaterne fra forsøget med thiosulfat og syre viser, at reaktionshastigheden stiger i samme forhold som [S<sub>2</sub>O<sub>3</sub><sup>2−</sup>]. Koncentrationen af syre er den samme i alle tre forsøg, så sammenhængen kan skrives</p>
+<p>Tallene fra forsøget med thiosulfat og syre viser, at reaktionshastigheden stiger i samme forhold som [S<sub>2</sub>O<sub>3</sub><sup>2−</sup>]. Koncentrationen af syre er den samme i alle tre forsøg. Når den holdes konstant, gælder</p>
 <p><span class="math display">\[
 v = k \cdot [\mathrm{S_2O_3^{2-}}]
 \]</span></p>
@@ -1563,15 +1563,56 @@ v = k \cdot [\mathrm{A}]^{x} \cdot [\mathrm{B}]^{y}
 </tr>
 </tbody>
 </table>
-<p>I forsøget med thiosulfat fordobles hastigheden, når [S<sub>2</sub>O<sub>3</sub><sup>2−</sup>] fordobles, så eksponenten for S<sub>2</sub>O<sub>3</sub><sup>2−</sup> er 1. Eksponenten for H<sup>+</sup> kan bestemmes på samme måde ved at ændre [H<sup>+</sup>] og holde [S<sub>2</sub>O<sub>3</sub><sup>2−</sup>] konstant. Når hastighedsudtrykket og <em>k</em> er kendt, kan hastigheden beregnes ved andre koncentrationer. Temperaturen har dog også betydning, for <em>k</em> er kun konstant ved en fast temperatur.</p>
-<div class="ny-side">
-
+<p>I forsøget med thiosulfat fordobles hastigheden, når [S<sub>2</sub>O<sub>3</sub><sup>2−</sup>] fordobles, så eksponenten for S<sub>2</sub>O<sub>3</sub><sup>2−</sup> er 1. Eksponenten for H<sup>+</sup> kan bestemmes på samme måde ved at ændre [H<sup>+</sup>] og holde [S<sub>2</sub>O<sub>3</sub><sup>2−</sup>] konstant. Når hastighedsudtrykket og <em>k</em> er kendt, kan hastigheden beregnes ved andre koncentrationer.</p>
+<div id="eksempel-B1.2.1" class="eksempelboks callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Eksempel 1: Hastigheden ved en ny koncentration <a href="#eksempel-B1.2.1" class="eks-nr" title="Link til eksemplet">B1.2.1</a>
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<div class="opgavetekst">
+<p>Forsøget med thiosulfat gentages med samme koncentration af syre, men nu er [S<sub>2</sub>O<sub>3</sub><sup>2−</sup>] = 0,25 M. Hvor stor er hastighedskonstanten <em>k</em>, og hvor stor bliver reaktionshastigheden i det nye forsøg?</p>
+</div>
+<div class="quarto-layout-panel" data-layout="[50,50]">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<p><span id="ord-kendte-stoerrelser" class="fagord-anker"><strong>Kendte størrelser</strong></span></p>
+<p><em>v</em> = 0,10 mM/s ved [S<sub>2</sub>O<sub>3</sub><sup>2−</sup>] = 0,10 M i det første forsøg</p>
+<p>[S<sub>2</sub>O<sub>3</sub><sup>2−</sup>] = 0,25 M i det nye forsøg</p>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<p><span id="ord-formel" class="fagord-anker"><strong>Formel</strong></span></p>
+<p><span class="math display">\[
+v = k \cdot [\mathrm{S_2O_3^{2-}}]
+\]</span></p>
+</div>
+</div>
+</div>
+<p><span id="ord-beregning" class="fagord-anker"><strong>Beregning</strong></span></p>
+<p>Hastighedskonstanten findes ved at isolere <em>k</em> i formlen og sætte tallene fra det første forsøg ind. Hastigheden er opgivet i mM/s, så koncentrationen regnes også om til mM, nemlig 0,10 M = 100 mM.</p>
+<p><span class="math display">\[
+k = \frac{v}{[\mathrm{S_2O_3^{2-}}]} = \frac{0{,}10\ \dfrac{\mathrm{mM}}{\mathrm{s}}}{100\ \mathrm{mM}} = 0{,}0010\ \frac{1}{\mathrm{s}}
+\]</span></p>
+<p>Enheden mM står både over og under brøkstregen og går ud, så <em>k</em> får enheden 1/⁠s. Med <em>k</em> kan hastigheden beregnes ved enhver koncentration af thiosulfat. I det nye forsøg er koncentrationen 0,25 M = 250 mM.</p>
+<p><span class="math display">\[
+v = k \cdot [\mathrm{S_2O_3^{2-}}] = 0{,}0010\ \frac{1}{\mathrm{s}} \cdot 250\ \mathrm{mM} = 0{,}25\ \frac{\mathrm{mM}}{\mathrm{s}}
+\]</span></p>
+<p><span id="ord-konklusion" class="fagord-anker"><strong>Konklusion</strong></span></p>
+<p>Hastighedskonstanten er <em>k</em> = 0,0010 s<sup>−1</sup>, og i det nye forsøg bliver reaktionshastigheden 0,25 mM/s. Både koncentrationen og hastigheden er 2,5 gange så store som i det første forsøg.</p>
+<div class="traen-opgave i-boksen">
+<p><span id="ord-traen-med-en-tilsvarende-opgave" class="fagord-anker"><strong>Træn med en tilsvarende opgave:</strong></span> <a href="../opgaver/b1-2-opgaver.html#B1.2.6">Opgave B1.2.6 Reaktionsskemaet snyder</a></p>
+</div>
+</div>
 </div>
 </section>
 <section id="eksponenterne-findes-ved-forsøg" class="level2">
 <h2 class="anchored" data-anchor-id="eksponenterne-findes-ved-forsøg">Eksponenterne findes ved forsøg</h2>
-<p>Eksponenterne i hastighedsudtrykket hænger ikke altid sammen med koefficienterne i reaktionsskemaet, for mange reaktioner forløber i flere trin, og reaktionsskemaet viser kun den samlede reaktion. De præcise hastighedsudtryk kan altså kun bestemmes på baggrund af eksperimentelle data.</p>
-<p>Tallene i tabellen fra forsøget med thiosulfat og syre er ikke rigtige måleresultater. De er valgt, så mønsteret står tydeligt frem. Laver man selv forsøget, bliver hastigheden sjældent præcis fordoblet. En eksponent i et hastighedsudtryk er faktisk ofte slet ikke et helt tal. Det gælder også forsøget med thiosulfat, hvor man afhængigt af forholdene oftest får en eksponent, som ligger lidt under 1.</p>
+<p>Eksponenterne i hastighedsudtrykket hænger ikke altid sammen med koefficienterne i reaktionsskemaet, for mange reaktioner forløber i flere trin, og reaktionsskemaet viser kun den samlede reaktion. De præcise hastighedsudtryk kan altså kun bestemmes ud fra måledata.</p>
+<p>Tallene i tabellen fra forsøget med thiosulfat og syre er ikke rigtige måleresultater. De er valgt, så mønsteret står tydeligt frem. Laver man selv forsøget, bliver hastigheden sjældent præcis fordoblet, fordi eksponenten for thiosulfat afhænger af forholdene og oftest ligger lidt under 1. En eksponent i et hastighedsudtryk er faktisk ofte slet ikke et helt tal.</p>
 <div class="kort-sagt callout callout-style-default callout-note no-icon callout-titled" title="Kort sagt">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">

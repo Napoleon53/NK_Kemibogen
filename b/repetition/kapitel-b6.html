@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-60dbffd2a0878fb7d3ab88a3421f4896.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-fd238ad6bd628f570df01e4876bef690.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -257,7 +257,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b2-1-kemisk-ligevaegt.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B2.1 Kemisk ligevægt og ligevægtsloven</span></a>
+ <span class="menu-text">B2.1 Kemisk ligevægt</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -595,7 +595,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b6-2-syrestyrke.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B6.2 Syre- og basestyrke</span></a>
+ <span class="menu-text">B6.2 Syrestyrke</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -607,7 +607,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b6-4-ph-i-baser.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B6.4 pH i opløsninger af baser</span></a>
+ <span class="menu-text">B6.4 Beregninger med baser</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -815,7 +815,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b8-5-hvor-meget-virksomt-stof.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B8.5 Hvor meget virksomt stof?</span></a>
+ <span class="menu-text">B8.5 Spektrofotometri af lægemidler</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -1414,9 +1414,9 @@ window.Quarto = {
    
   <ul class="collapse">
   <li><a href="#rep-b6-1" id="toc-rep-b6-1" class="nav-link active" data-scroll-target="#rep-b6-1">B6.1 Syrer, baser og pH</a></li>
-  <li><a href="#rep-b6-2" id="toc-rep-b6-2" class="nav-link" data-scroll-target="#rep-b6-2">B6.2 Syre- og basestyrke</a></li>
+  <li><a href="#rep-b6-2" id="toc-rep-b6-2" class="nav-link" data-scroll-target="#rep-b6-2">B6.2 Syrestyrke</a></li>
   <li><a href="#rep-b6-3" id="toc-rep-b6-3" class="nav-link" data-scroll-target="#rep-b6-3">B6.3 pH i opløsninger af syrer</a></li>
-  <li><a href="#rep-b6-4" id="toc-rep-b6-4" class="nav-link" data-scroll-target="#rep-b6-4">B6.4 pH i opløsninger af baser</a></li>
+  <li><a href="#rep-b6-4" id="toc-rep-b6-4" class="nav-link" data-scroll-target="#rep-b6-4">B6.4 Beregninger med baser</a></li>
   <li><a href="#rep-b6-5" id="toc-rep-b6-5" class="nav-link" data-scroll-target="#rep-b6-5">B6.5 Puffersystemer</a></li>
   <li><a href="#rep-b6-6" id="toc-rep-b6-6" class="nav-link" data-scroll-target="#rep-b6-6">B6.6 Titrering af en svag syre</a></li>
   </ul>
@@ -1486,17 +1486,14 @@ window.Quarto = {
 </div>
 </section>
 <section id="rep-b6-2" class="level2">
-<h2 class="anchored" data-anchor-id="rep-b6-2">B6.2 Syre- og basestyrke</h2>
+<h2 class="anchored" data-anchor-id="rep-b6-2">B6.2 Syrestyrke</h2>
 <div class="rep-kan">
 <p><span class="rep-etiket">Det skal du kunne</span></p>
 <ul>
-<li>opskrive udtrykket for syrestyrkekonstanten <em>K</em><sub>s</sub> og basestyrkekonstanten <em>K</em><sub>b</sub></li>
-<li>regne mellem <em>K</em><sub>s</sub> og p<em>K</em><sub>s</sub> og mellem <em>K</em><sub>b</sub> og p<em>K</em><sub>b</sub></li>
+<li>opskrive udtrykket for syrestyrkekonstanten <em>K</em><sub>s</sub> og regne mellem <em>K</em><sub>s</sub> og p<em>K</em><sub>s</sub></li>
 <li>afgøre ud fra p<em>K</em><sub>s</sub>, om en syre er stærk, middelstærk eller svag</li>
 <li>skelne mellem formel og aktuel koncentration og beregne omdannelsesgraden</li>
 <li>beregne <em>K</em><sub>s</sub> ud fra en målt pH-værdi</li>
-<li>bruge sammenhængen p<em>K</em><sub>s</sub> + p<em>K</em><sub>b</sub> = 14,00 for et korresponderende syre-basepar</li>
-<li>forklare, hvorfor en stærk syre har en meget svag korresponderende base</li>
 </ul>
 </div>
 <div class="callout callout-style-default callout-note no-icon callout-titled">
@@ -1514,9 +1511,9 @@ window.Quarto = {
 <ul>
 <li>Syrestyrkekonstanten er <em>K</em><sub>s</sub> = <span class="math inline">\(\dfrac{[\mathrm{B}] \cdot [\mathrm{H_{3}O^{+}}]}{[\mathrm{S}]}\)</span>, og p<em>K</em><sub>s</sub> = −log <em>K</em><sub>s</sub>.</li>
 <li>Stærke syrer har p<em>K</em><sub>s</sub> under 0, middelstærke 0 til 4 og svage 4 til 10.</li>
-<li>Basestyrkekonstanten er <em>K</em><sub>b</sub> = <span class="math inline">\(\dfrac{[\mathrm{S}] \cdot [\mathrm{OH^{-}}]}{[\mathrm{B}]}\)</span>, og p<em>K</em><sub>b</sub> = −log <em>K</em><sub>b</sub>.</li>
-<li>For et korresponderende syre-basepar er p<em>K</em><sub>s</sub> + p<em>K</em><sub>b</sub> = 14,00.</li>
+<li>Den aktuelle koncentration af syren er [S] = <em>c</em><sub>s</sub> − [B].</li>
 <li>Omdannelsesgraden er α = <span class="math inline">\(\dfrac{[\mathrm{B}]}{c_\mathrm{s}}\)</span> og stiger ved fortynding.</li>
+<li><em>K</em><sub>s</sub> kan bestemmes ved at måle pH i en opløsning med kendt <em>c</em><sub>s</sub>.</li>
 </ul>
 </div>
 </div>
@@ -1563,14 +1560,14 @@ window.Quarto = {
 </div>
 </section>
 <section id="rep-b6-4" class="level2">
-<h2 class="anchored" data-anchor-id="rep-b6-4">B6.4 pH i opløsninger af baser</h2>
+<h2 class="anchored" data-anchor-id="rep-b6-4">B6.4 Beregninger med baser</h2>
 <div class="rep-kan">
 <p><span class="rep-etiket">Det skal du kunne</span></p>
 <ul>
+<li>opskrive udtrykket for basestyrkekonstanten <em>K</em><sub>b</sub> og regne mellem <em>K</em><sub>b</sub> og p<em>K</em><sub>b</sub></li>
 <li>beregne pH i en opløsning af en stærk base</li>
-<li>opstille ligningen <em>K</em><sub>b</sub> = <span class="math inline">\(\dfrac{[\mathrm{OH^{-}}]^{2}}{c_\mathrm{b} - [\mathrm{OH^{-}}]}\)</span> for en svag base</li>
-<li>beregne pH i en opløsning af en svag base ud fra <em>K</em><sub>b</sub></li>
-<li>bruge formlen pOH = ½ · (p<em>K</em><sub>b</sub> − log <em>c</em><sub>b</sub>)</li>
+<li>opstille ligningen <em>K</em><sub>b</sub> = <span class="math inline">\(\dfrac{[\mathrm{OH^{-}}]^{2}}{c_\mathrm{b} - [\mathrm{OH^{-}}]}\)</span> og bruge formlen pOH = ½ · (p<em>K</em><sub>b</sub> − log <em>c</em><sub>b</sub>) for en svag base</li>
+<li>bruge sammenhængen p<em>K</em><sub>s</sub> + p<em>K</em><sub>b</sub> = 14,00 for et korresponderende syre-basepar</li>
 <li>forudsige, om en saltopløsning er sur, neutral eller basisk</li>
 <li>beregne pH i en opløsning af et salt, der indeholder en svag base</li>
 </ul>
@@ -1588,11 +1585,11 @@ window.Quarto = {
 <div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ul>
-<li>For en base findes først [OH<sup>−</sup>], derefter pOH og til sidst pH = 14,00 − pOH.</li>
-<li>I en stærk base er [OH<sup>−</sup>] = <em>c</em><sub>b</sub>, men i Ca(OH)<sub>2</sub> er [OH<sup>−</sup>] = 2 · <em>c</em><sub>b</sub>.</li>
-<li>For en svag base gælder <em>K</em><sub>b</sub> = <span class="math inline">\(\dfrac{[\mathrm{OH^{-}}]^{2}}{c_\mathrm{b} - [\mathrm{OH^{-}}]}\)</span>.</li>
-<li>Formlen for en svag base er pOH = ½ · (p<em>K</em><sub>b</sub> − log <em>c</em><sub>b</sub>).</li>
-<li>For den korresponderende base til en svag syre er p<em>K</em><sub>b</sub> = 14,00 − p<em>K</em><sub>s</sub>.</li>
+<li>Basestyrkekonstanten er <em>K</em><sub>b</sub> = <span class="math inline">\(\dfrac{[\mathrm{S}] \cdot [\mathrm{OH^{-}}]}{[\mathrm{B}]}\)</span>, og p<em>K</em><sub>b</sub> = −log <em>K</em><sub>b</sub>.</li>
+<li>For en base findes først pOH, og derefter er pH = 14,00 − pOH.</li>
+<li>I en stærk base er [OH<sup>−</sup>] = <em>c</em><sub>b</sub>, og i en svag base er pOH = ½ · (p<em>K</em><sub>b</sub> − log <em>c</em><sub>b</sub>).</li>
+<li>For et korresponderende syre-basepar er p<em>K</em><sub>s</sub> + p<em>K</em><sub>b</sub> = 14,00.</li>
+<li>En saltopløsning er basisk, hvis en af ionerne er en svag base.</li>
 </ul>
 </div>
 </div>

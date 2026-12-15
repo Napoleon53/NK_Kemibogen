@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-60dbffd2a0878fb7d3ab88a3421f4896.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-fd238ad6bd628f570df01e4876bef690.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -260,7 +260,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b2-1-kemisk-ligevaegt.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B2.1 Kemisk ligevægt og ligevægtsloven</span></a>
+ <span class="menu-text">B2.1 Kemisk ligevægt</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -598,7 +598,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b6-2-syrestyrke.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B6.2 Syre- og basestyrke</span></a>
+ <span class="menu-text">B6.2 Syrestyrke</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -610,7 +610,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b6-4-ph-i-baser.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B6.4 pH i opløsninger af baser</span></a>
+ <span class="menu-text">B6.4 Beregninger med baser</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -818,7 +818,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b8-5-hvor-meget-virksomt-stof.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B8.5 Hvor meget virksomt stof?</span></a>
+ <span class="menu-text">B8.5 Spektrofotometri af lægemidler</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -1419,7 +1419,7 @@ window.Quarto = {
   <li><a href="#hvad-er-et-puffersystem" id="toc-hvad-er-et-puffersystem" class="nav-link active" data-scroll-target="#hvad-er-et-puffersystem">Hvad er et puffersystem?</a></li>
   <li><a href="#pufferligningen" id="toc-pufferligningen" class="nav-link" data-scroll-target="#pufferligningen">Pufferligningen</a></li>
   <li><a href="#når-der-tilsættes-syre-eller-base" id="toc-når-der-tilsættes-syre-eller-base" class="nav-link" data-scroll-target="#når-der-tilsættes-syre-eller-base">Når der tilsættes syre eller base</a></li>
-  <li><a href="#syreform-eller-baseform" id="toc-syreform-eller-baseform" class="nav-link" data-scroll-target="#syreform-eller-baseform">Syreform eller baseform?</a></li>
+  <li><a href="#fordelingen-på-syreform-og-baseform-afhænger-af-ph" id="toc-fordelingen-på-syreform-og-baseform-afhænger-af-ph" class="nav-link" data-scroll-target="#fordelingen-på-syreform-og-baseform-afhænger-af-ph">Fordelingen på syreform og baseform afhænger af pH</a></li>
   </ul>
 </nav>
     </div>
@@ -1445,10 +1445,10 @@ window.Quarto = {
 </header>
 
 
-<p>Blodets pH ligger meget tæt på 7,4, selv om kroppen hele tiden danner syrer. Det skyldes, at blodet indeholder puffersystemer.</p>
+<p>Blodets pH holder sig tæt på 7,4, selv om kroppen hele tiden danner syrer. Det skyldes, at blodet indeholder puffersystemer. Dette afsnit forklarer, hvordan et puffersystem virker, og hvordan dets pH beregnes.</p>
 <section id="hvad-er-et-puffersystem" class="level2">
 <h2 class="anchored" data-anchor-id="hvad-er-et-puffersystem">Hvad er et puffersystem?</h2>
-<p>Et <span id="ord-puffersystem" class="fagord-anker"><strong>puffersystem</strong></span> er en opløsning, der indeholder både en svag syre og dens korresponderende base i sammenlignelige stofmængder. Et puffersystem holder pH næsten konstant, selv om der tilsættes mindre mængder stærk syre eller stærk base. Tilsat syre reagerer nemlig med basen, og tilsat base reagerer med syren.</p>
+<p>Et <span id="ord-puffersystem" class="fagord-anker"><strong>puffersystem</strong></span> er en opløsning, der indeholder både en svag syre og dens korresponderende base i sammenlignelige stofmængder. pH i et puffersystem ændrer sig næsten ikke, selv om der tilsættes mindre mængder stærk syre eller stærk base. Tilsat syre reagerer nemlig med basen, og tilsat base reagerer med syren.</p>
 <table class="tekst-tabel caption-top table">
 <colgroup>
 <col style="width: 36%">
@@ -1485,7 +1485,7 @@ window.Quarto = {
 </tr>
 </tbody>
 </table>
-<p>Et puffersystem kan fremstilles ved at opløse syren og et salt af dens korresponderende base i vand, for eksempel ethansyre og natriumethanoat. Også middelstærke syrer som mælkesyre kan danne puffersystemer. Det afgørende er, at syren ikke er stærk, så dens korresponderende base kan optage hydroner.</p>
+<p>Et puffersystem kan fremstilles ved at opløse en svag syre og et salt af dens korresponderende svage base i vand, for eksempel ethansyre og natriumethanoat.</p>
 <div id="fig-b6-puffer-virkning" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-b6-puffer-virkning-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1496,7 +1496,7 @@ Figur&nbsp;B6.12: Et puffersystem med tilsat syre og tilsat base. Den grønne ri
 </figcaption>
 </figure>
 </div>
-<p>Begge reaktioner i figuren forløber fuldstændig. Den tilsatte stærke syre eller base bliver derfor erstattet af en svag syre eller base, så pH ændrer sig kun lidt.</p>
+<p>Bemærk på figuren, at puffersystemet reagerer fuldstændigt med både H<sub>3</sub>O<sup>+</sup> og OH<sup>−</sup>. Den stærke syre eller base neutraliseres og bliver erstattet af en svag syre eller base i reaktionen med puffersystemet. Derfor ændrer pH sig kun lidt.</p>
 </section>
 <section id="pufferligningen" class="level2">
 <h2 class="anchored" data-anchor-id="pufferligningen">Pufferligningen</h2>
@@ -1529,7 +1529,9 @@ K_\mathrm{s} = \frac{[\mathrm{B}] \cdot [\mathrm{H_3O^+}]}{[\mathrm{S}]} \qquad\
 </div>
 </div>
 <div class="callout-body-container callout-body">
+<div class="opgavetekst">
 <p>Et puffersystem fremstilles af 40 mmol ethansyre og 30 mmol natriumethanoat, som opløses i vand til 100 mL. Hvad er pH? For ethansyre er p<em>K</em><sub>s</sub> = 4,76.</p>
+</div>
 <p><span id="ord-kendte-stoerrelser" class="fagord-anker"><strong>Kendte størrelser</strong></span></p>
 <div class="kendte">
 <p><em>n</em><sub>s</sub> = 40 mmol</p>
@@ -1540,7 +1542,7 @@ K_\mathrm{s} = \frac{[\mathrm{B}] \cdot [\mathrm{H_3O^+}]}{[\mathrm{S}]} \qquad\
 \mathrm{pH} = \mathrm{p}K_\mathrm{s} + \log\left(\frac{n_\mathrm{b}}{n_\mathrm{s}}\right) = 4{,}76 + \log\left(\frac{30\ \mathrm{mmol}}{40\ \mathrm{mmol}}\right) = 4{,}64
 \]</span></p>
 <p><span id="ord-konklusion" class="fagord-anker"><strong>Konklusion</strong></span></p>
-<p>Opløsningen har pH 4,64, som er lidt lavere end p<em>K</em><sub>s</sub>, fordi stofmængden af syren er størst.</p>
+<p>Opløsningen har pH 4,64, lidt under p<em>K</em><sub>s</sub>, fordi der er mere syre end base.</p>
 <div class="traen-opgave i-boksen">
 <p><span id="ord-traen-med-en-tilsvarende-opgave" class="fagord-anker"><strong>Træn med en tilsvarende opgave:</strong></span> <a href="../opgaver/b6-5-opgaver.html#B6.5.3">Opgave B6.5.3 Brug pufferligningen</a></p>
 </div>
@@ -1695,8 +1697,7 @@ Figur&nbsp;B6.13: Saltsyre sænker pH i rent vand, men næsten ikke i puffersyst
 </figcaption>
 </figure>
 </div>
-<p>Et puffersystem kan kun neutralisere en begrænset mængde syre eller base. Er der tilsat så meget syre, at al basen er omdannet, kan yderligere hydroner ikke neutraliseres, og pH falder brat. Puffersystemets kapacitet er da opbrugt.</p>
-<p>Et puffersystem virker bedst i <span id="ord-pufferomraadet" class="fagord-anker"><strong>pufferområdet</strong></span>, hvor både syren og basen er til stede i betydelige mængder. Til et puffersystem med en bestemt pH vælges derfor en syre, hvis p<em>K</em><sub>s</sub> ligger tæt på den ønskede pH.</p>
+<p>Der er dog en grænse for, hvor meget syre eller base et puffersystem kan neutralisere. Er der tilsat så meget syre, at al basen er omdannet, kan yderligere hydroner ikke neutraliseres, og pH falder brat. Puffersystemets kapacitet er da opbrugt.</p>
 <p>Blodets vigtigste puffersystem er kulsyre og hydrogencarbonat:</p>
 <div class="reaktion">
 <p>HCO<sub>3</sub><sup>−</sup>(aq) + H<sub>3</sub>O<sup>+</sup>(aq) ⇌ H<sub>2</sub>CO<sub>3</sub>(aq) + H<sub>2</sub>O(l)</p>
@@ -1713,8 +1714,8 @@ Figur&nbsp;B6.13: Saltsyre sænker pH i rent vand, men næsten ikke i puffersyst
 <p><strong>Kuriøs kemi</strong> <a href="../kuriosa/kapitel-b6.html#natron">Løbere drikker natron før løbet</a></p>
 </div>
 </section>
-<section id="syreform-eller-baseform" class="level2">
-<h2 class="anchored" data-anchor-id="syreform-eller-baseform">Syreform eller baseform?</h2>
+<section id="fordelingen-på-syreform-og-baseform-afhænger-af-ph" class="level2">
+<h2 class="anchored" data-anchor-id="fordelingen-på-syreform-og-baseform-afhænger-af-ph">Fordelingen på syreform og baseform afhænger af pH</h2>
 <p>Pufferligningen viser også, hvordan et stof er fordelt på syreform og baseform ved en bestemt pH. Et <span id="ord-fordelingsdiagram" class="fagord-anker"><strong>fordelingsdiagram</strong></span> viser andelen af hver form som funktion af pH.</p>
 <div id="fig-b6-fordeling" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1742,27 +1743,27 @@ Figur&nbsp;B6.14: Fordelingsdiagram for ethansyre og ethanoat.
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">2 under</td>
-<td style="text-align: center;">1 : 100</td>
+<td style="text-align: center;">1&nbsp;:&nbsp;100</td>
 <td style="text-align: center;">1</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">1 under</td>
-<td style="text-align: center;">1 : 10</td>
+<td style="text-align: center;">1&nbsp;:&nbsp;10</td>
 <td style="text-align: center;">9</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">lig med p<em>K</em><sub>s</sub></td>
-<td style="text-align: center;">1 : 1</td>
+<td style="text-align: center;">1&nbsp;:&nbsp;1</td>
 <td style="text-align: center;">50</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">1 over</td>
-<td style="text-align: center;">10 : 1</td>
+<td style="text-align: center;">10&nbsp;:&nbsp;1</td>
 <td style="text-align: center;">91</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">2 over</td>
-<td style="text-align: center;">100 : 1</td>
+<td style="text-align: center;">100&nbsp;:&nbsp;1</td>
 <td style="text-align: center;">99</td>
 </tr>
 </tbody>
@@ -5294,8 +5295,8 @@ mark.kb-mark.kb-blink { animation: kb-blink 1.6s ease-out; }
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="../kapitler/b6-4-ph-i-baser.html" class="pagination-link" aria-label="B6.4 pH i opløsninger af baser">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">B6.4 pH i opløsninger af baser</span>
+      <a href="../kapitler/b6-4-ph-i-baser.html" class="pagination-link" aria-label="B6.4 Beregninger med baser">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">B6.4 Beregninger med baser</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">

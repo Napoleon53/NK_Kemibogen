@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-60dbffd2a0878fb7d3ab88a3421f4896.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-fd238ad6bd628f570df01e4876bef690.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -260,7 +260,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b2-1-kemisk-ligevaegt.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B2.1 Kemisk ligevægt og ligevægtsloven</span></a>
+ <span class="menu-text">B2.1 Kemisk ligevægt</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -598,7 +598,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b6-2-syrestyrke.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B6.2 Syre- og basestyrke</span></a>
+ <span class="menu-text">B6.2 Syrestyrke</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -610,7 +610,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b6-4-ph-i-baser.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B6.4 pH i opløsninger af baser</span></a>
+ <span class="menu-text">B6.4 Beregninger med baser</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -818,7 +818,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b8-5-hvor-meget-virksomt-stof.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B8.5 Hvor meget virksomt stof?</span></a>
+ <span class="menu-text">B8.5 Spektrofotometri af lægemidler</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -1446,6 +1446,9 @@ window.Quarto = {
 
 <p>I kemi C kunne pH i en opløsning af en stærk syre beregnes, men pH i en opløsning af en svag syre skulle måles. Med syrestyrkekonstanten kan pH også beregnes i en opløsning af en svag eller middelstærk syre. Afsnittet begynder med en repetition af de stærke syrer.</p>
 <p>I en opløsning af en stærk, monohydron syre danner hvert syremolekyle én oxoniumion, så koncentrationen af oxoniumioner er lig med syrens formelle koncentration:</p>
+<div class="formeltitel">
+<p><span id="ord-ph-i-en-staerk-syre" class="fagord-anker"><strong>pH i en stærk syre</strong></span></p>
+</div>
 <p><span class="math display">\[
 [\mathrm{H_3O^+}] = c_\mathrm{s} \qquad\qquad \mathrm{pH} = -\log c_\mathrm{s}
 \]</span></p>
@@ -1459,7 +1462,9 @@ window.Quarto = {
 </div>
 </div>
 <div class="callout-body-container callout-body">
+<div class="opgavetekst">
 <p>Hvad er pH i 0,025 M salpetersyre?</p>
+</div>
 <p>Salpetersyre har p<em>K</em><sub>s</sub> = −1,4 og er derfor en stærk syre.</p>
 <p><span class="math display">\[
 \mathrm{pH} = -\log c_\mathrm{s} = -\log(0{,}025) = 1{,}60
@@ -1476,7 +1481,10 @@ window.Quarto = {
 <div class="reaktion">
 <p>S(aq) + H<sub>2</sub>O(l) ⇌ B(aq) + H<sub>3</sub>O<sup>+</sup>(aq)</p>
 </div>
-<p>Der dannes én base for hver oxoniumion, så [B] = [H<sub>3</sub>O<sup>+</sup>]. Den del af syren, der har afgivet en hydron, mangler i den aktuelle koncentration, så [S] = <em>c</em><sub>s</sub> − [H<sub>3</sub>O<sup>+</sup>]. Vands selvionisering danner så få oxoniumioner, at der ses bort fra dem. Indsættes de to udtryk i udtrykket for syrestyrkekonstanten, fås:</p>
+<p>Der dannes én base for hver oxoniumion, så [B] = [H<sub>3</sub>O<sup>+</sup>]. Den del af syren, der har afgivet en hydron, mangler i den aktuelle koncentration, så [S] = <em>c</em><sub>s</sub> − [H<sub>3</sub>O<sup>+</sup>]. Vands selvionisering danner så få oxoniumioner, at der ses bort fra dem. Indsættes de to koncentrationer i udtrykket for syrestyrkekonstanten, fås:</p>
+<div class="formeltitel">
+<p><span id="ord-ligningen-for-en-syre-der-ikke-er-staerk" class="fagord-anker"><strong>Ligningen for en syre, der ikke er stærk</strong></span></p>
+</div>
 <p><span class="math display">\[
 K_\mathrm{s} = \frac{[\mathrm{B}] \cdot [\mathrm{H_3O^+}]}{[\mathrm{S}]} = \frac{[\mathrm{H_3O^+}]^{2}}{c_\mathrm{s} - [\mathrm{H_3O^+}]}
 \]</span></p>
@@ -1576,9 +1584,12 @@ K_\mathrm{s} = \frac{[\mathrm{H_3O^+}]^{2}}{c_\mathrm{s}}
 \]</span></p>
 <p>Den løses ved at gange med <em>c</em><sub>s</sub> og tage kvadratroden:</p>
 <p><span class="math display">\[
-[\mathrm{H_3O^+}] = \sqrt{K_\mathrm{s} \cdot c_\mathrm{s}}
+[\mathrm{H_3O^+}] = {\Bigl(K_\mathrm{s} \cdot c_\mathrm{s}\Bigr)}^{\frac{1}{2}}
 \]</span></p>
 <p>Ved at tage −log på begge sider kan man matematisk udlede følgende formel:</p>
+<div class="formeltitel">
+<p><span id="ord-ph-i-en-svag-syre" class="fagord-anker"><strong>pH i en svag syre</strong></span></p>
+</div>
 <p><span class="math display">\[
 \mathrm{pH} = \tfrac{1}{2} \cdot (\mathrm{p}K_\mathrm{s} - \log c_\mathrm{s})
 \]</span></p>
@@ -1592,7 +1603,9 @@ K_\mathrm{s} = \frac{[\mathrm{H_3O^+}]^{2}}{c_\mathrm{s}}
 </div>
 </div>
 <div class="callout-body-container callout-body">
+<div class="opgavetekst">
 <p>Hvad er pH i 0,100 M ethansyre? For ethansyre er p<em>K</em><sub>s</sub> = 4,76.</p>
+</div>
 <p>Ethansyre er en svag syre, så formlen for en svag syre kan bruges.</p>
 <p><span class="math display">\[
 \mathrm{pH} = \tfrac{1}{2} \cdot (\mathrm{p}K_\mathrm{s} - \log c_\mathrm{s}) = \tfrac{1}{2} \cdot (4{,}76 - \log(0{,}100)) = \tfrac{1}{2} \cdot (4{,}76 + 1{,}00) = 2{,}88
@@ -1660,10 +1673,10 @@ K_\mathrm{s} = \frac{[\mathrm{H_3O^+}]^{2}}{c_\mathrm{s}}
 <div id="fig-b6-hvilken-formel" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-b6-hvilken-formel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../figurer/b6-hvilken-formel.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figur&nbsp;B6.9: Valg af fremgangsmåde ud fra syrens pKs."><img src="../figurer/b6-hvilken-formel.svg" class="img-fluid figure-img"></a>
+<a href="../figurer/b6-hvilken-formel.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figur&nbsp;B6.8: Valg af fremgangsmåde ud fra syrens pKs."><img src="../figurer/b6-hvilken-formel.svg" class="img-fluid figure-img"></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-b6-hvilken-formel-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figur&nbsp;B6.9: Valg af fremgangsmåde ud fra syrens p<em>K</em><sub>s</sub>.
+Figur&nbsp;B6.8: Valg af fremgangsmåde ud fra syrens p<em>K</em><sub>s</sub>.
 </figcaption>
 </figure>
 </div>
@@ -1674,10 +1687,10 @@ Figur&nbsp;B6.9: Valg af fremgangsmåde ud fra syrens p<em>K</em><sub>s</sub>.
 <div id="fig-b6-ph-fire-syrer" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-b6-ph-fire-syrer-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../figurer/b6-ph-fire-syrer.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figur&nbsp;B6.10: Jo svagere syre, jo højere pH."><img src="../figurer/b6-ph-fire-syrer.svg" class="img-fluid figure-img"></a>
+<a href="../figurer/b6-ph-fire-syrer.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figur&nbsp;B6.9: Jo svagere syre, jo højere pH."><img src="../figurer/b6-ph-fire-syrer.svg" class="img-fluid figure-img"></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-b6-ph-fire-syrer-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figur&nbsp;B6.10: Jo svagere syre, jo højere pH.
+Figur&nbsp;B6.9: Jo svagere syre, jo højere pH.
 </figcaption>
 </figure>
 </div>
@@ -5209,13 +5222,13 @@ mark.kb-mark.kb-blink { animation: kb-blink 1.6s ease-out; }
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="../kapitler/b6-2-syrestyrke.html" class="pagination-link" aria-label="B6.2 Syre- og basestyrke">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">B6.2 Syre- og basestyrke</span>
+      <a href="../kapitler/b6-2-syrestyrke.html" class="pagination-link" aria-label="B6.2 Syrestyrke">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">B6.2 Syrestyrke</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../kapitler/b6-4-ph-i-baser.html" class="pagination-link" aria-label="B6.4 pH i opløsninger af baser">
-        <span class="nav-page-text">B6.4 pH i opløsninger af baser</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../kapitler/b6-4-ph-i-baser.html" class="pagination-link" aria-label="B6.4 Beregninger med baser">
+        <span class="nav-page-text">B6.4 Beregninger med baser</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

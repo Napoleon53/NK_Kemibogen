@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-60dbffd2a0878fb7d3ab88a3421f4896.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-fd238ad6bd628f570df01e4876bef690.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -260,7 +260,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b2-1-kemisk-ligevaegt.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B2.1 Kemisk ligevægt og ligevægtsloven</span></a>
+ <span class="menu-text">B2.1 Kemisk ligevægt</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -598,7 +598,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b6-2-syrestyrke.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B6.2 Syre- og basestyrke</span></a>
+ <span class="menu-text">B6.2 Syrestyrke</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -610,7 +610,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b6-4-ph-i-baser.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B6.4 pH i opløsninger af baser</span></a>
+ <span class="menu-text">B6.4 Beregninger med baser</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -818,7 +818,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b8-5-hvor-meget-virksomt-stof.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B8.5 Hvor meget virksomt stof?</span></a>
+ <span class="menu-text">B8.5 Spektrofotometri af lægemidler</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -1417,8 +1417,8 @@ window.Quarto = {
    
   <ul class="collapse">
   <li><a href="#beregning-af-ligevægtskoncentrationer" id="toc-beregning-af-ligevægtskoncentrationer" class="nav-link active" data-scroll-target="#beregning-af-ligevægtskoncentrationer">Beregning af ligevægtskoncentrationer</a></li>
-  <li><a href="#et-eksempel-trin-for-trin" id="toc-et-eksempel-trin-for-trin" class="nav-link" data-scroll-target="#et-eksempel-trin-for-trin">Et eksempel trin for trin</a></li>
-  <li><a href="#når-der-står-et-tal-foran-stoffet" id="toc-når-der-står-et-tal-foran-stoffet" class="nav-link" data-scroll-target="#når-der-står-et-tal-foran-stoffet">Når der står et tal foran stoffet</a></li>
+  <li><a href="#en-ligning-med-x-giver-koncentrationerne-ved-ligevægt" id="toc-en-ligning-med-x-giver-koncentrationerne-ved-ligevægt" class="nav-link" data-scroll-target="#en-ligning-med-x-giver-koncentrationerne-ved-ligevægt">En ligning med <em>x</em> giver koncentrationerne ved ligevægt</a></li>
+  <li><a href="#når-der-står-en-koefficient-foran-stoffet" id="toc-når-der-står-en-koefficient-foran-stoffet" class="nav-link" data-scroll-target="#når-der-står-en-koefficient-foran-stoffet">Når der står en koefficient foran stoffet</a></li>
   <li><a href="#ligevægtsberegninger-med-stofmængde" id="toc-ligevægtsberegninger-med-stofmængde" class="nav-link" data-scroll-target="#ligevægtsberegninger-med-stofmængde">Ligevægtsberegninger med stofmængde</a></li>
   </ul>
 </nav>
@@ -1448,31 +1448,29 @@ window.Quarto = {
 <div class="kernestofmaerke kemi-a">
 <p>Kernestof på kemi A</p>
 </div>
-<p>Når stoffer reagerer i en lukket beholder, vil man ofte vide, hvad beholderen indeholder bagefter. Hvis reaktionen forløber fuldstændig, findes svaret med en mængdeberegning som i <a href="../../c/kapitler/5-5-maengdeberegning.html">afsnit 5.5 i bogen til C-niveau</a>. Hvis der indstiller sig en ligevægt, bliver en del af reaktanterne tilbage. Ligevægtskonstanten afgør da, hvor meget der bliver omdannet.</p>
-<p>Tidligere i kapitlet blev <em>K</em> beregnet ud fra koncentrationerne ved ligevægt. Her er det omvendt. Ud fra startkoncentrationerne og <em>K</em> beregnes koncentrationerne ved ligevægt.</p>
+<p>Når stoffer reagerer i en lukket beholder, er det ofte nødvendigt at vide, hvad beholderen indeholder bagefter. Hvis reaktionen forløber fuldstændig, findes svaret med en mængdeberegning som i <a href="../../c/kapitler/5-5-maengdeberegning.html">afsnit 5.5 i bogen til C-niveau</a>. Hvis der indstiller sig en ligevægt, bliver en del af reaktanterne tilbage. Ligevægtskonstanten afgør da, hvor meget der bliver omdannet.</p>
 <section id="beregning-af-ligevægtskoncentrationer" class="level2">
 <h2 class="anchored" data-anchor-id="beregning-af-ligevægtskoncentrationer">Beregning af ligevægtskoncentrationer</h2>
 <p>Når sulfurylchlorid, SO<sub>2</sub>Cl<sub>2</sub>, opvarmes i en lukket beholder, spaltes en del af det til SO<sub>2</sub> og Cl<sub>2</sub>, indtil der er ligevægt:</p>
 <div class="reaktion">
 <p>SO<sub>2</sub>Cl<sub>2</sub>(g) ⇌ SO<sub>2</sub>(g) + Cl<sub>2</sub>(g)</p>
 </div>
-<p>Hver gang ét SO<sub>2</sub>Cl<sub>2</sub> spaltes, dannes der ét SO<sub>2</sub> og ét Cl<sub>2</sub>. Derfor ændrer koncentrationerne af alle tre stoffer sig lige meget, så én ubekendt er nok til at beskrive hele ændringen.</p>
-<p>I en beregning er ændringen ikke kendt på forhånd. Derfor indføres en ubekendt, <em>x</em>, der angiver koncentrationsændringen af ét af stofferne. De øvrige stoffers ændringer bestemmes ud fra antalsforholdet i reaktionen. Med <em>x</em> kan hver koncentration ved ligevægt skrives som et udtryk i et skema med rækkerne start, ændring og ligevægt. Sættes udtrykkene ind i ligevægtsloven, giver det én ligning med <em>x</em> som eneste ubekendte. Ligningen løses med et CAS-værktøj.</p>
-<p>Beregningen bygger på reaktionsbrøken og ligevægtsloven. Figuren gentager dem for spaltningen af SO<sub>2</sub>Cl<sub>2</sub>.</p>
+<p>Figuren viser princippet i beregningen. Ved start er der kun SO<sub>2</sub>Cl<sub>2</sub> i beholderen, så reaktionsbrøken <em>Y</em> er 0. Mens SO<sub>2</sub>Cl<sub>2</sub> spaltes, bliver tælleren større og nævneren mindre, så <em>Y</em> vokser, indtil <em>Y</em> = <em>K</em>. Ved ligevægt passer koncentrationerne derfor ind i ligevægtsloven. Beregningen bygger på netop den sammenhæng.</p>
 <div id="fig-b26-y-og-k" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-b26-y-og-k-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../figurer/b26-y-og-k.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figur&nbsp;B2.11: Reaktionsbrøken undervejs og ved ligevægt."><img src="../figurer/b26-y-og-k.svg" class="img-fluid figure-img"></a>
+<a href="../figurer/b26-y-og-k.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figur&nbsp;B2.14: Reaktionsbrøken undervejs og ved ligevægt."><img src="../figurer/b26-y-og-k.svg" class="img-fluid figure-img"></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-b26-y-og-k-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figur&nbsp;B2.11: Reaktionsbrøken undervejs og ved ligevægt.
+Figur&nbsp;B2.14: Reaktionsbrøken undervejs og ved ligevægt.
 </figcaption>
 </figure>
 </div>
+<p>Man ved ikke på forhånd, hvor stor en del der spaltes. Derfor indføres en ubekendt, <em>x</em>, der angiver koncentrationsændringen af ét af stofferne. De øvrige stoffers ændringer bestemmes ud fra antalsforholdet i reaktionen. Metoden forklares bedst med eksempler, så afsnittet har tre eksempler på, hvordan koncentrationerne ved ligevægt beregnes.</p>
 </section>
-<section id="et-eksempel-trin-for-trin" class="level2">
-<h2 class="anchored" data-anchor-id="et-eksempel-trin-for-trin">Et eksempel trin for trin</h2>
-<div id="eksempel-B2.5.1" class="eksempelboks callout callout-style-default callout-note no-icon callout-titled">
+<section id="en-ligning-med-x-giver-koncentrationerne-ved-ligevægt" class="level2">
+<h2 class="anchored" data-anchor-id="en-ligning-med-x-giver-koncentrationerne-ved-ligevægt">En ligning med <em>x</em> giver koncentrationerne ved ligevægt</h2>
+<div id="eksempel-B2.5.1" class="samlet eksempelboks callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
@@ -1619,9 +1617,9 @@ Y = \frac{0{,}078\ \mathrm{M} \cdot 0{,}078\ \mathrm{M}}{0{,}122\ \mathrm{M}} = 
 
 </div>
 </section>
-<section id="når-der-står-et-tal-foran-stoffet" class="level2">
-<h2 class="anchored" data-anchor-id="når-der-står-et-tal-foran-stoffet">Når der står et tal foran stoffet</h2>
-<p>I eksemplet med SO<sub>2</sub>Cl<sub>2</sub> var alle koefficienterne 1. Er en koefficient større end 1, indgår den to steder. I rækken Ændring bestemmer koefficienten, hvor mange <em>x</em> stoffets koncentration ændrer sig med, og i ligevægtsloven er koefficienten eksponent.</p>
+<section id="når-der-står-en-koefficient-foran-stoffet" class="level2">
+<h2 class="anchored" data-anchor-id="når-der-står-en-koefficient-foran-stoffet">Når der står en koefficient foran stoffet</h2>
+<p>Er en koefficient i reaktionsskemaet større end 1, bruges den to steder i beregningen. I rækken Ændring ganges <em>x</em> med koefficienten, og i ligevægtsloven er koefficienten eksponent.</p>
 <div id="eksempel-B2.5.2" class="samlet eksempelboks callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1729,7 +1727,7 @@ K = \frac{\textcolor[RGB]{15,118,110}{(2x)}^{\textcolor[RGB]{180,83,9}{2}}}{\tex
 </tbody>
 </table>
 <div data-fra="3">
-<p><em>x</em> angiver her den koncentration af N<sub>2</sub>O<sub>4</sub>, der bliver omdannet. Antalsforholdet mellem N<sub>2</sub>O<sub>4</sub> og NO<sub>2</sub> er 1 : 2, så ændringen af [NO<sub>2</sub>] er 2<em>x</em>.</p>
+<p><em>x</em> angiver her den koncentration af N<sub>2</sub>O<sub>4</sub>, der bliver omdannet. Antalsforholdet mellem N<sub>2</sub>O<sub>4</sub> og NO<sub>2</sub> er 1&nbsp;:&nbsp;2, så ændringen af [NO<sub>2</sub>] er 2<em>x</em>.</p>
 </div>
 </div>
 <div class="trin tavle-del" data-fra="7">
@@ -1761,15 +1759,7 @@ Y = \frac{(0{,}100\ \mathrm{M})^{\textcolor[RGB]{180,83,9}{2}}}{0{,}050\ \mathrm
 </section>
 <section id="ligevægtsberegninger-med-stofmængde" class="level2">
 <h2 class="anchored" data-anchor-id="ligevægtsberegninger-med-stofmængde">Ligevægtsberegninger med stofmængde</h2>
-<p>I ligevægtsloven indgår koncentrationer. Hvis opgaven oplyser stofmængder og volumen, skal stofmængderne først regnes om til koncentrationer med formlen</p>
-<p><span class="math display">\[
-c = \frac{n}{V}
-\]</span></p>
-<p>Hvis opgaven oplyser en masse, skal massen først regnes om til en stofmængde med</p>
-<p><span class="math display">\[
-n = \frac{m}{M}
-\]</span></p>
-<p>Eksemplet herunder viser, hvor kort en beregning kan skrives til den skriftlige prøve i kemi A.</p>
+<p>I ligevægtsloven indgår koncentrationer. Oplyser opgaven masser eller stofmængder og et volumen, skal de derfor først regnes om til koncentrationer. Eksemplet herunder viser, hvor kort en beregning kan skrives til den skriftlige prøve i kemi A.</p>
 <div id="eksempel-B2.5.3" class="samlet eksempelboks callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1797,7 +1787,7 @@ K = \frac{[\mathrm{Fe^{3+}}]}{[\mathrm{Ag^+}] \cdot [\mathrm{Fe^{2+}}]}
 </div>
 </div>
 <p>Sølv er et fast stof og er derfor ikke med i reaktionsbrøken.</p>
-<p><em>x</em> angiver den koncentration af Ag<sup>+</sup>, der bliver omdannet frem mod ligevægt. De øvrige stoffer ændres efter antalsforholdet.</p>
+<p><em>x</em> angiver den koncentration af Ag<sup>+</sup>, der bliver omdannet frem mod ligevægt. De øvrige koncentrationer ændres efter antalsforholdet.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -1880,7 +1870,7 @@ K = \frac{x}{(0{,}10\ \mathrm{M} - x)^{2}} = 3{,}0\ \mathrm{M^{-1}}
 <div class="callout-body-container callout-body">
 <ul>
 <li>Kender man startkoncentrationerne og <em>K</em>, kan koncentrationerne ved ligevægt beregnes.</li>
-<li>Ud fra ligevægtsloven opstilles en ligning, hvorfra koncentrationsændringen beregnes.</li>
+<li>Ud fra ligevægtsloven opstilles en ligning med koncentrationsændringen som ubekendt.</li>
 <li>Koefficienterne bestemmer ændringerne og er eksponenter i ligevægtsloven.</li>
 <li>Kun den løsning, der giver positive koncentrationer, kan bruges.</li>
 </ul>

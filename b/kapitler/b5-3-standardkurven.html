@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-60dbffd2a0878fb7d3ab88a3421f4896.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-fd238ad6bd628f570df01e4876bef690.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -260,7 +260,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b2-1-kemisk-ligevaegt.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B2.1 Kemisk ligevægt og ligevægtsloven</span></a>
+ <span class="menu-text">B2.1 Kemisk ligevægt</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -598,7 +598,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b6-2-syrestyrke.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B6.2 Syre- og basestyrke</span></a>
+ <span class="menu-text">B6.2 Syrestyrke</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -610,7 +610,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b6-4-ph-i-baser.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B6.4 pH i opløsninger af baser</span></a>
+ <span class="menu-text">B6.4 Beregninger med baser</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -818,7 +818,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../kapitler/b8-5-hvor-meget-virksomt-stof.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">B8.5 Hvor meget virksomt stof?</span></a>
+ <span class="menu-text">B8.5 Spektrofotometri af lægemidler</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -1463,7 +1463,9 @@ window.Quarto = {
 </div>
 </div>
 <div class="callout-body-container callout-body">
+<div class="opgavetekst">
 <p>5,00 mL stamopløsning med 100 µM E129 pipetteres over i en målekolbe på 100,0 mL, som fyldes op med vand. Koncentrationerne er i mikromolær, µM, hvor 1 µM = 10<sup>−6</sup> M. Hvad er koncentrationen i kolben?</p>
+</div>
 <p><span id="ord-kendte-stoerrelser" class="fagord-anker"><strong>Kendte størrelser</strong></span></p>
 <div class="kendte">
 <p><em>c</em><sub>før</sub> = 100 µM</p>
@@ -1487,7 +1489,7 @@ c_{\text{efter}} = \frac{c_{\text{før}} \cdot V_{\text{før}}}{V_{\text{efter}}
 </section>
 <section id="standardkurven-er-en-ret-linje" class="level2">
 <h2 class="anchored" data-anchor-id="standardkurven-er-en-ret-linje">Standardkurven er en ret linje</h2>
-<p>Målingerne er foretaget ved λ<sub>max</sub> efter nulstilling med vand som blindprøve.</p>
+<p>Standardopløsningerne og prøven er målt ved λ<sub>max</sub> efter nulstilling med vand som blindprøve.</p>
 <div id="fig-standardraekke" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-standardraekke-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1541,13 +1543,13 @@ A = a \cdot c
 </div>
 </div>
 <div class="trin tavle-del" data-fra="1">
-<p><span class="tavle-nr">1</span> <span class="tavle-navn">Regnearket:</span> <span class="tavle-goer">Lav lineær regression med aksetitler og enheder på begge akser.</span></p>
+<p><span class="tavle-nr">1</span> <span class="tavle-navn">Regnearket:</span> <span class="tavle-goer">Lav lineær regression og en graf med aksetitler og enheder på begge akser.</span></p>
 <p>Bilaget <a href="../bilag/grafer.html">Grafer i Excel</a> viser, hvordan du gør. Regnearket giver ligningen <em>y</em> = 0,0260<em>x</em> + 0,012.</p>
 </div>
 <div class="trin tavle-del" data-fra="2">
 <p><span class="tavle-nr">2</span> <span class="tavle-navn">Ligningen:</span></p>
 <p>Regnearkets ligning har formen <em>y</em> = <em>a</em> · <em>x</em> + <em>b</em>. Tallet <em>a</em> = 0,0260 er hældningskoefficienten. Tallet <em>b</em> = 0,012 er skæringen med <em>y</em>-aksen og er tæt på 0, fordi en opløsning uden farvestof ikke absorberer lys. På standardkurven er <em>y</em> absorbansen <em>A</em>, og <em>x</em> er koncentrationen af E129.</p>
-<p>Hældningens enhed er andenaksens enhed divideret med førsteaksens enhed. Absorbansen har ingen enhed, og koncentrationen er i µM:</p>
+<p>Hældningens enhed er andenaksens enhed divideret med førsteaksens enhed. Absorbansen har ingen enhed, og koncentrationen er her angivet i µM:</p>
 <p><span class="math display">\[
 \text{enhed for}\ a = \frac{\text{enhed for}\ A}{\text{enhed for [E129]}} = \frac{1}{\text{µM}} = \text{µM}^{-1}
 \]</span></p>
@@ -1580,7 +1582,7 @@ A = 0{,}0260\ \mathrm{µM^{-1}} \cdot [\mathrm{E129}] + 0{,}012
 </section>
 <section id="hældningen-giver-ekstinktionskoefficienten" class="level2">
 <h2 class="anchored" data-anchor-id="hældningen-giver-ekstinktionskoefficienten">Hældningen giver ekstinktionskoefficienten</h2>
-<p>Ekstinktionskoefficienten findes ved at dividere hældningen med lysvejen. Eksemplet ovenfor giver hældningen 0,0260 µM<sup>−1</sup>. Hældningen betyder, at absorbansen stiger med 0,0260, når koncentrationen af E129 stiger med 1 µM. Lysvejen er 1,00 cm, så ekstinktionskoefficienten bliver</p>
+<p>Eksemplet ovenfor giver hældningen 0,0260 µM<sup>−1</sup>, som betyder, at absorbansen stiger med 0,0260, når koncentrationen af E129 stiger med 1 µM. Som vist ovenfor kan hældningen også udtrykkes som <em>a</em>&nbsp;=&nbsp;<em>ε</em>&nbsp;·&nbsp;<em>l</em>. Derfor findes ekstinktionskoefficienten ved at dividere hældningen med lysvejen på 1,00 cm:</p>
 <p><span class="math display">\[
 \varepsilon = \frac{a}{l} = \frac{0{,}0260\ \text{µM}^{-1}}{1{,}00\ \mathrm{cm}} = 0{,}0260\ \text{µM}^{-1} \cdot \mathrm{cm^{-1}}
 \]</span></p>
@@ -1588,7 +1590,6 @@ A = 0{,}0260\ \mathrm{µM^{-1}} \cdot [\mathrm{E129}] + 0{,}012
 <p><span class="math display">\[
 \varepsilon = 0{,}0260 \cdot 10^{6}\ \mathrm{M^{-1} \cdot cm^{-1}} = 2{,}60 \cdot 10^{4}\ \mathrm{M^{-1} \cdot cm^{-1}}
 \]</span></p>
-<p>Ekstinktionskoefficienten for E129 i tabellen har samme værdi.</p>
 </section>
 <section id="det-lineære-område" class="level2">
 <h2 class="anchored" data-anchor-id="det-lineære-område">Det lineære område</h2>
@@ -1603,12 +1604,16 @@ Figur&nbsp;B5.12: Ved høje koncentrationer bøjer standardkurven af.
 </figcaption>
 </figure>
 </div>
-<p>Det koncentrationsinterval, hvor punkterne ligger på den rette linje, kaldes det <span id="ord-lineaere-omraade" class="fagord-anker"><strong>lineære område</strong></span>. Standardkurven kan kun bruges inden for dette interval.</p>
-<p>Standardkurven er desuden kun målt inden for standardrækken. Prøvens absorbans skal derfor ligge mellem absorbanserne af den laveste og den højeste standardopløsning. Er absorbansen højere, fortyndes prøven, og målingen gentages. Prøvens koncentration regnes bagefter tilbage med fortyndingsformlen.</p>
+<p>Det koncentrationsinterval, hvor punkterne ligger på den rette linje, kaldes det <span id="ord-lineaere-omraade" class="fagord-anker"><strong>lineære område</strong></span>. Kun inden for dette interval kan standardkurven bruges.</p>
+<p>Standardkurven gælder desuden kun i det koncentrationsinterval, som standardopløsningerne dækker. Prøvens absorbans skal derfor ligge mellem absorbanserne af den laveste og den højeste standardopløsning. Er absorbansen højere, fortyndes prøven, og målingen gentages. Prøvens koncentration regnes bagefter tilbage med fortyndingsformlen.</p>
 </section>
 <section id="stoffer-uden-farve" class="level2">
 <h2 class="anchored" data-anchor-id="stoffer-uden-farve">Stoffer uden farve</h2>
-<p>Mange stoffer absorberer ikke synligt lys eller kun meget svagt. Grundvand indeholder for eksempel ofte jern(II)ioner, men de absorberer for lidt lys til, at koncentrationen kan bestemmes ud fra absorbansen. Tilsættes et passende reagens, reagerer jern(II)ionerne dog og danner et stof med en kraftig orangerød farve. Reagenset tilsættes i overskud, så alle jern(II)ionerne omdannes til det farvede stof. Standardopløsningerne har kendte koncentrationer af jern(II)ioner og behandles med det samme reagens som prøven. Standardkurven viser derfor absorbansen som funktion af koncentrationen af jern(II)ioner. Blindprøven er vand med reagens, men uden jern.</p>
+<p>Mange stoffer absorberer ikke synligt lys eller kun meget svagt. Kobber(II)ioner er for eksempel så svagt blå, at en lille koncentration kun giver en meget lille absorbans. Med ammoniak i overskud omdannes alle kobber(II)ionerne til en mørkeblå kompleksion, som absorberer langt mere lys:</p>
+<div class="reaktion">
+<p>Cu<sup>2+</sup>(aq) + 4 NH<sub>3</sub>(aq) → [Cu(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup>(aq)</p>
+</div>
+<p>Standardopløsningerne har kendte koncentrationer af kobber(II)ioner og behandles med ammoniak ligesom prøven. Standardkurven viser derfor absorbansen som funktion af koncentrationen af kobber(II)ioner. Blindprøven er vand med ammoniak, men uden kobber.</p>
 <div class="kuriosa-link kuriosa-margen">
 <p><strong>Kuriøs kemi</strong> <a href="../kuriosa/kapitel-b5.html#jaffe">Sprængstof i blodprøven</a></p>
 </div>
@@ -1619,7 +1624,7 @@ Figur&nbsp;B5.12: Ved høje koncentrationer bøjer standardkurven af.
 </section>
 <section id="massekoncentration-er-masse-pr.-volumen" class="level2">
 <h2 class="anchored" data-anchor-id="massekoncentration-er-masse-pr.-volumen">Massekoncentration er masse pr. volumen</h2>
-<p>Koncentrationen af E129 i den røde sodavand er bestemt til 13,0 µM. Det er en stofmængdekoncentration, som angiver antal mol pr. liter. Koncentrationer opgøres dog ikke altid i mol. Indholdet af et stof i drikkevand, saft eller blod angives ofte i gram eller milligram pr. liter. Den størrelse kaldes <span id="ord-massekoncentration" class="fagord-anker"><strong>massekoncentration</strong></span> og har symbolet <em>γ</em>, som er det græske bogstav gamma. Massekoncentrationen er massen af stoffet divideret med opløsningens volumen:</p>
+<p>Koncentrationen af E129 i den røde sodavand er bestemt til 13,0 µM. Det er en stofmængdekoncentration, som angiver antal mol pr. liter. Koncentrationer opgøres dog ikke altid i mol pr. liter. Indholdet af et stof i drikkevand, saft eller blod angives ofte i gram eller milligram pr. liter. Den størrelse kaldes <span id="ord-massekoncentration" class="fagord-anker"><strong>massekoncentration</strong></span> og har symbolet <em>γ</em>, som er det græske bogstav gamma. Massekoncentrationen er massen af stoffet divideret med opløsningens volumen:</p>
 <p><span class="math display">\[
 \gamma = \frac{m}{V}
 \]</span></p>
@@ -1640,7 +1645,7 @@ m = n \cdot M
 <p><span class="math display">\[
 \gamma(\mathrm{NaCl}) = c \cdot M = 0{,}154\ \dfrac{\mathrm{mol}}{\mathrm{L}} \cdot 58{,}44\ \dfrac{\mathrm{g}}{\mathrm{mol}} = 9{,}00\ \dfrac{\mathrm{g}}{\mathrm{L}}
 \]</span></p>
-<p>Enheden mol går ud, så resultatet får enheden g/L. Symbolet <em>γ</em> er det officielle symbol for massekoncentration, men i praksis bruges ofte andre symboler. Derfor er det en god idé at præsentere størrelsen med navn, for eksempel “massekoncentrationen <em>γ</em>(E129) = 6,45 mg/L”.</p>
+<p>Enheden mol forkortes bort, så resultatet får enheden g/L. Symbolet <em>γ</em> er det officielle symbol for massekoncentration, men i praksis bruges ofte andre symboler. Præsentér derfor størrelsen <em>γ</em> med navn, når den bruges i en beregning.</p>
 <div class="ny-side">
 
 </div>
