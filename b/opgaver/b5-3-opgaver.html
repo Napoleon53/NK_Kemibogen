@@ -1508,10 +1508,10 @@ window.Quarto = {
 <div id="callout-3" class="callout-3-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="a">
-<li>En opløsning, hvor man kender koncentrationen af det farvede stof præcist.</li>
+<li>En opløsning med en præcist kendt koncentration af det stof, der skal bestemmes.</li>
 <li>En opløsning med en høj, kendt koncentration, som standardopløsningerne laves af ved fortynding.</li>
 <li>En graf, der viser absorbansen af standardopløsningerne som funktion af deres koncentration.</li>
-<li>Den del af standardkurven, hvor punkterne ligger på en ret linje. Kun dér gælder Lambert-Beers lov.</li>
+<li>Det koncentrationsinterval, hvor punkterne ligger på den rette linje. Kun inden for dette interval kan standardkurven bruges.</li>
 </ol>
 </div>
 </div>
@@ -2126,7 +2126,7 @@ c = \frac{A}{a} = \frac{0{,}455}{0{,}026\ \text{µM}^{-1}} = 17{,}5\ \text{µM}
 </div>
 <div id="callout-25" class="callout-25-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Hældningen er tallet foran <em>x</em>. Ifølge Lambert-Beers lov går linjen gennem (0, 0).</p>
+<p>Hældningen er tallet foran <em>x</em>, og det sidste tal er skæringen med <em>y</em>-aksen. Ifølge Lambert-Beers lov går linjen gennem (0, 0).</p>
 </div>
 </div>
 </div>
@@ -2142,7 +2142,7 @@ c = \frac{A}{a} = \frac{0{,}455}{0{,}026\ \text{µM}^{-1}} = 17{,}5\ \text{µM}
 </div>
 <div id="callout-26" class="callout-26-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Til spørgsmål c: Sæt 0,365 ind på <em>y</em>’s plads, og løs ligningen. Træk først 0,005 fra på begge sider, og divider derefter med 0,0450.</p>
+<p>Til spørgsmål c: Isolér koncentrationen som i eksemplet <em>Bestemmelse af E129 i sodavand</em>, så <em>c</em> = <span class="math inline">\(\dfrac{A - b}{a}\)</span>. Sæt derefter <em>A</em> = 0,365 ind.</p>
 </div>
 </div>
 </div>
@@ -2161,20 +2161,12 @@ c = \frac{A}{a} = \frac{0{,}455}{0{,}026\ \text{µM}^{-1}} = 17{,}5\ \text{µM}
 <ol type="a">
 <li><p>0,0450 µM<sup>−1</sup></p></li>
 <li><ol start="0" type="1">
-<li>Så ville linjen gå præcis gennem (0, 0).</li>
+<li>Så ville linjen gå præcis gennem (0, 0), fordi blindprøven har absorbansen 0. Forskellen til regnearkets 0,005 skyldes måleusikkerhed.</li>
 </ol></li>
-<li><p>Absorbansen sættes ind i ligningen:</p></li>
+<li><p>Absorbansen <em>A</em> står på <em>y</em>’s plads, og koncentrationen <em>c</em> står på <em>x</em>’s plads. <em>c</em> isoleres i ligningen som i eksemplet <em>Bestemmelse af E129 i sodavand</em>, og <em>A</em> = 0,365 sættes ind:</p></li>
 </ol>
 <p><span class="math display">\[
-0{,}0450x + 0{,}005 = 0{,}365
-\]</span></p>
-<p>Der trækkes 0,005 fra på begge sider:</p>
-<p><span class="math display">\[
-0{,}0450x = 0{,}360
-\]</span></p>
-<p>Begge sider divideres med 0,0450:</p>
-<p><span class="math display">\[
-x = \frac{0{,}360}{0{,}0450} = 8{,}00
+c = \frac{A - b}{a} = \frac{0{,}365 - 0{,}005}{0{,}0450\ \text{µM}^{-1}} = 8{,}00\ \text{µM}
 \]</span></p>
 <p>Koncentrationen i prøven er 8,00 µM.</p>
 </div>
