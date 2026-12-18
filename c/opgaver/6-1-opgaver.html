@@ -49,6 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-945e484884b6debf7fc4a85e92e84a1e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -1951,6 +1954,7 @@ window.Quarto = {
 <section id="6.1.2" class="level2">
 <h2 class="anchored" data-anchor-id="6.1.2">Opgave 6.1.2: Masseprocent</h2>
 <p>5,0 g sukker opløses i vand, så opløsningen vejer 200 g i alt. Beregn masseprocenten af sukker.</p>
+<p><a href="../figurer/opg-6-1-masseprocent.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../figurer/opg-6-1-masseprocent.svg" class="img-fluid" alt="En vægt med sukker viser 5,0 g. Efter opløsningen i vand viser vægten med bægerglasset 200 g, som er opløsningen i alt."></a></p>
 <div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -2204,6 +2208,7 @@ n = 2{,}0\ \dfrac{\mathrm{mol}}{\mathrm{L}} \cdot 0{,}050\ \mathrm{L} = 0{,}10\ 
 <section id="6.1.6" class="level2">
 <h2 class="anchored" data-anchor-id="6.1.6">Opgave 6.1.6: Fra masse til koncentration</h2>
 <p>4,00 g natriumhydroxid, NaOH, opløses i vand i en målekolbe på 500 mL. Molarmassen for NaOH er 40,00 g/mol.</p>
+<p><a href="../figurer/opg-6-1-naoh.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="../figurer/opg-6-1-naoh.svg" class="img-fluid" alt="En vægt med natriumhydroxid viser 4,00 g. Stoffet opløses i vand i en målekolbe på 500 mL, som fyldes op til mærket."></a></p>
 <ol type="a">
 <li>Beregn stofmængden af natriumhydroxid.</li>
 <li>Beregn koncentrationen af opløsningen.</li>
@@ -2328,6 +2333,7 @@ m(\mathrm{NaCl}) = n \cdot M = 0{,}0250\ \mathrm{mol} \cdot 58{,}44\ \dfrac{\mat
 </section>
 <section id="6.1.8" class="level2">
 <h2 class="anchored" data-anchor-id="6.1.8">Opgave 6.1.8: Fortynding</h2>
+<p><a href="../figurer/opg-6-1-fortynding.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="../figurer/opg-6-1-fortynding.svg" class="img-fluid" alt="Et bægerglas med 50,0 mL af en 1,00 M opløsning fortyndes med vand i en målekolbe, så der er 250 mL i alt."></a></p>
 <ol type="a">
 <li>50,0 mL af en 1,00 M opløsning fortyndes med vand til 250 mL. Beregn koncentrationen efter fortyndingen.</li>
 <li>Der skal laves 100 mL af en 0,10 M opløsning ud fra en 1,0 M opløsning. Hvor mange milliliter af 1,0 M-opløsningen skal der bruges?</li>
@@ -2518,6 +2524,7 @@ c(\mathrm{C_{12}H_{22}O_{11}}) = \frac{n}{V} = \frac{0{,}155\ \mathrm{mol}}{0{,}
 <section id="6.1.mad.3" class="level2">
 <h2 class="anchored" data-anchor-id="6.1.mad.3">Opgave 6.1.mad.3: Saft</h2>
 <p>På en flaske saft står der, at saften skal blandes 1 + 4. Det betyder 1 del saft og 4 dele vand. Den koncentrerede saft har en sukkerkoncentration på 1,5 M.</p>
+<p><a href="../figurer/opg-6-1-saft.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-4"><img src="../figurer/opg-6-1-saft.svg" class="img-fluid" alt="En flaske saft, der skal blandes 1 + 4. En kop med 100 mL saft og fire lige store kopper med i alt 400 mL vand blandes i en kande."></a></p>
 <ol type="a">
 <li>100 mL saft blandes med 400 mL vand. Hvad er volumenet efter fortyndingen?</li>
 <li>Beregn koncentrationen af sukker i den færdige saft.</li>
@@ -6784,6 +6791,38 @@ mark.kb-mark.kb-blink { animation: kb-blink 1.6s ease-out; }
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

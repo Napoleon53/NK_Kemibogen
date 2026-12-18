@@ -49,6 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-30d40c1ae1c966e6ef1c7db766a35394.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -972,6 +975,18 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../oevelser/a6-4-jern-i-jerntabletter.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Øvelse A6.4: Jern i jerntabletter</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../oevelser/a6-4a-hypochlorit-i-klorin.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Øvelse A6.4a: Hypochlorit i klorin</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../oevelser/a6-4b-hydrogenperoxid.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Øvelse A6.4b: Hydrogenperoxid</span></a>
   </div>
 </li>
       </ul>
@@ -2152,6 +2167,7 @@ Eksamensstil
 <p>NH<sub>4</sub>HCO<sub>3</sub>(s) ⇌ NH<sub>3</sub>(g) + CO<sub>2</sub>(g) + H<sub>2</sub>O(g)</p>
 </div>
 <p>I et forsøg lægges 5,00 g ammoniumhydrogencarbonat i en beholder på 2,00 L, som er pumpet tom for luft. Beholderen lukkes og varmes op til 50 °C. Ved 50 °C er <em>K</em><sub>p</sub> = 4,9 · 10<sup>−3</sup> bar<sup>3</sup>. Der er stadig fast stof i beholderen, når ligevægten har indstillet sig.</p>
+<p><a href="../figurer/a1-opg-3-hjortetakker.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../figurer/a1-opg-3-hjortetakker.svg" class="img-fluid" alt="En lille bunke hjortetakker og et glas med hvide klumper af hjortetaksalt."></a></p>
 <ol type="a">
 <li>Opskriv ligevægtsloven for reaktionen.</li>
 <li>Beregn partialtrykket af ammoniak, når ligevægten har indstillet sig.</li>
@@ -5203,6 +5219,38 @@ button.formelkopi.kopieret { background: #e4f4e7; border-color: #96cba0; color: 
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

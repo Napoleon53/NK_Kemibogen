@@ -49,6 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-fd238ad6bd628f570df01e4876bef690.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -1068,6 +1071,12 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">Opgaver til T8.7</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../temaer/t8-oevelse-vandets-haardhed.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Øvelse T8.7: Vandets hårdhed</span></a>
+  </div>
+</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -1273,6 +1282,18 @@ ul.task-list li input[type="checkbox"] {
   <div class="sidebar-item-container"> 
   <a href="../oevelser/b4-5-estersyntese.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Øvelse B4.5: Estersyntese</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../oevelser/kapitel-b6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Øvelser til kapitel B6</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../oevelser/b6-6-eddikesyre-og-pks.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Øvelse B6.6: Eddikesyre og p<em>K</em><sub>s</sub></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -1616,6 +1637,7 @@ Ekstraopgave · mere træning
 <section id="B1.4.4" class="level2">
 <h2 class="anchored" data-anchor-id="B1.4.4">Opgave B1.4.4: Bilens katalysator</h2>
 <p>I bilens katalysator reagerer carbonmonoxid og nitrogenmonoxid med hinanden.</p>
+<p><a href="../figurer/b1-opg-4-katalysator.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../figurer/b1-opg-4-katalysator.svg" class="img-fluid" alt="En katalysator fra en bil, skåret op. Inde i ståldåsen sidder en blok med mange hundrede små kanaler, der går lige igennem blokken."></a></p>
 <ol type="a">
 <li>Afstem reaktionsskemaet: CO(g) + NO(g) → CO<sub>2</sub>(g) + N<sub>2</sub>(g)</li>
 <li>Hvorfor er det en fordel at få de to gasser omdannet?</li>
@@ -1926,6 +1948,7 @@ Ekstraopgave · mere træning
 Velegnet til fødevareforløb
 </div>
 <p>Gelatine er et protein, der får en dessert til at stivne. Frisk ananas indeholder et enzym, der spalter proteiner. Står der frisk ananas i en gelé, stivner den aldrig. Med ananas fra dåse stivner geléen fint. Dåseananas er blevet varmet op på fabrikken.</p>
+<p><a href="../figurer/b1-opg-4-ananas.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="../figurer/b1-opg-4-ananas.svg" class="img-fluid" alt="En frisk ananas, nogle ananasstykker, en åben dåse med ananasringe og en skål rød gelé med ananasstykker."></a></p>
 <ol type="a">
 <li>Hvad er substratet for enzymet i ananassen?</li>
 <li>Forklar, hvorfor geléen ikke stivner med frisk ananas.</li>
@@ -5623,6 +5646,38 @@ mark.kb-mark.kb-blink { animation: kb-blink 1.6s ease-out; }
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

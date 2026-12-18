@@ -49,6 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-30d40c1ae1c966e6ef1c7db766a35394.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -974,6 +977,18 @@ window.Quarto = {
  <span class="menu-text">Øvelse A6.4: Jern i jerntabletter</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../oevelser/a6-4a-hypochlorit-i-klorin.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Øvelse A6.4a: Hypochlorit i klorin</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../oevelser/a6-4b-hydrogenperoxid.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Øvelse A6.4b: Hydrogenperoxid</span></a>
+  </div>
+</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -1837,6 +1852,7 @@ Eksamensstil
 <p>N<sub>2</sub>(g) + 3 H<sub>2</sub>(g) ⇌ 2 NH<sub>3</sub>(g)</p>
 </div>
 <p>For reaktionen er Δ<em>H</em><sup>⊖</sup> = −91,8 kJ/mol og Δ<em>S</em><sup>⊖</sup> = −198,1 J/(mol · K). I en reaktor ved 450 °C er partialtrykkene <em>p</em>(N<sub>2</sub>) = 30 bar, <em>p</em>(H<sub>2</sub>) = 90 bar og <em>p</em>(NH<sub>3</sub>) = 30 bar.</p>
+<p><a href="../figurer/a2-opg-5-goedning.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../figurer/a2-opg-5-goedning.svg" class="img-fluid" alt="En lille bunke hvide korn af kunstgødning på jord med unge hvedeplanter bagved."></a></p>
 <ol type="a">
 <li>Opskriv reaktionsbrøken for dannelsen af ammoniak.</li>
 <li>Beregn Δ<em>G</em><sup>⊖</sup> ved 450 °C.</li>
@@ -2068,6 +2084,7 @@ Eksamensstil
 <p>2 NaHCO<sub>3</sub>(s) ⇌ Na<sub>2</sub>CO<sub>3</sub>(s) + CO<sub>2</sub>(g) + H<sub>2</sub>O(g)</p>
 </div>
 <p>For reaktionen er Δ<em>H</em><sup>⊖</sup> = 135,6 kJ/mol og Δ<em>S</em><sup>⊖</sup> = 334,2 J/(mol · K).</p>
+<p><a href="../figurer/a2-opg-5-natron.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="../figurer/a2-opg-5-natron.svg" class="img-fluid" alt="Et glas med natron og en måleske til venstre og en hævet kage med et stykke skåret ud til højre."></a></p>
 <ol type="a">
 <li>Opskriv ligevægtsloven for spaltningen af natron.</li>
 <li>Beregn Δ<em>G</em><sup>⊖</sup> ved 25 °C ud fra tabellen <a href="../bilag/termodynamiske-data.html">Termodynamiske data</a>, og beregn ligevægtskonstanten ved 25 °C.</li>
@@ -4833,6 +4850,38 @@ button.formelkopi.kopieret { background: #e4f4e7; border-color: #96cba0; color: 
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

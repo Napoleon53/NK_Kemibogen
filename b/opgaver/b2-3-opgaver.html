@@ -49,6 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-fd238ad6bd628f570df01e4876bef690.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -1097,6 +1100,12 @@ window.Quarto = {
  <span class="menu-text">Opgaver til T8.7</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../temaer/t8-oevelse-vandets-haardhed.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Øvelse T8.7: Vandets hårdhed</span></a>
+  </div>
+</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -1302,6 +1311,18 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../oevelser/b4-5-estersyntese.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Øvelse B4.5: Estersyntese</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../oevelser/kapitel-b6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Øvelser til kapitel B6</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../oevelser/b6-6-eddikesyre-og-pks.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Øvelse B6.6: Eddikesyre og p<em>K</em><sub>s</sub></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -2036,6 +2057,7 @@ Velegnet til fødevareforløb
 <div class="reaktion">
 <p>CH<sub>3</sub>COOH(l) + C<sub>2</sub>H<sub>5</sub>OH(l) ⇌ C<sub>4</sub>H<sub>8</sub>O<sub>2</sub>(l) + H<sub>2</sub>O(l)</p>
 </div>
+<p><a href="../figurer/b2-opg-3-ester.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../figurer/b2-opg-3-ester.svg" id="mol-b2-opg-3-ester" class="img-fluid" alt="Eddikesyre og ethanol danner ethyl(ethanoat) og vand. De tre organiske stoffer er tegnet som zigzagformler."></a></p>
 <p>Vand skal med i reaktionsbrøken, fordi stofferne er væsker, der er blandet med hinanden. I en blanding er alle fire koncentrationer 4,0 M.</p>
 <ol type="a">
 <li>Beregn reaktionsbrøken.</li>
@@ -5749,6 +5771,38 @@ mark.kb-mark.kb-blink { animation: kb-blink 1.6s ease-out; }
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

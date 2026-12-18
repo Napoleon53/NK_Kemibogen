@@ -49,6 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-fd238ad6bd628f570df01e4876bef690.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -1097,6 +1100,12 @@ window.Quarto = {
  <span class="menu-text">Opgaver til T8.7</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../temaer/t8-oevelse-vandets-haardhed.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Øvelse T8.7: Vandets hårdhed</span></a>
+  </div>
+</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -1302,6 +1311,18 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../oevelser/b4-5-estersyntese.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Øvelse B4.5: Estersyntese</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../oevelser/kapitel-b6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Øvelser til kapitel B6</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../oevelser/b6-6-eddikesyre-og-pks.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Øvelse B6.6: Eddikesyre og p<em>K</em><sub>s</sub></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -1512,9 +1533,10 @@ window.Quarto = {
 <section id="B1.2.2" class="level2">
 <h2 class="anchored" data-anchor-id="B1.2.2">Opgave B1.2.2: Tre bægerglas</h2>
 <p>Tre bægerglas indeholder saltsyre med koncentrationerne 0,5 M, 1,0 M og 2,0 M. Der kommes et lige stort stykke magnesiumbånd i hvert glas.</p>
+<p><a href="../figurer/b1-opg-2-tre-glas.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../figurer/b1-opg-2-tre-glas.svg" class="img-fluid" alt="Tre ens bægerglas med saltsyre, hvor koncentrationen er 0,5 M, 1,0 M og 2,0 M. I hvert glas ligger et lige stort stykke magnesiumbånd på bunden."></a></p>
 <ol type="a">
 <li>I hvilket glas bobler det kraftigst?</li>
-<li>I hvilket glas tager det længst tid, før magnesiumbåndet er væk?</li>
+<li>I hvilket glas forsvinder magnesiumbåndet sidst?</li>
 <li>Begrund svarene med sammenstød mellem partiklerne.</li>
 </ol>
 <div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
@@ -1955,6 +1977,7 @@ c_{\text{efter}} = \frac{c_{\text{før}} \cdot V_{\text{før}}}{V_{\text{efter}}
 Velegnet til fødevareforløb
 </div>
 <p>To ens brusetabletter lægges i hvert sit glas vand. Den ene er hel, og den anden er knust til pulver.</p>
+<p><a href="../figurer/b1-opg-2-tabletter.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="../figurer/b1-opg-2-tabletter.svg" class="img-fluid" alt="To glas vand. Foran det ene ligger en hel brusetablet, og foran det andet ligger en lille bunke pulver af en knust brusetablet."></a></p>
 <ol type="a">
 <li>Hvilken tablet er først færdig med at bruse?</li>
 <li>Forklar forskellen med ordene overflade og sammenstød.</li>
@@ -2019,6 +2042,7 @@ Velegnet til fødevareforløb
 Velegnet til fødevareforløb
 </div>
 <p>Lægger man et råt æg i eddike, bliver skallen opløst i løbet af et døgn. Skallen er kalk, CaCO<sub>3</sub>, som reagerer med eddikesyren. Husholdningseddike indeholder 5 % eddikesyre, og lagereddike indeholder 12 %.</p>
+<p><a href="../figurer/b1-opg-2-aeg.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="../figurer/b1-opg-2-aeg.svg" class="img-fluid" alt="Et råt æg i et højt glas med eddike. Der sidder små bobler på skallen."></a></p>
 <ol type="a">
 <li>I hvilken af de to slags eddike forsvinder skallen hurtigst?</li>
 <li>Forklar svaret med sammenstød mellem partiklerne.</li>
@@ -5652,6 +5676,38 @@ mark.kb-mark.kb-blink { animation: kb-blink 1.6s ease-out; }
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

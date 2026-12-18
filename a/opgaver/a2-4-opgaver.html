@@ -49,6 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-30d40c1ae1c966e6ef1c7db766a35394.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -972,6 +975,18 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../oevelser/a6-4-jern-i-jerntabletter.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Øvelse A6.4: Jern i jerntabletter</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../oevelser/a6-4a-hypochlorit-i-klorin.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Øvelse A6.4a: Hypochlorit i klorin</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../oevelser/a6-4b-hydrogenperoxid.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Øvelse A6.4b: Hydrogenperoxid</span></a>
   </div>
 </li>
       </ul>
@@ -1920,6 +1935,7 @@ Eksamensstil
 <p>2 Fe<sub>2</sub>O<sub>3</sub>(s) + 3 C(s) → 4 Fe(s) + 3 CO<sub>2</sub>(g)</p>
 </div>
 <p>Brug tabellen <a href="../bilag/termodynamiske-data.html">Termodynamiske data</a>.</p>
+<p><a href="../figurer/a2-opg-4-jernmalm.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../figurer/a2-opg-4-jernmalm.svg" class="img-fluid" alt="Rødbrune klumper af jernmalm, sorte klumper af koks og en barre af jern."></a></p>
 <ol type="a">
 <li>Beregn Δ<em>H</em><sup>⊖</sup> for reaktionen mellem jern(III)oxid og carbon, og angiv, om reaktionen er exoterm eller endoterm.</li>
 <li>Beregn Δ<em>S</em><sup>⊖</sup> for reaktionen, og kommentér resultatet i forhold til reaktionsskemaet.</li>
@@ -2196,6 +2212,7 @@ Eksamensstil
 <p>C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>(s) + 6 O<sub>2</sub>(g) → 6 CO<sub>2</sub>(g) + 6 H<sub>2</sub>O(l)</p>
 </div>
 <p>Kroppens temperatur er 37 °C. Regn med fast glucose og flydende vand, som i reaktionsskemaet, og brug tabellen <a href="../bilag/termodynamiske-data.html">Termodynamiske data</a>.</p>
+<p><a href="../figurer/a2-opg-4-sukker.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="../figurer/a2-opg-4-sukker.svg" class="img-fluid" alt="En sukkerskål med sukker og en teske og tre stykker hugget sukker ved siden af."></a></p>
 <ol type="a">
 <li>Beregn Δ<em>H</em><sup>⊖</sup> for forbrændingen af glucose, og angiv, om reaktionen er exoterm eller endoterm.</li>
 <li>Beregn Δ<em>S</em><sup>⊖</sup> for forbrændingen af glucose, og kommentér resultatet i forhold til reaktionsskemaet.</li>
@@ -4954,6 +4971,38 @@ button.formelkopi.kopieret { background: #e4f4e7; border-color: #96cba0; color: 
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

@@ -49,6 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-945e484884b6debf7fc4a85e92e84a1e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -2082,6 +2085,7 @@ window.Quarto = {
 <section id="7.4.4" class="level2">
 <h2 class="anchored" data-anchor-id="7.4.4">Opgave 7.4.4: Baglæns fra pH</h2>
 <p>Et pH-meter viser 1,52 i en flaske med saltsyre. Hvad er syrens koncentration?</p>
+<p><a href="../figurer/opg-7-4-ph-meter.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../figurer/opg-7-4-ph-meter.svg" class="img-fluid" alt="Et pH-meter med elektroden i en flaske saltsyre. Displayet viser pH 1,52."></a></p>
 <div class="hjaelp callout callout-style-default callout-tip callout-titled" title="Hjælp 1">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -2268,6 +2272,7 @@ window.Quarto = {
 <section id="7.4.7" class="level2">
 <h2 class="anchored" data-anchor-id="7.4.7">Opgave 7.4.7: Fortynding af en syre</h2>
 <p>10,0 mL 0,10 M saltsyre fortyndes med vand, så volumenet bliver 100,0 mL.</p>
+<p><a href="../figurer/opg-7-4-fortynding.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="../figurer/opg-7-4-fortynding.svg" class="img-fluid" alt="En fuldpipette med 10,0 mL 0,10 M saltsyre, plus vand, og en målekolbe fyldt op til stregen med 100,0 mL i alt."></a></p>
 <ol type="a">
 <li>Beregn pH før fortyndingen.</li>
 <li>Beregn syrens koncentration efter fortyndingen.</li>
@@ -6890,6 +6895,38 @@ mark.kb-mark.kb-blink { animation: kb-blink 1.6s ease-out; }
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

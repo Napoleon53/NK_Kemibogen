@@ -49,6 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-945e484884b6debf7fc4a85e92e84a1e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -1850,6 +1853,7 @@ window.MathJax = {
 <section id="2.2.1" class="level2">
 <h2 class="anchored" data-anchor-id="2.2.1">Opgave 2.2.1: Grundstof eller ion?</h2>
 <p>Sætningerne i skemaet er almindeligt hverdagssprog. Det fede ord er et grundstof, men i virkeligheden er det ioner af grundstoffet. Skriv ionernes navn i den midterste kolonne og ionens formel i den sidste.</p>
+<p><a href="../figurer/opg-2-2-hverdag.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../figurer/opg-2-2-hverdag.svg" class="img-fluid" alt="En sportsdrik i en plastflaske, et glas med en blodprøve, en æske bordsalt og en sæk gødning med nogle korn foran"></a></p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -2444,6 +2448,7 @@ window.MathJax = {
 Velegnet til fødevareforløb
 </div>
 <p>Et kosttilskud indeholder blandt andet disse ioner. Skriv navnet på hver ion.</p>
+<p><a href="../figurer/opg-2-2-kosttilskud.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="../figurer/opg-2-2-kosttilskud.svg" class="img-fluid" alt="En hvid plastflaske til kosttilskud med låget ved siden af og fem tabletter foran"></a></p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -2566,6 +2571,7 @@ Velegnet til fødevareforløb
 Velegnet til fødevareforløb
 </div>
 <p>Skemaet viser varedeklarationen på en flaske kildevand med ionernes kemiske navne. Skriv ionens formel. Den første række er vist som eksempel.</p>
+<p><a href="../figurer/opg-2-2-kildevand.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="../figurer/opg-2-2-kildevand.svg" class="img-fluid" alt="En flaske kildevand med blå kapsel og en hvid etiket"></a></p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -6355,6 +6361,38 @@ mark.kb-mark.kb-blink { animation: kb-blink 1.6s ease-out; }
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

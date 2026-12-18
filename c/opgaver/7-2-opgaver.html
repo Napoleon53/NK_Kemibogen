@@ -49,6 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-945e484884b6debf7fc4a85e92e84a1e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -2160,6 +2163,7 @@ window.Quarto = {
 <section id="7.2.4" class="level2">
 <h2 class="anchored" data-anchor-id="7.2.4">Opgave 7.2.4: Hvad er der i glasset?</h2>
 <p>På bordet står to glas. Det ene indeholder 0,1 M saltsyre, og det andet indeholder 0,1 M eddikesyre.</p>
+<p><a href="../figurer/opg-7-2-to-glas.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../figurer/opg-7-2-to-glas.svg" class="img-fluid" alt="To ens bægerglas med en klar væske, 0,1 M saltsyre og 0,1 M eddikesyre. Fra hvert glas går en lup til et vindue med et spørgsmålstegn."></a></p>
 <ol type="a">
 <li>Hvilke partikler er der i saltsyren ud over vandmolekyler?</li>
 <li>Hvilke partikler er der i eddikesyren ud over vandmolekyler? Hvilken er der flest af?</li>
@@ -2413,6 +2417,7 @@ m(\mathrm{NaHCO_3}) = n \cdot M = 0{,}25\ \mathrm{mol} \cdot 84{,}01\ \dfrac{\ma
 <section id="7.2.8" class="level2">
 <h2 class="anchored" data-anchor-id="7.2.8">Opgave 7.2.8: Geologens test</h2>
 <p>En geolog har altid en lille flaske fortyndet saltsyre med i felten. Hun drypper syre på en sten for at undersøge, om den er kalksten.</p>
+<p><a href="../figurer/opg-7-2-geolog.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="../figurer/opg-7-2-geolog.svg" class="img-fluid" alt="En lille brun flaske med fortyndet saltsyre og en sten. Over stenen hænger en pipette, og en dråbe syre er på vej ned mod stenen."></a></p>
 <ol type="a">
 <li>Hvad ser hun, hvis stenen er kalksten?</li>
 <li>Hvilken gas er det, der dannes?</li>
@@ -2478,6 +2483,7 @@ m(\mathrm{NaHCO_3}) = n \cdot M = 0{,}25\ \mathrm{mol} \cdot 84{,}01\ \dfrac{\ma
 <section id="7.2.mad.1" class="level2">
 <h2 class="anchored" data-anchor-id="7.2.mad.1">Opgave 7.2.mad.1: Kalk i elkedlen</h2>
 <p>I bunden af en elkedel sidder der et hvidt lag kalk. På nettet står der, at man kan fjerne det ved at koge kedlen igennem med eddike.</p>
+<p><a href="../figurer/opg-7-2-elkedel.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="../figurer/opg-7-2-elkedel.svg" class="img-fluid" alt="En elkedel tegnet, som om den er skåret op. I bunden sidder et hvidt lag kalk."></a></p>
 <ol type="a">
 <li>Hvad er den kemiske formel for kalk?</li>
 <li>Hvilken syre er der i eddike, og er den stærk eller svag?</li>
@@ -6888,6 +6894,38 @@ mark.kb-mark.kb-blink { animation: kb-blink 1.6s ease-out; }
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

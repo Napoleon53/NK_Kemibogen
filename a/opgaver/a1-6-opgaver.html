@@ -49,6 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-30d40c1ae1c966e6ef1c7db766a35394.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -972,6 +975,18 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../oevelser/a6-4-jern-i-jerntabletter.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Øvelse A6.4: Jern i jerntabletter</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../oevelser/a6-4a-hypochlorit-i-klorin.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Øvelse A6.4a: Hypochlorit i klorin</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../oevelser/a6-4b-hydrogenperoxid.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Øvelse A6.4b: Hydrogenperoxid</span></a>
   </div>
 </li>
       </ul>
@@ -2256,6 +2271,7 @@ K_\mathrm{s} = \frac{x \cdot x}{0{,}053\ \mathrm{M} - x} = 6{,}76 \cdot 10^{-5}\
 Eksamensstil
 </div>
 <p>Vandet i et svømmebad desinficeres med klor. I vandet findes kloret blandt andet som hypochlorsyrling, HClO, der dræber bakterier. Hypochlorsyrling er en svag syre, og den korresponderende base er hypochlorit, ClO<sup>−</sup>. I et laboratorium måles pH i en 0,050 M opløsning af hypochlorsyrling til 4,42 ved 25 °C.</p>
+<p><a href="../figurer/a1-opg-6-svoemmebad.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../figurer/a1-opg-6-svoemmebad.svg" class="img-fluid" alt="Kanten af et svømmebad med fliser og en stige ned i klart, turkis vand."></a></p>
 <ol type="a">
 <li>Opskriv reaktionsskemaet for hypochlorsyrlings reaktion med vand, og opskriv udtrykket for <em>K</em><sub>s</sub>.</li>
 <li>Bestem <em>K</em><sub>s</sub> og p<em>K</em><sub>s</sub> for hypochlorsyrling ud fra den målte pH.</li>
@@ -5192,6 +5208,38 @@ button.formelkopi.kopieret { background: #e4f4e7; border-color: #96cba0; color: 
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

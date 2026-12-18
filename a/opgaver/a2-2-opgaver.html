@@ -49,6 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-30d40c1ae1c966e6ef1c7db766a35394.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -972,6 +975,18 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../oevelser/a6-4-jern-i-jerntabletter.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Øvelse A6.4: Jern i jerntabletter</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../oevelser/a6-4a-hypochlorit-i-klorin.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Øvelse A6.4a: Hypochlorit i klorin</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../oevelser/a6-4b-hydrogenperoxid.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Øvelse A6.4b: Hydrogenperoxid</span></a>
   </div>
 </li>
       </ul>
@@ -2084,6 +2099,7 @@ Eksamensstil
 <div class="reaktion">
 <p>C<sub>3</sub>H<sub>8</sub>(g) + 5 O<sub>2</sub>(g) → 3 CO<sub>2</sub>(g) + 4 H<sub>2</sub>O(g)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Δ<em>H</em><sup>⊖</sup> = −2043,9 kJ/mol</p>
 </div>
+<p><a href="../figurer/a2-opg-2-propan.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../figurer/a2-opg-2-propan.svg" class="img-fluid" alt="En gasflaske med propan, en lille gasbrænder med blå flamme og tre majskolber."></a></p>
 <ol type="a">
 <li>Opskriv reaktionsskemaet for den fuldstændige forbrænding af flydende ethanol, CH<sub>3</sub>CH<sub>2</sub>OH(l), når vandet dannes som damp.</li>
 <li>Beregn Δ<em>H</em><sup>⊖</sup> for forbrændingen af ethanol ud fra tabelværdier, og kommentér resultatet.</li>
@@ -2248,6 +2264,7 @@ Eksamensstil
 </tr>
 </tbody>
 </table>
+<p><a href="../figurer/a2-opg-2-thermit.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="../figurer/a2-opg-2-thermit.svg" class="img-fluid" alt="To jernbaneskinner, der svejses sammen. Glødende, flydende jern løber fra en digel ned i en form om mellemrummet mellem skinnerne."></a></p>
 <ol type="a">
 <li>Beregn Δ<em>H</em><sup>⊖</sup> for reaktionen mellem aluminium og jern(III)oxid ud fra tabelværdier, og kommentér resultatet.</li>
 <li>Vis med Hess’ lov, at reaktion 1 og reaktion 2 giver den samme Δ<em>H</em><sup>⊖</sup> for reaktionen mellem aluminium og jern(III)oxid.</li>
@@ -4994,6 +5011,38 @@ button.formelkopi.kopieret { background: #e4f4e7; border-color: #96cba0; color: 
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

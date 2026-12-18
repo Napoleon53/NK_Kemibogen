@@ -49,6 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-945e484884b6debf7fc4a85e92e84a1e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -2505,6 +2508,7 @@ M(\text{gas}) = \frac{4{,}80\ \mathrm{g}}{0{,}150\ \mathrm{mol}} = 32{,}0\ \dfra
 <section id="5.3.8" class="level2">
 <h2 class="anchored" data-anchor-id="5.3.8">Opgave 5.3.8: Jern og guld</h2>
 <p>Ét mol jern vejer 55,85 g, og ét mol guld vejer 196,97 g.</p>
+<p><a href="../figurer/opg-5-3-jern-guld.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../figurer/opg-5-3-jern-guld.svg" class="img-fluid" alt="To ens vægte. På den venstre ligger en lille jernklods, og displayet viser 55,85 g. Det er 1 mol jern. På den højre ligger en guldklump, der er lidt større, og displayet viser 196,97 g. Det er 1 mol guld."></a></p>
 <ol type="a">
 <li>Hvilken af de to portioner indeholder flest atomer?</li>
 <li>Hvilket grundstof har den største atommasse, jern eller guld?</li>
@@ -7125,6 +7129,38 @@ mark.kb-mark.kb-blink { animation: kb-blink 1.6s ease-out; }
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

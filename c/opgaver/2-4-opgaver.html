@@ -49,6 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-945e484884b6debf7fc4a85e92e84a1e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -2071,6 +2074,7 @@ window.MathJax = {
 Velegnet til fødevareforløb
 </div>
 <p>Vand fra hanen indeholder calciumioner, Ca<sup>2+</sup>. Når vandet koges, dannes der carbonationer, CO<sub>3</sub><sup>2−</sup>, i vandet.</p>
+<p><a href="../figurer/opg-2-4-elkedel.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="../figurer/opg-2-4-elkedel.svg" class="img-fluid" alt="En elkedel tegnet, som om den er skåret op. I bunden sidder et hvidt lag"></a></p>
 <ol type="a">
 <li>Slå de to ioner op i fældningstabellen. Danner de et tungtopløseligt salt?</li>
 <li>Hvad er formlen for det hvide lag i bunden af elkedlen?</li>
@@ -2135,6 +2139,7 @@ Velegnet til fødevareforløb
 Velegnet til fødevareforløb
 </div>
 <p>Spinat indeholder oxalationer, C<sub>2</sub>O<sub>4</sub><sup>2−</sup>. Sammen med calciumioner, Ca<sup>2+</sup>, fra mælk danner de det tungtopløselige salt calciumoxalat.</p>
+<p><a href="../figurer/opg-2-4-spinat.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="../figurer/opg-2-4-spinat.svg" class="img-fluid" alt="En lille tallerken med friske spinatblade og bag den et glas mælk"></a></p>
 <ol type="a">
 <li>Hvad er formlen for calciumoxalat?</li>
 <li>Skriv ionskemaet.</li>
@@ -2642,6 +2647,7 @@ Velegnet til fødevareforløb
 Velegnet til klimaforløb
 </div>
 <p>Fosfat i spildevand får alger til at vokse i søer og fjorde. På rensningsanlægget tilsættes jern(III)chlorid, FeCl<sub>3</sub>, til vandet, som indeholder natriumphosphat, Na<sub>3</sub>PO<sub>4</sub>.</p>
+<p><a href="../figurer/opg-2-4-renseanlaeg.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="../figurer/opg-2-4-renseanlaeg.svg" class="img-fluid" alt="Et rundt bassin af beton på et renseanlæg, tegnet som om det er skåret op, med spildevand i. Fra et rør drypper en orange opløsning af jern(III)chlorid ned i vandet"></a></p>
 <ol type="a">
 <li><p>Færdiggør reaktionsskemaet med tilstandssymboler, og afstem det.</p>
 <p><span class="felt i-skema"></span> FeCl<sub>3</sub>(aq) + <span class="felt i-skema"></span> Na<sub>3</sub>PO<sub>4</sub>(aq) →</p></li>
@@ -6532,6 +6538,38 @@ mark.kb-mark.kb-blink { animation: kb-blink 1.6s ease-out; }
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 
