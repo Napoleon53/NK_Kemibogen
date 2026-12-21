@@ -30,6 +30,38 @@ h1,.spm,.res h2{text-wrap:balance;letter-spacing:-.02em;line-height:1.08;font-we
 .venstre{background:var(--farve);padding:clamp(1.4rem,4vw,4.5rem);display:flex;flex-direction:column;justify-content:center;gap:1.6em}
 .venstre h1{font-size:clamp(2.6rem,min(4.7vw,10vh),6.4rem)}
 .regler{list-style:none;margin:0;padding:0;display:grid;gap:.8em;max-width:34em}
+#mere{align-self:flex-start;font-weight:650}
+dialog{border:2px solid var(--blaek);border-radius:20px;padding:0;color:inherit;background:#fff;width:min(74rem,calc(100vw - 2rem));max-height:calc(100dvh - 2rem);font-size:clamp(16px,.55vw + 9.5px,20px)}
+dialog::backdrop{background:#1c1a3899}
+dialog>div{padding:clamp(1.1rem,2.2vw,2.2rem)}
+dialog header{display:flex;align-items:center;justify-content:space-between;gap:1em;margin-bottom:1em}
+dialog h2{font-size:1.55em;font-weight:750;letter-spacing:-.015em;line-height:1.15;text-wrap:balance}
+#regeltekst{columns:2 24em;column-gap:3em}
+#regeltekst.lang{columns:3 20em;column-gap:2.6em;font-size:.97em}
+dialog:has(.lang){width:min(92rem,calc(100vw - 2rem))}
+#regeltekst section{break-inside:avoid;padding-bottom:1em}
+#regeltekst h3{font-size:1.12em;font-weight:700;margin:0 0 .4em}
+#regeltekst ol,#regeltekst ul{margin:0;padding-left:1.4em;display:grid;gap:.4em}
+#regeltekst b,.skilt b,#ekstraliste b{font-weight:650}
+#ekstraboks{width:min(46rem,calc(100vw - 2rem))}
+#ekstraboks h3{font-size:1.12em;font-weight:700;margin:1.1em 0 .5em}
+#ekstraboks header+h3{margin-top:0}
+#pause{width:min(34rem,calc(100vw - 2rem));text-align:center;font-size:1.15em}
+#pause p{margin:.6em 0 1.2em}
+#pause .valg{justify-content:center}
+#ekstraliste{display:grid;gap:.6em}
+#ekstraliste button{display:flex;align-items:flex-start;justify-content:space-between;gap:1.2em;text-align:left;padding:.7em 1em;font-weight:400;border-color:color-mix(in srgb,var(--blaek) 30%,#fff)}
+#ekstraliste button b{display:block;font-size:1.08em}
+#ekstraliste .til{font-weight:650;border:2px solid var(--blaek);border-radius:99px;padding:.1em .8em;background:#fff}
+#ekstraliste button[aria-pressed=true]{background:var(--farve);border-color:var(--blaek);box-shadow:inset 0 0 0 2px var(--blaek)}
+.skilt{background:var(--blaek);color:#fff;border-radius:var(--r);padding:.45em 1.1em .55em;width:fit-content;max-width:46em;margin:0 auto .6em;font-size:clamp(.95rem,min(1.45vw,2.4vh),1.6rem);line-height:1.3;animation:op .45s .15s both}
+.skilt>b:first-child{display:block;font-size:1.25em}
+.ekstra .spm{font-size:clamp(1.8rem,min(5.4vw,8.6vh),6.6rem)}
+.ekstra .spm.lang{font-size:clamp(1.6rem,min(4.2vw,6.8vh),5.2rem)}
+.ekstra .naevn{font-size:clamp(1.1rem,min(2vw,3vh),2.3rem)}
+.ekstra .eks{min-height:3.9em;margin-top:.3em}
+.ekstra .status{min-height:clamp(2.4rem,7vh,5rem);margin-top:.1em}
+.ekstra .status.tal{font-size:clamp(2.4rem,7vh,5rem)}
 .hoejre{padding:clamp(1.2rem,2.4vw,3rem) clamp(1.4rem,3vw,3.6rem);display:flex;flex-direction:column;justify-content:center;gap:.8em;min-width:0;font-size:.88em}
 .hoejre button{min-height:44px}
 .gruppe>h2{font-size:1.1em;font-weight:650;margin-bottom:.55em}
@@ -43,8 +75,9 @@ h1,.spm,.res h2{text-wrap:balance;letter-spacing:-.02em;line-height:1.08;font-we
 .navne input::placeholder{color:#5d5a78}
 .valg{display:flex;flex-wrap:wrap;gap:.4em}
 .valg button[aria-pressed=true]{background:var(--blaek);color:#fff}
-.to{display:flex;flex-wrap:wrap;gap:.8em 3em}
 .note{font-size:.85em;margin-top:.5em}
+.nederst{display:flex;flex-wrap:wrap;align-items:center;gap:.8em}
+#ekstraknap{margin-left:auto;font-size:.88em;min-height:40px;padding:.4em .9em}
 #begynd{font-size:1.3em;padding:.7em 1.6em;align-self:flex-start}
 #begynd:disabled{opacity:1;background:#77748c;border-color:#77748c}
 
@@ -53,11 +86,9 @@ h1,.spm,.res h2{text-wrap:balance;letter-spacing:-.02em;line-height:1.08;font-we
 .skift>[aria-current]{background:var(--blaek);color:#fff}
 .skift a:hover{background:color-mix(in srgb,var(--farve) 30%,#fff)}
 .kat.raekker{display:flex;flex-direction:column;gap:.45em}
-.raekke{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) 5em;gap:.45em}
+.raekke{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45em}
 .raekke button[data-id]{flex-direction:row;align-items:baseline;gap:.45em;padding:.6em .65em}
 .raekke button[data-id] span{font-size:.82em;min-width:0}
-.raekke .hele{grid-column:4;display:grid;place-items:center;text-align:center;padding:.3em;border-color:var(--blaek)}
-.raekke .hele[aria-pressed=true]{background:var(--blaek);color:#fff;box-shadow:none;font-weight:500}
 .gruppe>h2:has(.bedst){display:flex;flex-wrap:wrap;align-items:center;gap:.4em .8em}
 .bedst{background:var(--farve);border-radius:99px;padding:.25em .9em;font-size:.88em;font-weight:600}
 .advarsel{background:#fff0b8;border:2px solid #b98a00;border-radius:var(--r);padding:.5em .9em;margin-top:.5em;font-weight:500;max-width:44em}
@@ -88,6 +119,9 @@ sup{vertical-align:.5em}
 .eks b{font-size:1.3em;font-weight:650}
 .eks .brugt small{color:#b01c1a;font-weight:650}
 .eks .brugt b:not(:has(sub,sup)){text-decoration:line-through;text-decoration-thickness:3px}
+.eks:has(.straf) b{font-size:1.18em}
+.eks .straf{background:#ffe1dd;border-color:#b01c1a;animation:op .3s both}
+.status.straftekst{font-size:clamp(1.15rem,1.9vw,2.2rem);min-height:0;margin-top:.55em}
 @keyframes op{from{transform:translateY(12px);opacity:0}}
 .knapper{display:flex;flex-wrap:wrap;justify-content:center;gap:.6em;padding:.4em 1rem 1em}
 .knapper button{font-size:1.1em}
@@ -132,8 +166,8 @@ svg.streger path.ny{stroke-dasharray:50;animation:tegn .35s ease-out}
 .liste li+li{border-top:1px solid #1c1a3840}
 .liste b{flex:1;min-width:0;overflow-wrap:anywhere;font-weight:600}
 @media(max-width:800px){#start{grid-template-columns:1fr}.venstre{gap:1em}.midt{padding-inline:1rem}}
-@media(max-width:600px){.raekke{grid-template-columns:repeat(2,minmax(0,1fr)) 4.4em}.raekke .hele{grid-area:1/3}.raekke button[data-id]{flex-direction:column;gap:0}.top button{padding:.35em .6em;font-size:.88em}.top .hvor{width:100%}.boks{top:7em}}
-@media(max-height:880px) and (min-width:801px){.hoejre{font-size:min(.88em,17.5px);padding-block:1.2rem}.venstre{gap:1.2em}}
+@media(max-width:600px){.raekke{grid-template-columns:repeat(2,minmax(0,1fr))}.raekke button[data-id]{padding-inline:.6em}.top button{padding:.35em .6em;font-size:.88em}.top .hvor{width:100%}.boks{top:7em}}
+@media(max-height:880px) and (min-width:801px){.hoejre{font-size:min(.88em,17.5px);padding-block:1.2rem}.venstre{gap:1.1em;padding-block:1.6rem}.regler{gap:.6em;font-size:.93em}.venstre h1{font-size:clamp(2.6rem,min(4.3vw,8vh),6.4rem)}}
 @media(max-height:760px) and (min-width:801px){#start{font-size:16px}.venstre{gap:1em}.regler{gap:.6em}.hoejre{gap:.7em}.hoejre button,.hoejre .navne input{min-height:40px;padding-block:.35em}}
 @media(max-height:700px){body{font-size:16px}.eks{min-height:3.8em;margin-top:.3em}.top{padding-block:.4em}.bord{padding-block:.4em .6em}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -144,32 +178,47 @@ svg.streger path.ny{stroke-dasharray:50;animation:tegn .35s ease-out}
   <section class="venstre">
     <h1>Sig ikke det samme</h1>
     <nav class="skift" id="skift" aria-label="Niveau" hidden></nav>
-    <ol class="regler" id="regler"></ol>
+    <ul class="regler" id="regler"></ul>
+    <button id="mere">Læs mere om reglerne</button>
   </section>
   <section class="hoejre">
     <div class="gruppe"><h2 id="kattitel"></h2><div class="kat" id="kat"></div></div>
-    <div class="gruppe"><h2>Hvem er med?<span class="bedst">Bedst med 6 til 12 deltagere</span></h2>
+    <div class="gruppe"><h2>Hvem er med?<span class="bedst" id="bedst"></span></h2>
       <form class="navne" id="navneform"><input id="navn" maxlength="24" autocomplete="off" placeholder="Skriv et navn" aria-label="Navn på spiller eller hold"><button id="tilfoej">Tilføj</button></form>
       <div class="navne" id="navne" style="margin-top:.5em"></div>
       <p class="note" id="navnenote"></p>
       <p class="advarsel" id="advarsel" role="status" hidden></p></div>
-    <div class="to">
-      <div class="gruppe"><h2>Antal spørgsmål</h2><div class="valg" id="antal"></div></div>
-      <div class="gruppe"><h2>Nedtælling</h2><div class="valg" id="tidstart"></div></div>
-    </div>
-    <button class="hoved" id="begynd">Start spillet</button>
+    <div class="nederst"><button class="hoved" id="begynd">Start spillet</button><button id="ekstraknap">Ekstra indstillinger</button></div>
   </section>
 </main>
+
+<dialog id="regelboks" aria-labelledby="regeltitel"><div>
+  <header><h2 id="regeltitel">Sådan spiller I Sig ikke det samme</h2><button class="hoved" id="regelluk">Luk</button></header>
+  <div id="regeltekst"></div>
+</div></dialog>
+
+<dialog id="ekstraboks" aria-labelledby="ekstratitel"><div>
+  <header><h2 id="ekstratitel">Ekstra indstillinger</h2><button class="hoved" id="ekstraluk">Luk</button></header>
+  <h3>Slut automatisk</h3><div class="valg" id="slutvalg"></div>
+  <p class="note">Vælger I Aldrig, spørger spillet efter 20 spørgsmål, om I vil slutte eller spille videre.</p>
+  <h3>Flere regler</h3><div id="ekstraliste"></div>
+</div></dialog>
+
+<dialog id="pause" aria-labelledby="pausetitel"><div>
+  <h2 id="pausetitel"></h2><p id="pausetekst"></p>
+  <div class="valg"><button class="hoved" id="pausevidere">Spil videre</button><button id="pauseslut">Afslut spillet</button></div>
+</div></dialog>
 
 <main id="spil" hidden>
   <div id="fyld"></div>
   <div class="top"><span class="hvor" id="hvor"></span>
-    <button id="tidknap" aria-expanded="false"></button><button id="lydknap"></button><button id="fuld">Fuld skærm</button><button id="afslut">Afslut</button></div>
+    <button id="regelknap">Regler</button><button id="strafknap" aria-expanded="false"></button><button id="tidknap" aria-expanded="false"></button><button id="lydknap"></button><button id="fuld">Fuld skærm</button><button id="afslut">Afslut</button></div>
   <div class="boks" id="tidboks" hidden><h2>Nedtælling</h2><div class="valg" id="tidspil"></div></div>
+  <div class="boks" id="strafboks" hidden><h2>Antal straf-ord</h2><div class="valg" id="strafspil"></div></div>
   <div class="boks" id="slutboks" hidden><h2>Vil I slutte spillet nu?</h2><div class="valg"><button class="hoved" id="slutja">Ja, slut nu</button><button id="slutnej">Nej, spil videre</button></div></div>
-  <div class="midt"><div id="kort"><p class="naevn">Nævn</p><h1 class="spm" id="spm"></h1></div>
+  <div class="midt"><div id="kort"><p class="skilt" id="skilt" hidden></p><p class="naevn">Nævn</p><h1 class="spm" id="spm"></h1></div>
     <p class="status" id="status" role="status"></p><div class="eks" id="eks"></div></div>
-  <div class="knapper"><button id="forrige">Forrige</button><button id="visEks"></button><button id="tidgo"></button><button class="hoved" id="videre"></button><button id="spring">Spring over</button></div>
+  <div class="knapper"><button id="forrige">Forrige</button><button id="visEks"></button><button id="bogstavknap" hidden></button><button id="tidgo"></button><button class="hoved" id="videre"></button><button id="spring">Spring over</button></div>
   <div class="bord" id="bord"><p id="bordtekst"></p><div class="spillere" id="spillere"></div></div>
 </main>
 
@@ -180,24 +229,26 @@ svg.streger path.ny{stroke-dasharray:50;animation:tegn .35s ease-out}
 </main>
 
 <script>
-const KAT=[{"id": "b1", "navn": "Kapitel B1", "under": "Reaktions­hastighed", "farve": "#6CC9B8", "r": 0, "spm": [["noget, der får en reaktion til at gå hurtigere", "varme", "en katalysator", "en højere koncentration", "finere pulver"], ["en reaktion, der går hurtigt", "en eksplosion", "et tændstikhoved tænder", "syre og base blandes", "natrium i vand"], ["en reaktion, der går langsomt", "jern ruster", "mad rådner", "vin bliver til eddike", "et kobbertag bliver grønt"], ["noget, der afgiver varme", "et bål", "et stearinlys", "kroppen", "en håndvarmer"], ["noget, der kan eksplodere", "fyrværkeri", "en gasflaske", "benzindampe", "melstøv"], ["noget, man gør, for at maden bliver hurtigere færdig", "skruer op for varmen", "skærer i mindre stykker", "lægger låg på", "bruger en trykkoger"], ["noget, man maler eller knuser, før man bruger det", "kaffebønner", "peber", "korn", "en tablet"], ["en madvare, der hurtigt bliver dårlig", "mælk", "fisk", "jordbær", "hakket kød"], ["noget, der indeholder enzymer", "spyt", "mavesaft", "vaskepulver", "ananas"], ["noget, man kan måle, mens en reaktion er i gang", "temperatur", "tid", "masse", "pH"], ["en fejl, man kan lave, når man tager tid på et forsøg", "starte uret for sent", "glemme at stoppe uret", "glemme at røre rundt", "kigge væk"], ["et fagord fra kapitel B1", "katalysator", "enzym", "aktiveringsenergi", "optimum"]]}, {"id": "b2", "navn": "Kapitel B2", "under": "Kemisk ligevægt", "farve": "#93DBAE", "r": 0, "spm": [["noget, der ikke kan laves tilbage igen", "et kogt æg", "brændt træ", "en bagt kage", "et knust glas"], ["noget, man kan gøre for at forskyde en ligevægt", "tilsætte et stof", "varme op", "køle ned", "fortynde"], ["et salt", "natriumchlorid", "calciumcarbonat", "sølv(I)chlorid", "kaliumnitrat"], ["noget, der er lettere at opløse i varmt vand end i koldt", "sukker", "instantkaffe", "kaliumnitrat", "husblas"], ["noget, der lægger sig på bunden", "kaffegrums", "sand", "et bundfald", "bærme i vin"], ["en farvet væske", "saft", "rødvin", "bromvand", "en opløsning af kobber(II)sulfat"], ["en fejl, man kan lave i en ligevægtsberegning", "vende brøken om", "glemme en eksponent", "taste forkert", "tage et fast stof med i brøken"], ["noget, kemilæreren altid siger", "husk brillerne", "husk enheden", "er skemaet afstemt?", "ingen mad i laboratoriet"], ["et fagord fra kapitel B2", "ligevægtskonstant", "reaktionsbrøk", "indgreb", "mættet opløsning"]]}, {"id": "b3", "navn": "Kapitel B3", "under": "Bindinger og isomeri", "farve": "#A9DFC9", "r": 0, "spm": [["et organisk stof, man kan have derhjemme", "sukker", "sprit", "eddikesyre", "acetone"], ["en stofklasse", "alkoholer", "alkaner", "carboxylsyrer", "estere"], ["et carbonhydrid", "methan", "butan", "ethen", "2-methylpropan"], ["en alkohol", "ethanol", "methanol", "propan-2-ol", "glycerol"], ["et stof, der kan danne hydrogenbindinger", "vand", "ethanol", "ammoniak", "eddikesyre"], ["et stof, der kun har londonbindinger", "methan", "hexan", "dioxygen", "carbondioxid"], ["noget, der er hydrofobt", "madolie", "stearin", "benzin", "en regnjakke"], ["noget, der er hydrofilt", "sukker", "sprit", "bomuld", "papir"], ["et stof med lavere kogepunkt end vand", "ethanol", "methan", "acetone", "dinitrogen"], ["et stof med højere kogepunkt end vand", "glycerol", "natriumchlorid", "jern", "madolie"], ["noget, der fordamper hurtigt", "sprit", "neglelakfjerner", "benzin", "parfume"], ["noget, der findes i en højre- og en venstreudgave", "hænder", "sko", "handsker", "en saks"], ["noget, der ser ens ud i et spejl", "en bold", "et glas", "bogstavet A", "en gaffel"], ["en fejl, man kan lave, når man tegner et molekyle", "sætte fem bindinger på carbon", "glemme et hydrogenatom", "glemme en dobbeltbinding", "tegne kæden for kort"], ["et fagord fra kapitel B3", "hydrogenbinding", "dipol", "cis-form", "strukturisomerer"]]}, {"id": "b4", "navn": "Kapitel B4", "under": "Funktionelle grupper", "farve": "#6CC9B8", "r": 1, "spm": [["noget med en god duft", "jordbær", "vanilje", "appelsinskal", "parfume"], ["noget, der stinker", "rådden fisk", "sure sokker", "harsk smør", "gylle"], ["en ting, der er lavet af plastik", "pose", "sodavandsflaske", "legoklods", "nylonstrømper"], ["noget, man laver med gær", "brød", "øl", "pizza", "vin"], ["noget, man kan bruge ethanol til", "at spritte hænder af", "at pudse vinduer", "brændstof", "at opløse duftstoffer i parfume"], ["en carboxylsyre", "eddikesyre", "myresyre", "citronsyre", "butansyre"], ["et stof med to carbonatomer", "ethanol", "ethan", "eddikesyre", "ethen"], ["et stof med C=O i", "acetone", "eddikesyre", "carbondioxid", "ethanal"], ["en reaktionstype", "addition", "substitution", "elimination", "kondensation"], ["et stykke glasudstyr", "bægerglas", "reagensglas", "konisk kolbe", "tragt"], ["noget, der kan gå galt, når man fremstiller et stof", "man spilder produktet", "det bliver for varmt", "man glemmer katalysatoren", "man glemmer pimpsten"], ["en fejl, man kan lave, når man navngiver et stof", "tælle kæden forkert", "glemme tallet", "nummerere fra den forkerte ende", "glemme en sidegruppe"], ["et fagord fra kapitel B4", "ester", "aldehyd", "hydrolyse", "polymer"]]}, {"id": "b5", "navn": "Kapitel B5", "under": "Spektroskopi", "farve": "#93DBAE", "r": 1, "spm": [["en farve", "rød", "grøn", "blågrøn", "magenta"], ["noget i naturen med en stærk farve", "en valmue", "en papegøje", "en rapsmark", "en mariehøne"], ["en frugt eller grøntsag med en tydelig farve", "tomat", "gulerod", "blåbær", "rødbede"], ["noget, der er tilsat farvestof", "vingummi", "sodavand", "glasur", "cowboybukser"], ["noget, der laver pletter på tøjet", "rødvin", "ketchup", "karry", "græs"], ["noget, man kan se igennem", "et vindue", "vand", "plastfolie", "en kuvette"], ["noget, der er helt sort", "kul", "asfalt", "sod", "en sort kat"], ["noget, der udsender lys", "solen", "en lampe", "et stearinlys", "en sankthansorm"], ["en slags stråling", "synligt lys", "røntgenstråling", "UV-lys", "mikrobølger"], ["noget, man kan måle koncentrationen af", "alkohol i blodet", "salt i havvand", "nitrat i drikkevand", "koffein i cola"], ["en fejl, man kan lave med et spektrofotometer", "sætte fedtfingre på kuvetten", "glemme blindprøven", "vende kuvetten forkert", "vælge en forkert bølgelængde"], ["et fagord fra kapitel B5", "bølgelængde", "absorbans", "kuvette", "standardkurve"]]}, {"id": "b6", "navn": "Kapitel B6", "under": "Syrer og baser", "farve": "#A9DFC9", "r": 1, "spm": [["en syre", "saltsyre", "eddikesyre", "citronsyre", "phosphorsyre"], ["en base", "hydroxid", "ammoniak", "carbonat", "ethanoat"], ["en ion", "H~3~O^+^", "OH^−^", "Cl^−^", "NH~4~^+^"], ["noget med en pH under 7", "cola", "kaffe", "citronsaft", "regnvand"], ["noget, der er basisk", "sæbevand", "afløbsrens", "klorin", "natron i vand"], ["en væske i kroppen", "blod", "spyt", "mavesaft", "tårer"], ["noget, der kan ødelægges af syre", "tænder", "marmor", "tøj", "jern"], ["noget, der kan skifte farve", "rødkålssaft", "phenolphthalein", "blade om efteråret", "en kamæleon"], ["noget, man kan titrere", "eddike", "citronsaft", "appelsinjuice", "saltsyre"], ["noget, der dæmper et stød", "en airbag", "en cykelhjelm", "en kofanger", "en madras"], ["en god regel, når man arbejder med syre", "tag briller på", "hæld syren i vandet", "skyl straks med vand", "luk flasken igen"], ["en fejl, man kan lave i en titrering", "hælde for meget i", "aflæse buretten forkert", "glemme indikatoren", "have en luftboble i buretten"], ["et fagord fra kapitel B6", "puffersystem", "amfolyt", "titrerkurve", "omdannelsesgrad"]]}, {"id": "b7", "navn": "Kapitel B7", "under": "Fødevarer", "farve": "#6CC9B8", "r": 2, "spm": [["en fødevare med meget protein", "kød", "æg", "bønner", "skyr"], ["en fødevare med stivelse i", "kartofler", "ris", "brød", "bananer"], ["en fødevare med meget fedt i", "smør", "nødder", "avocado", "chips"], ["noget, der smager sødt", "honning", "slik", "vindruer", "sodavand"], ["et sukkerstof", "glucose", "fructose", "lactose", "saccharose"], ["en planteolie", "olivenolie", "rapsolie", "solsikkeolie", "kokosolie"], ["et mælkeprodukt", "ost", "yoghurt", "smør", "skyr"], ["noget, der indeholder cellulose", "træ", "papir", "bomuld", "salat"], ["noget på kroppen, der er bygget af protein", "hår", "negle", "muskler", "hud"], ["noget, man kan lave af æg", "spejlæg", "omelet", "marengs", "mayonnaise"], ["noget, der bliver brunt, når man varmer det op", "brød", "løg", "kød", "sukker"], ["noget, man bruger sæbe til", "at vaske hænder", "at vaske op", "at lave sæbebobler", "at vaske hår"], ["noget, nogle mennesker ikke kan tåle at spise", "nødder", "lactose", "gluten", "rejer"], ["et godt råd om mad", "spis flere grøntsager", "drik vand", "spis mindre kød", "spis fisk"], ["noget, der kan gå galt, når man laver mad", "maden brænder på", "der kommer for meget salt i", "kagen falder sammen", "man skærer sig"], ["et fagord fra kapitel B7", "aminosyre", "peptidbinding", "denaturering", "stivelse"]]}, {"id": "b8", "navn": "Kapitel B8", "under": "Medicin", "farve": "#93DBAE", "r": 2, "spm": [["et lægemiddel", "Panodil", "Ipren", "penicillin", "hostesaft"], ["en grund til at tage en smertestillende pille", "hovedpine", "tandpine", "feber", "ondt i ryggen"], ["en sygdom", "influenza", "diabetes", "astma", "migræne"], ["en bivirkning", "kvalme", "træthed", "svimmelhed", "udslæt"], ["en måde at få medicin på", "en pille", "en indsprøjtning", "en creme", "en næsespray"], ["noget, man kan købe på et apotek", "plaster", "solcreme", "vitaminpiller", "næsedråber"], ["noget, der står på en indlægsseddel", "dosis", "bivirkninger", "hvordan medicinen opbevares", "hvor meget man højst må tage"], ["et stof, der påvirker hjernen", "koffein", "alkohol", "nikotin", "morfin"], ["et signalstof eller hormon", "adrenalin", "insulin", "dopamin", "testosteron"], ["to ting, der passer sammen som en nøgle i en lås", "et stik og en stikkontakt", "to puslespilsbrikker", "en skrue og en møtrik", "et enzym og dets substrat"], ["en blanding, man kan skille ad igen", "sand og vand", "saltvand", "olie og vand", "farverne i sort tusch"], ["noget, man kan filtrere", "kaffe", "te", "mudret vand", "en opløsning med bundfald"], ["en fejl, man kan lave i en TLC", "sætte for store pletter", "stille startlinjen under væsken", "glemme at markere væskefronten", "tegne med kuglepen"], ["en undskyldning for at blive hjemme fra skole", "ondt i maven", "man har sovet dårligt", "bussen kom ikke", "hunden er syg"], ["et fagord fra kapitel B8", "receptor", "agonist", "omkrystallisering", "væskefront"]]}];
-const UDG={"vaelg": "et eller flere kapitler", "mangler": "et kapitel", "formange": "Spillet er bedst med højst 12, så spil i hold, og skriv holdenes navne.", "raekker": true, "antal": [5, 10, 15, 20, 0], "klar": "Vis jeres svar", "bord": "Samme svar giver én streg. En faglig fejl giver to streger, så tryk to gange på navnet.", "regler": ["Læs spørgsmålet højt. Alle, eller hvert hold, skriver ét svar på papir. Trækker det ud, så start tiden.", "Vis svarene samtidig. Har to eller flere det samme svar, får de en streg hver. Navnet og formlen på et stof er samme svar.", "En faglig fejl giver to streger. Er nogen i tvivl om et svar, skal det forklares.", "Et eksempel, der er vist på skærmen, må ikke bruges.", "Færrest streger vinder."], "noegle": "sig-ikke-b", "titel": "Sig ikke det samme: Kemi B", "bog": "b"};
+const KAT=[{"id": "b1", "navn": "Kapitel B1", "under": "Reaktions­hastighed", "farve": "#6CC9B8", "r": 0, "spm": [["noget, der får en reaktion til at gå hurtigere", "varme", "katalysator", "omrøring", "højere koncentration", "enzym", "finere pulver"], ["en reaktion, der går hurtigt", "eksplosion", "forbrænding", "fyrværkeri", "natrium i vand", "syre med base", "airbag"], ["en reaktion, der går langsomt", "rust", "forrådnelse", "gæring", "kompostering", "fordøjelse", "ir på et kobbertag"], ["noget, der afgiver varme", "bål", "stearinlys", "solen", "radiator", "kroppen", "håndvarmer"], ["noget, der kan eksplodere", "bombe", "fyrværkeri", "gasflaske", "benzin", "batteri", "melstøv"], ["noget, man gør, for at maden bliver hurtigere færdig", "skrue op for varmen", "skære i mindre stykker", "lægge låg på", "bruge mikroovn", "forvarme ovnen", "bruge trykkoger"], ["noget, man maler eller knuser, før man bruger det", "kaffebønner", "peber", "korn", "hvidløg", "nødder", "tablet"], ["en madvare, der hurtigt bliver dårlig", "mælk", "fisk", "kylling", "jordbær", "salat", "hakket kød"], ["noget, der indeholder enzymer", "spyt", "mavesaft", "vaskepulver", "kiwi", "gær", "ananas"], ["noget, man kan måle, mens en reaktion er i gang", "temperatur", "tid", "masse", "volumen", "pH", "absorbans"], ["en fejl, man kan lave, når man tager tid på et forsøg", "starte uret for sent", "glemme at stoppe uret", "kigge væk", "aflæse uret forkert", "glemme at skrive tiden ned", "glemme at røre rundt"], ["et fagord fra kapitel B1", "katalysator", "enzym", "reaktionshastighed", "aktiveringsenergi", "inhibitor", "optimum"]]}, {"id": "b2", "navn": "Kapitel B2", "under": "Kemisk ligevægt", "farve": "#93DBAE", "r": 0, "spm": [["noget, der ikke kan laves tilbage igen", "kogt æg", "knust glas", "brændt træ", "bagt kage", "klippet hår", "popcorn"], ["noget, man kan gøre for at forskyde en ligevægt", "varme op", "tilsætte et stof", "køle ned", "fjerne et stof", "ændre trykket", "fortynde"], ["et salt", "natriumchlorid", "calciumcarbonat", "kaliumnitrat", "kobber(II)sulfat", "natriumhydroxid", "sølv(I)chlorid"], ["noget, der er lettere at opløse i varmt vand end i koldt", "sukker", "pulverkaffe", "kakaopulver", "honning", "kaliumnitrat", "husblas"], ["noget, der lægger sig på bunden", "sand", "sten", "kaffegrums", "bundfald", "mudder", "bærme"], ["en farvet væske", "saft", "rødvin", "cola", "blod", "blæk", "bromvand"], ["en fejl, man kan lave i en ligevægtsberegning", "vende brøken om", "glemme en eksponent", "taste forkert", "glemme at afstemme", "bruge startkoncentrationen", "tage et fast stof med i brøken"], ["noget, kemilæreren altid siger", "husk brillerne", "husk enheden", "ingen mad i laboratoriet", "ryd op efter jer", "sluk for gassen", "er skemaet afstemt?"], ["et fagord fra kapitel B2", "ligevægt", "ligevægtskonstant", "indgreb", "reaktionsbrøk", "mættet opløsning", "opløselighedsprodukt"]]}, {"id": "b3", "navn": "Kapitel B3", "under": "Bindinger og isomeri", "farve": "#A9DFC9", "r": 0, "spm": [["et organisk stof, man kan have derhjemme", "sukker", "sprit", "eddikesyre", "olivenolie", "citronsyre", "acetone"], ["en stofklasse", "alkoholer", "alkaner", "carboxylsyrer", "alkener", "estere", "aminer"], ["et carbonhydrid", "methan", "ethan", "propan", "butan", "ethen", "2-methylpropan"], ["en alkohol", "ethanol", "methanol", "propan-1-ol", "butan-1-ol", "propan-2-ol", "glycerol"], ["et stof, der kan danne hydrogenbindinger", "vand", "ethanol", "methanol", "ammoniak", "eddikesyre", "glucose"], ["et stof, der kun har londonbindinger", "methan", "propan", "butan", "dioxygen", "hexan", "carbondioxid"], ["noget, der er hydrofobt", "madolie", "stearin", "benzin", "smør", "regnjakke", "teflonpande"], ["noget, der er hydrofilt", "sukker", "sprit", "papir", "bomuld", "eddikesyre", "køkkenrulle"], ["et stof med lavere kogepunkt end vand", "ethanol", "methan", "dioxygen", "butan", "acetone", "dinitrogen"], ["et stof med højere kogepunkt end vand", "natriumchlorid", "jern", "guld", "madolie", "glycerol", "kviksølv"], ["noget, der fordamper hurtigt", "sprit", "benzin", "acetone", "parfume", "håndsprit", "neglelakfjerner"], ["noget, der findes i en højre- og en venstreudgave", "hænder", "sko", "handsker", "fødder", "ører", "saks"], ["noget, der ser ens ud i et spejl", "bold", "glas", "tallerken", "bogstavet A", "gaffel", "tallet 8"], ["en fejl, man kan lave, når man tegner et molekyle", "tegne fem bindinger på carbon", "glemme et hydrogenatom", "glemme en dobbeltbinding", "tegne kæden for kort", "skrive et forkert atomsymbol", "vende OH-gruppen forkert"], ["et fagord fra kapitel B3", "isomerer", "hydrogenbinding", "hydrofil", "hydrofob", "londonbinding", "cis-form"]]}, {"id": "b4", "navn": "Kapitel B4", "under": "Funktionelle grupper", "farve": "#6CC9B8", "r": 1, "spm": [["noget med en god duft", "parfume", "blomster", "vanilje", "kaffe", "jordbær", "appelsinskal"], ["noget, der stinker", "skrald", "sure sokker", "prut", "rådden fisk", "gylle", "harsk smør"], ["en ting, der er lavet af plastik", "pose", "flaske", "legoklods", "sugerør", "tandbørste", "nylonstrømpe"], ["noget, man laver med gær", "brød", "øl", "pizza", "vin", "boller", "kanelsnegle"], ["noget, man kan bruge ethanol til", "drikkevarer", "desinfektion", "brændstof", "rengøring", "opløsningsmiddel", "parfume"], ["en carboxylsyre", "eddikesyre", "myresyre", "citronsyre", "propansyre", "mælkesyre", "butansyre"], ["et stof med to carbonatomer", "ethanol", "ethan", "eddikesyre", "ethen", "ethanal", "oxalsyre"], ["et stof med C=O i", "acetone", "eddikesyre", "carbondioxid", "ethanal", "myresyre", "ethyl(ethanoat)"], ["en reaktionstype", "addition", "substitution", "elimination", "kondensation", "hydrolyse", "redoxreaktion"], ["et stykke glasudstyr", "bægerglas", "reagensglas", "konisk kolbe", "måleglas", "pipette", "skilletragt"], ["noget, der kan gå galt, når man fremstiller et stof", "spilde produktet", "tabe kolben", "for høj temperatur", "glemme katalysatoren", "veje forkert af", "glemme pimpsten"], ["en fejl, man kan lave, når man navngiver et stof", "tælle kæden forkert", "glemme et tal", "glemme en sidegruppe", "nummerere fra den forkerte ende", "bruge en forkert endelse", "glemme di eller tri"], ["et fagord fra kapitel B4", "alkohol", "ester", "aldehyd", "keton", "carboxylsyre", "kondensation"]]}, {"id": "b5", "navn": "Kapitel B5", "under": "Spektroskopi", "farve": "#93DBAE", "r": 1, "spm": [["en farve", "rød", "blå", "grøn", "gul", "orange", "magenta"], ["noget i naturen med en stærk farve", "solsikke", "valmue", "sommerfugl", "papegøje", "rapsmark", "mariehøne"], ["en frugt eller grøntsag med en tydelig farve", "tomat", "gulerod", "banan", "jordbær", "blåbær", "rødbede"], ["noget, der er tilsat farvestof", "slik", "sodavand", "is", "maling", "glasur", "cowboybukser"], ["noget, der laver pletter på tøjet", "rødvin", "ketchup", "kaffe", "blod", "græs", "karry"], ["noget, man kan se igennem", "vindue", "vand", "briller", "glas", "plastfolie", "kuvette"], ["noget, der er helt sort", "kul", "nat", "asfalt", "lakrids", "sod", "panter"], ["noget, der udsender lys", "solen", "lampe", "stearinlys", "mobil", "lyn", "sankthansorm"], ["en slags stråling", "UV-lys", "synligt lys", "røntgenstråling", "gammastråling", "mikrobølger", "radiobølger"], ["noget, man kan måle koncentrationen af", "alkohol", "salt", "sukker", "nitrat", "farvestof", "koffein"], ["en fejl, man kan lave med et spektrofotometer", "sætte fedtfingre på kuvetten", "vende kuvetten forkert", "glemme blindprøven", "vælge en forkert bølgelængde", "lade låget stå åbent", "fylde for lidt i kuvetten"], ["et fagord fra kapitel B5", "absorbans", "bølgelængde", "kuvette", "spektrofotometer", "standardkurve", "komplementærfarver"]]}, {"id": "b6", "navn": "Kapitel B6", "under": "Syrer og baser", "farve": "#A9DFC9", "r": 1, "spm": [["en syre", "saltsyre", "eddikesyre", "svovlsyre", "citronsyre", "salpetersyre", "phosphorsyre"], ["en base", "hydroxid", "ammoniak", "carbonat", "hydrogencarbonat", "ethanoat", "phosphat"], ["en ion", "H~3~O^+^", "OH^−^", "Na^+^", "Cl^−^", "NH~4~^+^", "SO~4~^2−^"], ["noget med en pH under 7", "citronsaft", "cola", "eddike", "saltsyre", "kaffe", "regnvand"], ["noget, der er basisk", "sæbevand", "afløbsrens", "klorin", "natron", "ammoniakvand", "havvand"], ["en væske i kroppen", "blod", "spyt", "sved", "urin", "tårer", "mavesaft"], ["noget, der kan ødelægges af syre", "tænder", "tøj", "hud", "marmor", "jern", "muslingeskal"], ["noget, der kan skifte farve", "rødkålssaft", "phenolphthalein", "blade", "kamæleon", "hår", "bromthymolblåt"], ["noget, man kan titrere", "eddike", "saltsyre", "citronsaft", "natriumhydroxid", "appelsinjuice", "vin"], ["noget, der dæmper et stød", "airbag", "cykelhjelm", "madras", "pude", "kofanger", "knæbeskytter"], ["en god regel, når man arbejder med syre", "tage briller på", "tage handsker på", "hælde syren i vandet", "skylle med vand", "bruge stinkskab", "lukke flasken igen"], ["en fejl, man kan lave i en titrering", "hælde for meget i", "aflæse buretten forkert", "glemme indikatoren", "glemme at skrive startværdien ned", "glemme at røre rundt", "have en luftboble i buretten"], ["et fagord fra kapitel B6", "syre", "pH", "base", "puffersystem", "amfolyt", "omdannelsesgrad"]]}, {"id": "b7", "navn": "Kapitel B7", "under": "Fødevarer", "farve": "#6CC9B8", "r": 2, "spm": [["en fødevare med meget protein", "kød", "æg", "fisk", "skyr", "bønner", "linser"], ["en fødevare med stivelse i", "kartofler", "ris", "brød", "pasta", "havregryn", "banan"], ["en fødevare med meget fedt i", "smør", "olie", "ost", "nødder", "chips", "avocado"], ["noget, der smager sødt", "slik", "sodavand", "honning", "kage", "is", "vindruer"], ["et sukkerstof", "glucose", "fructose", "saccharose", "lactose", "maltose", "galactose"], ["en planteolie", "olivenolie", "rapsolie", "solsikkeolie", "kokosolie", "palmeolie", "sesamolie"], ["et mælkeprodukt", "ost", "yoghurt", "smør", "skyr", "fløde", "kærnemælk"], ["noget, der indeholder cellulose", "træ", "papir", "bomuld", "pap", "salat", "hør"], ["noget på kroppen, der er bygget af protein", "hår", "negle", "muskler", "hud", "skæg", "øjenvipper"], ["noget, man kan lave af æg", "spejlæg", "røræg", "omelet", "pandekager", "kage", "marengs"], ["noget, der bliver brunt, når man varmer det op", "brød", "kød", "løg", "sukker", "kage", "skumfidus"], ["noget, man bruger sæbe til", "håndvask", "opvask", "tøjvask", "gulvvask", "sæbebobler", "barbering"], ["noget, nogle mennesker ikke kan tåle at spise", "nødder", "lactose", "gluten", "æg", "skaldyr", "jordbær"], ["et godt råd om mad", "spis flere grøntsager", "drik vand", "spis mindre kød", "spis mindre sukker", "spis fisk", "vælg fuldkorn"], ["noget, der kan gå galt, når man laver mad", "maden brænder på", "man skærer sig", "for meget salt", "gryden koger over", "kagen falder sammen", "sovsen skiller"], ["et fagord fra kapitel B7", "protein", "aminosyre", "glucose", "stivelse", "peptidbinding", "denaturering"]]}, {"id": "b8", "navn": "Kapitel B8", "under": "Medicin", "farve": "#93DBAE", "r": 2, "spm": [["et lægemiddel", "Panodil", "Ipren", "penicillin", "insulin", "morfin", "hostesaft"], ["en grund til at tage en smertestillende pille", "hovedpine", "feber", "tandpine", "rygsmerter", "menstruationssmerter", "knoglebrud"], ["en sygdom", "influenza", "kræft", "diabetes", "astma", "forkølelse", "migræne"], ["en bivirkning", "kvalme", "træthed", "hovedpine", "svimmelhed", "udslæt", "mundtørhed"], ["en måde at få medicin på", "pille", "indsprøjtning", "creme", "dråber", "plaster", "næsespray"], ["noget, man kan købe på et apotek", "piller", "plaster", "solcreme", "vitaminer", "næsespray", "linsevæske"], ["noget, der står på en indlægsseddel", "dosis", "bivirkninger", "advarsler", "indholdsstoffer", "opbevaring", "producent"], ["et stof, der påvirker hjernen", "alkohol", "nikotin", "koffein", "morfin", "dopamin", "melatonin"], ["et signalstof eller hormon", "adrenalin", "insulin", "dopamin", "testosteron", "serotonin", "melatonin"], ["to ting, der passer sammen som en nøgle i en lås", "stik og stikkontakt", "to puslespilsbrikker", "skrue og møtrik", "fod og sko", "prop og flaske", "enzym og substrat"], ["en blanding, man kan skille ad igen", "sand og vand", "saltvand", "olie og vand", "jern og sand", "blandet slik", "sort tusch"], ["noget, man kan filtrere", "kaffe", "te", "vand", "saft", "luft", "friturefedt"], ["en fejl, man kan lave i en TLC", "sætte for store pletter", "stille startlinjen under væsken", "glemme at markere væskefronten", "tage pladen op for sent", "røre ved pladen", "tegne med kuglepen"], ["en undskyldning for at blive hjemme fra skole", "ondt i maven", "feber", "hovedpine", "sovet over sig", "busstrejke", "syg hund"], ["et fagord fra kapitel B8", "receptor", "paracetamol", "ibuprofen", "agonist", "omkrystallisering", "væskefront"]]}];
+const UDG={"vaelg": "et eller flere kapitler", "mangler": "et kapitel", "formange": "Spillet er bedst med højst 12, så spil i hold, og skriv holdenes navne.", "raekker": true, "bedst": "Bedst med 6 til 12 deltagere", "klar": "Vis jeres svar", "bord": "Tryk på et navn for at give en streg. Samme svar giver én streg, og et forkert svar giver to.", "regler": ["Det gælder om at finde et rigtigt svar, som ingen af de andre finder på.", "Skærmen viser et spørgsmål, for eksempel \"Nævn et salt\". Alle skriver ét svar på papir uden at vise det til de andre.", "Når alle har skrevet, viser I jeres svar. Har to eller flere skrevet det samme, får de en streg hver. Et forkert svar giver to streger.", "Derefter viser skærmen et eller flere straf-⁠ord. Det er svar, som mange tænker på først. Er dit svar et af dem, får du en streg.", "Den, der har færrest streger til sidst, vinder."], "mere": [["Før I begynder", "ol", ["Vælg, hvilke kapitler spørgsmålene skal handle om.", "Skriv navnene på dem, der er med. Så kan I tælle streger på skærmen. Er I flere end 12, så del jer i hold, og skriv holdenes navne. Hvert hold finder på ét svar sammen.", "Find papir og noget at skrive med til alle.", "Tryk på *Start spillet*."]], ["Sådan spiller I", "ol", ["En af jer læser spørgsmålet på skærmen højt.", "Alle skriver ét svar og holder det skjult for de andre.", "Når alle har skrevet, viser I jeres svar på samme tid.", "Tryk på *Vis straf-⁠ord*.", "Skal nogen have en streg, så tryk på deres navn nederst på skærmen. Hvert tryk giver én streg.", "Tryk på *Næste spørgsmål*. Tryk på *Afslut*, når I ikke vil spille mere. Så viser skærmen, hvem der har vundet."]], ["Hvornår får man en streg?", "ul", ["Har to eller flere skrevet det samme, får de en streg hver. Natriumchlorid og NaCl er det samme svar, for det er det samme stof.", "Er dit svar et straf-⁠ord, får du en streg.", "Et forkert svar giver to streger.", "Har man ikke skrevet noget, får man en streg."]], ["Hvilke svar må man bruge?", "ul", ["Svaret skal være kort. Skriv helst ét ord, et navn eller en formel.", "Er I i tvivl, om et svar er rigtigt, skal den, der har skrevet det, forklare, hvorfor det passer.", "I kan slå ordet op i Kemibogen, på ordnet.dk eller på dansk Wikipedia. Spørg jeres lærer, hvis I ikke bliver enige."]], ["Hvad er straf-⁠ord?", "p", ["Straf-⁠ord er svar, som mange tænker på først. Spillet bruger flest straf-⁠ord, når I kun er få. Tryk på *Straf-⁠ord* øverst på skærmen, hvis I vil have flere eller færre, eller hvis I vil slå dem fra."]], ["Hvis nogen er lang tid om at svare", "p", ["Tryk på *Start tiden*. Skærmen tæller ned, og når tiden er gået, skal alle vise deres svar. I bestemmer selv, om I vil bruge nedtællingen. Tryk på *Tid* øverst på skærmen, hvis den skal være længere eller kortere, eller hvis den skal slås fra."]], ["Hvis spørgsmålet er svært", "p", ["Tryk på *Vis et eksempel*, så viser skærmen et rigtigt svar. Det svar må ingen af jer bruge. Vil I hellere have et andet spørgsmål, så tryk på *Spring over*."]]], "strafregel": "Derefter viser skærmen et eller flere straf-⁠ord. Det er svar, som mange tænker på først. Er dit svar et af dem, får du en streg.", "ramt": ["Har du skrevet et af disse svar, får du en streg", "Har du skrevet dette svar, får du en streg"], "ekstra": [{"id": "samme", "navn": "Sig det samme", "kort": "Find på det samme svar som de andre. Har du et andet svar end de fleste, får du en streg.", "om": "Cirka hvert fjerde spørgsmål er omvendt. Så skal alle prøve at finde på det samme svar. Man får en streg, hvis man har et andet svar end de fleste. Har alle hvert sit, får alle en streg."}, {"id": "bogstav", "navn": "Forbudt bogstav", "kort": "Svaret må ikke indeholde bogstavet {b}.", "om": "I får en ekstra knap i spillet. Tryk på den, når I vil gøre et spørgsmål sværere. Så viser skærmen et bogstav, for eksempel K, og man får en streg, hvis bogstavet er i ens svar."}], "noegle": "sig-ikke-b", "titel": "Sig ikke det samme: Kemi B", "bog": "b"};
 const $=id=>document.getElementById(id);
 const el=(tag,tekst,kl)=>{const e=document.createElement(tag);if(tekst!=null)e.textContent=tekst;if(kl)e.className=kl;return e};
 /* Formler skrives H~2~O og Na^+^ i spørgsmålsfilen og bliver til sænkede og hævede tegn her. */
 const formel=(e,t)=>{e.replaceChildren(...t.split(/(~[^~]+~|\^[^^]+\^)/).filter(Boolean).map(d=>/^~.+~$/.test(d)?el('sub',d.slice(1,-1)):/^\^.+\^$/.test(d)?el('sup',d.slice(1,-1)):document.createTextNode(d)));return e};
-/* Hver udgave husker sit eget valg og sine brugte spørgsmål. Kemi C og Kemi B deler navne, tid, lyd og antal. */
-const FAELLES=UDG.bog?['navne','tid','lyd','antal']:[],FN='sig-ikke-faelles';
+/* Hver udgave husker sit eget valg og sine brugte spørgsmål. Kemi C og Kemi B deler navne og indstillinger. */
+const FAELLES=UDG.bog?['navne','tid','lyd','slut','straf','strafved','ekstra']:[],FN='sig-ikke-faelles';
 const hent=n=>{try{return JSON.parse(localStorage.getItem(n)||'null')}catch(e){return null}};
-let g={valgt:KAT.filter(k=>UDG.raekker?!k.r:k===KAT[0]).map(k=>k.id),navne:[],antal:10,tid:10,lyd:true,brugt:[],v:3};
+let g={valgt:KAT.filter(k=>UDG.raekker?!k.r:k===KAT[0]).map(k=>k.id),navne:[],slut:0,tid:10,lyd:true,ekstra:[],brugt:[],v:3};
 {const gl=hent(UDG.noegle);if(gl){if(!gl.v)delete gl.tid;if(gl.v!==3)gl.brugt=[];Object.assign(g,gl,{v:3})}if(FAELLES.length)Object.assign(g,hent(FN))}
-g.valgt=g.valgt.filter(v=>KAT.some(k=>k.id===v));if(!UDG.antal.includes(g.antal))g.antal=10;
+g.valgt=g.valgt.filter(v=>KAT.some(k=>k.id===v));delete g.antal;g.ekstra=(g.ekstra||[]).filter(e=>UDG.ekstra.some(x=>x.id===e));
 /* Fagordssidernes flise åbner spillet med fx #1-2 eller #b1-b2, så de rigtige kapitler er valgt fra start. */
 {const h=decodeURIComponent(location.hash.slice(1)).split('-'),v=KAT.filter(k=>h.some(x=>x===k.id||'k'+x===k.id)).map(k=>k.id);
   if(v.length){g.valgt=v;try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}}
 const gem=()=>{try{const e={...g};if(FAELLES.length){localStorage.setItem(FN,JSON.stringify(Object.fromEntries(FAELLES.map(f=>[f,g[f]]))));FAELLES.forEach(f=>delete e[f])}localStorage.setItem(UDG.noegle,JSON.stringify(e))}catch(e){}};
 const TIDER=[0,10,15,20,30,45,60],tidTekst=t=>t?t+' s':'Fra';
 const BEDST=12,MAKS=20; /* bedst med højst 12 deltagere, og der er plads til 20 */
+/* *Start tiden* i reglerne er navnet på en knap og skrives med fed. */
+const fed=(e,t)=>{e.append(...t.split('*').map((d,i)=>i%2?el('b',d):d));return e};
 const og=l=>l.length<2?l.join(''):l.slice(0,-1).join(', ')+' og '+l[l.length-1];
 let runde=null,ur=null;
 
@@ -212,15 +263,12 @@ function tegnForside(){
     b.onclick=()=>{g.valgt=g.valgt.includes(k.id)?g.valgt.filter(v=>v!==k.id):[...g.valgt,k.id];gem();opdaterStart()};return b};
   $('kat').classList.toggle('raekker',UDG.raekker);
   $('kat').replaceChildren(...(UDG.raekker?[...new Set(KAT.map(k=>k.r))].map(r=>{
-    const mine=KAT.filter(k=>k.r===r),ids=mine.map(k=>k.id),d=el('div',null,'raekke'),h=el('button',mine.length===2?'Begge':'Alle tre','hele');
-    h.type='button';h.dataset.ids=ids.join(' ');h.setAttribute('aria-label','Kapitel '+og(mine.map(k=>k.navn.replace('Kapitel ',''))));
-    h.onclick=()=>{const alle=ids.every(i=>g.valgt.includes(i));g.valgt=[...g.valgt.filter(v=>!ids.includes(v)),...(alle?[]:ids)];gem();opdaterStart()};
-    d.append(...mine.map(boks),h);return d}):KAT.map(boks)));
-  valgRaekke($('antal'),UDG.antal,a=>a||'Uden slutning',()=>g.antal,a=>g.antal=a);
-  valgRaekke($('tidstart'),TIDER,tidTekst,()=>g.tid,t=>g.tid=t);
+    const d=el('div',null,'raekke');d.append(...KAT.filter(k=>k.r===r).map(boks));return d}):KAT.map(boks)));
   $('kattitel').textContent='Vælg '+UDG.vaelg;tegnSkift();
-  $('regler').replaceChildren(...UDG.regler.map(t=>el('li',t)));$('bordtekst').textContent=UDG.bord;
-  tegnNavne();opdaterStart();
+  $('regler').replaceChildren(...UDG.regler.map(t=>el('li',t)));
+  $('regeltekst').classList.toggle('lang',UDG.mere.length>5);$('regeltekst').replaceChildren(...UDG.mere.map(([titel,slags,punkter])=>{const s=el('section');s.append(el('h3',titel));const l=slags==='p'?s:s.appendChild(el(slags));l.append(...punkter.map(t=>fed(el(slags==='p'?'p':'li'),t)));return s}));
+  $('bordtekst').textContent=UDG.bord;$('bedst').textContent=UDG.bedst;
+  tegnNavne();tegnEkstra();opdaterStart();
 }
 /* Kemi C og Kemi B er to spil, og knapperne øverst fører frem og tilbage. */
 function tegnSkift(){
@@ -230,16 +278,27 @@ function tegnSkift(){
   $('skift').replaceChildren(...['c','b'].map(x=>{const her=x===UDG.bog,e=el(her?'span':'a','Kemi '+x.toUpperCase());
     if(her)e.setAttribute('aria-current','page');else e.href=sti.replace(...bytte);return e}));
 }
+function tegnEkstra(){
+  valgRaekke($('slutvalg'),[0,10,20],n=>n?'Efter '+n+' spørgsmål':'Aldrig',()=>g.slut,n=>g.slut=n);
+  $('ekstraliste').replaceChildren(...UDG.ekstra.map(e=>{const b=el('button'),til=el('span',null,'til'),tekster=el('span');b.type='button';tekster.append(el('b',e.navn),e.om);b.append(tekster,til);
+    const tegn=()=>{const v=g.ekstra.includes(e.id);b.setAttribute('aria-pressed',v);til.textContent=v?'Til':'Fra'};tegn();
+    b.onclick=()=>{g.ekstra=g.ekstra.includes(e.id)?g.ekstra.filter(x=>x!==e.id):[...g.ekstra,e.id];gem();tegn()};return b}));
+}
 function opdaterStart(){
   document.querySelectorAll('#kat [data-id]').forEach(b=>b.setAttribute('aria-pressed',g.valgt.includes(b.dataset.id)));
-  document.querySelectorAll('#kat [data-ids]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ids.split(' ').every(i=>g.valgt.includes(i))));
   $('begynd').disabled=!g.valgt.length;$('begynd').textContent=g.valgt.length?'Start spillet':'Vælg '+UDG.mangler+' først';
   const k=KAT.find(k=>g.valgt.includes(k.id))||KAT[0];document.documentElement.style.setProperty('--farve',k.farve);
 }
+/* Straf-ord: de svar, de fleste tænker på først. De vises efter svarene. Hvert spørgsmål har seks svar, og de, der ikke er
+   straf-ord, er eksempler. Fra start er der 5 straf-ord til 2, 3 til 4 og 1 til 6 eller flere. Antallet kan ændres øverst i
+   spillet, og valget gælder, så længe der er lige mange med. */
+const strafAntal=()=>{const n=g.navne.length;return g.straf!=null&&g.strafved===n?g.straf:n?Math.max(1,Math.min(5,7-n)):1};
+const tegnRegel=()=>{[...$('regler').children].forEach((l,i)=>l.hidden=UDG.regler[i]===UDG.strafregel&&!strafAntal())};
 function tegnNavne(){
+  tegnRegel();
   $('navne').classList.toggle('mange',g.navne.length>7);
   $('navne').replaceChildren(...g.navne.map((n,i)=>{const b=el('button',n+'  ×');b.setAttribute('aria-label','Fjern '+n);b.onclick=()=>{g.navne.splice(i,1);gem();tegnNavne()};return b}));
-  $('navnenote').textContent=g.navne.length?'Tryk på et navn for at fjerne det.':'Skriv navnene, hvis streger skal tælles på skærmen. I kan også spille uden.';
+  $('navnenote').textContent=g.navne.length?'Tryk på et navn for at fjerne det.':'Skriv navnene på dem, der er med, så kan I tælle streger på skærmen. I kan også spille uden navne.';
   const n=g.navne.length,fuldt=n>=MAKS;
   $('advarsel').hidden=n<=BEDST;
   $('advarsel').textContent=fuldt?'I er '+n+', og der kan ikke være flere med. '+UDG.formange:'I er '+n+'. '+UDG.formange;
@@ -269,34 +328,65 @@ function traek(){ /* et tilfældigt spørgsmål, som ikke er brugt før. Det sam
   g.brugt.push(spm[0]);gem();
   return {kat,spm,vist:[],fase:'klar'};
 }
+/* Sig det samme: et af spørgsmålene i hver gruppe på fire er omvendt, men aldrig det første i spillet. */
+const EKSTRA=id=>UDG.ekstra.find(e=>e.id===id);
+function erSamme(nr){
+  if(!g.ekstra.includes('samme'))return false;
+  const blok=Math.floor(nr/4);runde.plads[blok]??=blok?Math.floor(Math.random()*4):1+Math.floor(Math.random()*3);
+  return nr%4===runde.plads[blok];
+}
+const nySlide=(nr,samme=erSamme(nr))=>Object.assign(traek(),{samme});
+/* Forbudt bogstav: et bogstav fra mindst to af de seks svar, som ikke er i det sidste svar, så der altid er et svar tilbage. */
+function bogstaver(spm){
+  const o=spm.slice(1).map(tekst);if(o.filter(x=>x.includes(' ')).length>1)return [];
+  return [...'AEIORSTNLKMD'].filter(c=>!o[5].includes(c)&&o.filter(x=>x.includes(c)).length>1);
+}
+function bogstav(){const s=nu(),b=bogstaver(s.spm);luk();s.bogstav=s.bogstav?null:b[Math.floor(Math.random()*b.length)];s.meldt=false;slide(null)}
 function start(){
   tilfoejNavn();if(!g.valgt.length)return;
-  runde={kats:KAT.filter(k=>g.valgt.includes(k.id)),slides:[],nr:0,streger:g.navne.map(()=>0)};
-  runde.mine=new Set(runde.kats.flatMap(k=>k.spm.map(s=>s[0])));runde.antal=g.antal&&Math.min(g.antal,runde.mine.size);
-  runde.slides.push(traek());vis('spil');slide();tegnSpillere();
+  runde={kats:KAT.filter(k=>g.valgt.includes(k.id)),slides:[],nr:0,streger:g.navne.map(()=>0),plads:[]};
+  runde.mine=new Set(runde.kats.flatMap(k=>k.spm.map(s=>s[0])));
+  /* Uden automatisk slutning spørger spillet efter 20 spørgsmål, eller når alle er brugt. */
+  runde.antal=g.slut&&Math.min(g.slut,runde.mine.size);runde.spoerg=g.slut?0:Math.min(20,runde.mine.size);
+  runde.slides.push(nySlide(0));vis('spil');slide();tegnSpillere();
 }
-function vis(id){for(const s of['start','spil','slut'])$(s).hidden=s!==id;scrollTo(0,0);$('tidboks').hidden=$('slutboks').hidden=true}
+function vis(id){for(const s of['start','spil','slut'])$(s).hidden=s!==id;scrollTo(0,0);luk()}
 const nu=()=>runde.slides[runde.nr];
+/* Straf-ordene og eksemplerne til en slide. Et vist eksempel er aldrig et straf-ord, og et ord med det forbudte bogstav
+   er ingen af delene. strafvist: I har trykket på Vis straf-ord. */
+const tekst=o=>o.replace(/[~^]/g,'').toUpperCase();
+const passer=(s,o)=>!(s.bogstav&&tekst(o).includes(s.bogstav))&&!s.vist.some(v=>v.t===o);
+const strafListe=s=>s.samme?[]:s.spm.slice(1,1+strafAntal()).filter(o=>passer(s,o));
+const eksempler=s=>s.samme?[]:s.spm.slice(1+strafAntal()).reverse().filter(o=>passer(s,o));
+const strafMangler=()=>!nu().strafvist&&strafListe(nu()).length>0;
+function strafLyd(fra,til){if(g.lyd)for(let i=fra;i<til;i++)tone(300-i*22,.16,.16,(i-fra)*.45)}
+function visStraf(){const s=nu();luk();stopUr();s.fase='faerdig';s.strafvist=true;strafLyd(0,strafListe(s).length);opdater();$('eks').scrollIntoView({block:'nearest'})}
+function nytStraf(n){const s=nu(),foer=s.strafvist?strafListe(s).length:0;g.straf=n;g.strafved=g.navne.length;if(s.strafvist)strafLyd(foer,strafListe(s).length);luk();opdater()}
 const sidste=()=>runde.antal&&runde.nr>=runde.antal-1;
-function slide(tilbage){
-  stopUr();const s=nu();
+function slide(tilbage){ /* null: samme spørgsmål tegnes igen, og tiden fortsætter */
+  if(tilbage!==null)stopUr();const s=nu();
   document.documentElement.style.setProperty('--farve',s.kat.farve);
   formel($('spm'),s.spm[0]);$('spm').classList.toggle('lang',$('spm').textContent.length>42);
-  const k=$('kort');k.className='';void k.offsetWidth;k.className='ind'+(tilbage?' tilbage':'');
+  const e=s.samme?EKSTRA('samme'):s.bogstav?EKSTRA('bogstav'):null;$('skilt').hidden=!e;$('spil').classList.toggle('ekstra',!!e);$('skilt').replaceChildren();
+  if(e){$('skilt').append(el('b',e.navn));$('skilt').append(e.kort.replace('{b}',s.bogstav));if(!s.meldt){tone(440,.18,.2);tone(660,.3,.25,.15);s.meldt=true}}
+  $('bordtekst').textContent=s.samme?'Tryk på et navn for at give en streg':UDG.bord;
+  const k=$('kort');if(tilbage!==null){k.className='';void k.offsetWidth;k.className='ind'+(tilbage?' tilbage':'')}
   opdater();
 }
 function opdater(){
-  const s=nu();$('status').classList.toggle('tal',s.fase==='gaar');
+  const s=nu(),straf=s.strafvist?strafListe(s):[],kendt=s.strafset||0;$('strafknap').textContent='Straf-ord: '+(strafAntal()||'fra');$('status').classList.toggle('tal',s.fase==='gaar');$('status').classList.toggle('straftekst',!!straf.length);
   $('hvor').textContent=s.kat.navn+', spørgsmål '+(runde.nr+1)+(runde.antal?' af '+runde.antal:'');
   $('tidknap').textContent='Tid: '+tidTekst(g.tid).toLowerCase();$('lydknap').textContent=g.lyd?'Lyd: til':'Lyd: fra';
   $('forrige').disabled=!runde.nr;
   $('spring').hidden=s.fase==='faerdig';
-  const v=$('visEks');v.textContent=s.vist.length?'Vis et eksempel mere':'Vis et eksempel';v.disabled=s.vist.length>=s.spm.length-1;
+  const v=$('visEks'),flere=eksempler(s).length;v.hidden=s.samme;v.textContent=s.vist.length&&flere?'Vis et eksempel mere':'Vis et eksempel';v.disabled=!flere;
   $('eks').replaceChildren(...s.vist.map(x=>{const d=el('div',null,x.foer?'brugt':'');d.append(el('small',x.foer?'Må ikke bruges':'Eksempel'),formel(el('b'),x.t));if(x.set)d.style.animation='none';x.set=true;return d}));
+  $('eks').append(...straf.map((o,i)=>{const d=el('div',null,'straf');d.append(formel(el('b'),o));if(i<kendt)d.style.animation='none';else d.style.animationDelay=(i-kendt)*.45+'s';return d}));s.strafset=straf.length;
+  $('bogstavknap').hidden=!g.ekstra.includes('bogstav')||s.samme||s.fase==='faerdig'||!bogstaver(s.spm).length;$('bogstavknap').textContent=s.bogstav?'Fjern bogstavet':'Forbudt bogstav';
   $('tidgo').hidden=!g.tid||s.fase==='faerdig';$('tidgo').textContent=s.fase==='gaar'?'Stop tiden':'Start tiden';
-  $('videre').textContent=sidste()?'Se resultatet':'Næste spørgsmål';
+  $('videre').textContent=strafMangler()?'Vis straf-ord':sidste()?'Se resultatet':'Næste spørgsmål';
   if(s.fase==='klar'){$('fyld').style.transform='';$('status').textContent=''}
-  if(s.fase==='faerdig'){$('fyld').style.transform='scaleY(0)';$('status').textContent=UDG.klar}
+  if(s.fase==='faerdig'){$('fyld').style.transform='scaleY(0)';$('status').textContent=straf.length?UDG.ramt[straf.length>1?0:1]:UDG.klar}
 }
 function tidgo(){ /* starter eller stopper nedtællingen */
   const s=nu();luk();
@@ -304,15 +394,23 @@ function tidgo(){ /* starter eller stopper nedtællingen */
   stopUr();s.fase='faerdig';opdater();
 }
 function naeste(){
+  if(strafMangler())return visStraf();
   luk();afbryd();
   if(sidste())return slut();
-  runde.nr++;if(!runde.slides[runde.nr])runde.slides.push(traek());slide();
+  if(runde.spoerg&&!runde.slides[runde.nr+1]&&(runde.nr+1)%runde.spoerg===0&&runde.spurgt!==runde.nr)return holdPause();
+  runde.nr++;if(!runde.slides[runde.nr])runde.slides.push(nySlide(runde.nr));slide();
 }
 function videre(){g.tid&&nu().fase!=='faerdig'?tidgo():naeste()} /* mellemrum */
+function holdPause(){
+  const alle=runde.spoerg===runde.mine.size;
+  $('pausetitel').textContent='I har nu fået '+(runde.nr+1)+' spørgsmål';
+  $('pausetekst').textContent=alle?'Det var alle spørgsmålene. Spiller I videre, kommer de samme spørgsmål igen.':'Vil I slutte nu eller spille videre?';
+  aabn($('pause'));
+}
 function forrige(){if(!runde.nr)return;afbryd();runde.nr--;slide(true)}
 function afbryd(){stopUr();if(nu().fase==='gaar')nu().fase='klar'}
-function spring(){afbryd();luk();runde.slides[runde.nr]=traek();slide()}
-function eksempel(){const s=nu();if(s.vist.length<s.spm.length-1){s.vist.push({t:s.spm[s.vist.length+1],foer:s.fase!=='faerdig'&&!s.givet});opdater()}}
+function spring(){afbryd();luk();runde.slides[runde.nr]=nySlide(runde.nr,nu().samme);slide()}
+function eksempel(){const s=nu(),o=eksempler(s)[0];if(o){s.vist.push({t:o,foer:s.fase!=='faerdig'&&!s.givet});opdater()}}
 
 /* ---------- Tid og lyd ---------- */
 let lydkort=null;
@@ -365,10 +463,18 @@ function slut(){
 }
 
 /* ---------- Knapper og taster ---------- */
-function luk(){$('tidboks').hidden=$('slutboks').hidden=true;$('tidknap').setAttribute('aria-expanded',false)}
-$('begynd').onclick=start;$('igen').onclick=start;$('forside').onclick=()=>{vis('start');tegnForside()};
+function luk(){$('tidboks').hidden=$('strafboks').hidden=$('slutboks').hidden=true;$('tidknap').setAttribute('aria-expanded',false);$('strafknap').setAttribute('aria-expanded',false)}
+$('begynd').onclick=start;
+const aabn=d=>{d.showModal();d.scrollTop=0};
+$('mere').onclick=()=>aabn($('regelboks'));$('ekstraknap').onclick=()=>aabn($('ekstraboks'));
+$('regelknap').onclick=()=>{luk();afbryd();opdater();aabn($('regelboks'))};
+for(const[d,l]of[['regelboks','regelluk'],['ekstraboks','ekstraluk']]){$(l).onclick=()=>$(d).close();$(d).onclick=e=>{if(e.target===$(d))$(d).close()}}
+$('igen').onclick=start;$('forside').onclick=()=>{vis('start');tegnForside()};
 $('videre').onclick=naeste;$('tidgo').onclick=tidgo;$('forrige').onclick=forrige;$('spring').onclick=spring;$('visEks').onclick=eksempel;
 $('tidknap').onclick=()=>{const aaben=$('tidboks').hidden;luk();if(aaben){valgRaekke($('tidspil'),TIDER,tidTekst,()=>g.tid,nyTid);$('tidboks').hidden=false;$('tidknap').setAttribute('aria-expanded',true)}};
+$('bogstavknap').onclick=bogstav;
+$('pausevidere').onclick=()=>{$('pause').close();runde.spurgt=runde.nr;naeste()};$('pauseslut').onclick=()=>{$('pause').close();slut()};
+$('strafknap').onclick=()=>{const aaben=$('strafboks').hidden;luk();if(aaben){valgRaekke($('strafspil'),[0,1,2,3,4,5],n=>n||'Fra',strafAntal,nytStraf);$('strafboks').hidden=false;$('strafknap').setAttribute('aria-expanded',true)}};
 $('lydknap').onclick=()=>{g.lyd=!g.lyd;gem();$('lydknap').textContent=g.lyd?'Lyd: til':'Lyd: fra';tone(660,.15,.2)};
 $('afslut').onclick=()=>{const aaben=$('slutboks').hidden;luk();$('slutboks').hidden=!aaben};
 $('slutja').onclick=slut;$('slutnej').onclick=luk;
@@ -376,14 +482,14 @@ $('fuld').onclick=()=>document.fullscreenElement?document.exitFullscreen():docum
 document.addEventListener('fullscreenchange',()=>$('fuld').textContent=document.fullscreenElement?'Luk fuld skærm':'Fuld skærm');
 /* Mellemrum går altid videre, også når et navn lige er trykket, så ingen får en streg ved et uheld. */
 addEventListener('keydown',e=>{
-  if($('spil').hidden||e.ctrlKey||e.altKey||e.metaKey)return;
+  if($('spil').hidden||document.querySelector('dialog[open]')||e.ctrlKey||e.altKey||e.metaKey)return;
   if(e.key===' '){e.preventDefault();if(!e.repeat)videre()}
   else if(e.key==='ArrowRight'&&!e.repeat)naeste();
   else if(e.key==='ArrowLeft'&&!e.repeat)forrige();
   else if(e.key.toLowerCase()==='e'&&!e.repeat)eksempel();
   else if(e.key==='Escape')luk();
 });
-addEventListener('keyup',e=>{if(e.key===' '&&!$('spil').hidden)e.preventDefault()});
+addEventListener('keyup',e=>{if(e.key===' '&&!$('spil').hidden&&!document.querySelector('dialog[open]'))e.preventDefault()});
 tegnForside();
 </script>
 </body>

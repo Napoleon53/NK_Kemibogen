@@ -5199,8 +5199,9 @@ document.addEventListener("DOMContentLoaded", function () {
   if (SIG_IKKE) {
     var sigAkt = aktivitet("Sig ikke det samme", "sigikke", "Find et rigtigt svar, som ingen andre har.", "Bedst med 6 til 12 deltagere",
       "Skærmen viser et spørgsmål, for eksempel \"" + SIG_IKKE[1] +
-      "\". Alle skriver et svar og viser det samtidig. Samme svar som en anden giver en streg, og en faglig fejl giver to. " +
-      "Er I flere end 12, så spil i hold. Legen har sine egne spørgsmål og bruger ikke de valgte fagord. Fra start er kapitel " +
+      "\". Alle skriver et svar på papir og viser det på samme tid. Har to eller flere skrevet det samme, får de en streg hver, " +
+      "og et forkert svar giver to streger. Den, der har færrest streger til sidst, vinder. " +
+      "Er I flere end 12, så del jer i hold. Legen har sine egne spørgsmål og bruger ikke de valgte fagord. Fra start er kapitel " +
       remse(SIG_IKKE[0].toUpperCase().split("-")) + " valgt, og I kan selv vælge flere kapitler.", { udenValg: true });
     sigAkt.flise.classList.add("fe-alle");
     var sigHandling = el("div", "fe-handling");
