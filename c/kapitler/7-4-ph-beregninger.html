@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-945e484884b6debf7fc4a85e92e84a1e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-1d88ef991c49a2f46914799af0107211.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -1816,6 +1816,12 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../bilag/farver-paa-bundfald.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Farver på bundfald</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../bilag/formler.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Formler og enheder</span></a>
   </div>
 </li>
@@ -1884,7 +1890,7 @@ window.Quarto = {
 <p><span class="math display">\[
 \mathrm{pH} = -\log_{10}[\mathrm{H_3O^+}]
 \]</span></p>
-<p>Tasten <em>log</em> på lommeregneren beregner titalslogaritmen, og titalslogaritmen af et tal er den eksponent, 10 skal opløftes til for at give tallet. Når en størrelse sættes ind i en logaritme, fjernes enheden, så koncentrationen skal være målt i M og indtastes som et tal uden enhed. Koncentrationen er oftest mindre end 1 M.</p>
+<p>Titalslogaritmen af et tal er den eksponent, 10 skal opløftes til for at give tallet. Den beregnes med tasten <em>log</em> på lommeregneren. Når en størrelse sættes ind i en logaritme, fjernes enheden, så koncentrationen skal være målt i M og indtastes som et tal uden enhed. Koncentrationen er oftest mindre end 1 M.</p>
 <div id="eksempel-7.4.1" class="eksempelboks callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1907,7 +1913,7 @@ window.Quarto = {
 </div>
 </div>
 </div>
-<p><span class="fagord-peg" data-fagord="ph">pH</span> har ingen enhed, og antallet af decimaler i <span class="fagord-peg" data-fagord="ph">pH</span> skal svare til antallet af <span class="fagord-peg" data-fagord="betydende cifre">betydende cifre</span> i koncentrationen, som blev gennemgået i <a href="../kapitler/5-1-beregninger.html">afsnit 5.1</a>. Koncentrationen 0,0025 M har to <span class="fagord-peg" data-fagord="betydende cifre">betydende cifre</span>, så <span class="fagord-peg" data-fagord="ph">pH</span> skrives med to decimaler.</p>
+<p><span class="fagord-peg" data-fagord="ph">pH</span> har ingen enhed. Antallet af decimaler i <span class="fagord-peg" data-fagord="ph">pH</span> skal svare til antallet af <span class="fagord-peg" data-fagord="betydende cifre">betydende cifre</span> i koncentrationen. Koncentrationen 0,0025 M har to <span class="fagord-peg" data-fagord="betydende cifre">betydende cifre</span>, så <span class="fagord-peg" data-fagord="ph">pH</span> skrives med to decimaler.</p>
 </section>
 <section id="fra-ph-til-koncentration" class="level2">
 <h2 class="anchored" data-anchor-id="fra-ph-til-koncentration">Fra pH til koncentration</h2>
@@ -1938,24 +1944,11 @@ window.Quarto = {
 </div>
 </div>
 </div>
-<div class="callout callout-style-default callout-important callout-titled" title="På lommeregneren">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Vigtigt</span>På lommeregneren
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><span id="ord-fra-koncentration-til-ph" class="fagord-anker"><strong>Fra koncentration til pH.</strong></span> Tast −log(0,0025). Husk minus foran.</p>
-<p><span id="ord-fra-ph-til-koncentration" class="fagord-anker"><strong>Fra pH til koncentration.</strong></span> Tast 10^(−4,30). Husk minus foran <span class="fagord-peg" data-fagord="ph">pH</span>, og sæt parentes om. Viser lommeregneren 5,0E−5, betyder det 5,0 · 10<sup>−5</sup>.</p>
-</div>
-</div>
+<p>På lommeregneren tastes −log(0,0025) for at finde <span class="fagord-peg" data-fagord="ph">pH</span> og 10^(−4,30) for at finde koncentrationen. Husk minus foran i begge tilfælde, og sæt parentes om eksponenten. Viser lommeregneren 5,0E−5, betyder det 5,0 · 10<sup>−5</sup>.</p>
 </section>
 <section id="ph-i-en-stærk-syre" class="level2">
 <h2 class="anchored" data-anchor-id="ph-i-en-stærk-syre">pH i en stærk syre</h2>
-<p>Beregningen er enkel for en <span class="fagord-peg" data-fagord="stærk syre">stærk syre</span>, fordi der dannes én <span class="fagord-peg" data-fagord="oxoniumion">oxoniumion</span> for hvert syremolekyle, som <a href="../kapitler/7-2-staerke-og-svage-syrer.html#fig-staerk-syre">figuren af saltsyre i afsnit 7.2</a> viser. Koncentrationen af <span class="fagord-peg" data-fagord="oxoniumion">oxoniumioner</span> er derfor den samme som <span class="fagord-peg" data-fagord="syre">syrens</span> <span class="fagord-peg" data-fagord="formel koncentration">formelle koncentration</span>:</p>
+<p>Beregningen er enkel for en <span class="fagord-peg" data-fagord="stærk syre">stærk syre</span>, fordi der dannes én <span class="fagord-peg" data-fagord="oxoniumion">oxoniumion</span> for hvert syremolekyle. Koncentrationen af <span class="fagord-peg" data-fagord="oxoniumion">oxoniumioner</span> er derfor den samme som <span class="fagord-peg" data-fagord="syre">syrens</span> <span class="fagord-peg" data-fagord="formel koncentration">formelle koncentration</span>:</p>
 <p><span class="math display">\[
 [\mathrm{H_3O^+}] = c(\text{syre})
 \]</span></p>
@@ -1998,7 +1991,7 @@ window.Quarto = {
 <p><span class="math display">\[
 [\mathrm{H_3O^+}] \cdot [\mathrm{OH^-}] = 1{,}0 \cdot 10^{-14}\ \mathrm{M^2}
 \]</span></p>
-<p>Sammenhængen kaldes <span id="ord-vands-ionprodukt" class="fagord-anker"><strong>vands ionprodukt</strong></span>, og den gælder ved 25 °C. I rent vand er der lige mange af de to <span class="fagord-peg" data-fagord="ion">ioner</span>, og begge koncentrationer er 1,0 · 10<sup>−7</sup>&nbsp;M. Det giver <span class="fagord-peg" data-fagord="ph">pH</span> 7,00, og derfor er netop 7 det neutrale punkt på skalaen. Kender man den ene koncentration, kan man beregne den anden:</p>
+<p>Sammenhængen kaldes <span id="ord-vands-ionprodukt" class="fagord-anker"><strong>vands ionprodukt</strong></span> og gælder ved 25 °C. I rent vand er der lige mange af de to <span class="fagord-peg" data-fagord="ion">ioner</span>, så begge koncentrationer er 1,0 · 10<sup>−7</sup>&nbsp;M. Det giver <span class="fagord-peg" data-fagord="ph">pH</span> 7,00, som derfor er det neutrale punkt på skalaen. Kender man den ene koncentration, kan man beregne den anden:</p>
 <div class="kuriosa-link kuriosa-margen">
 <p><strong>Kuriøs kemi</strong> <a href="../kuriosa/kapitel-7.html#kogende">Kogende vand har pH 6,1 og er neutralt</a></p>
 </div>
@@ -2084,12 +2077,12 @@ Figur&nbsp;7.12: Regnevejen fra en stærk syre eller en stærk base til pH.
 </section>
 <section id="svage-syrer" class="level2">
 <h2 class="anchored" data-anchor-id="svage-syrer">Svage syrer</h2>
-<p>For en <span class="fagord-peg" data-fagord="svag syre">svag syre</span> kan <span class="fagord-peg" data-fagord="ph">pH</span> ikke beregnes direkte ud fra <span class="fagord-peg" data-fagord="syre">syrens</span> koncentration, for kun en lille del af <span class="fagord-peg" data-fagord="molekyle">molekylerne</span> har afgivet en <span class="fagord-peg" data-fagord="hydron">hydron</span>. I stedet kan man måle <span class="fagord-peg" data-fagord="ph">pH</span> og regne baglæns.</p>
+<p><span class="fagord-peg" data-fagord="ph">pH</span> i en <span class="fagord-peg" data-fagord="svag syre">svag syre</span> kan ikke beregnes direkte ud fra <span class="fagord-peg" data-fagord="syre">syrens</span> koncentration, fordi kun en lille del af <span class="fagord-peg" data-fagord="molekyle">molekylerne</span> har afgivet en <span class="fagord-peg" data-fagord="hydron">hydron</span>. I stedet kan man måle <span class="fagord-peg" data-fagord="ph">pH</span> og regne baglæns.</p>
 <p>Eddike <span class="fagord-peg" data-fagord="fortynde">fortyndet</span> med vand til 0,10 M eddikesyre har <span class="fagord-peg" data-fagord="ph">pH</span> 2,88. Koncentrationen af <span class="fagord-peg" data-fagord="oxoniumion">oxoniumioner</span> er derfor</p>
 <p><span class="math display">\[
 [\mathrm{H_3O^+}] = 10^{-2{,}88}\ \mathrm{M} = 0{,}0013\ \mathrm{M}
 \]</span></p>
-<p>I denne <span class="fagord-peg" data-fagord="opløsning">opløsning</span> har kun lidt over 1 % af eddikesyremolekylerne afgivet en <span class="fagord-peg" data-fagord="hydron">hydron</span>. I praksis bestemmes koncentrationen af en <span class="fagord-peg" data-fagord="svag syre">svag syre</span> ved en <span class="fagord-peg" data-fagord="titrering">titrering</span>, som <a href="../kapitler/7-5-syre-base-titrering.html">afsnit 7.5</a> handler om.</p>
+<p>I denne <span class="fagord-peg" data-fagord="opløsning">opløsning</span> har kun lidt over 1 % af eddikesyremolekylerne afgivet en <span class="fagord-peg" data-fagord="hydron">hydron</span>. I praksis bestemmes koncentrationen af en <span class="fagord-peg" data-fagord="svag syre">svag syre</span> ved en <span class="fagord-peg" data-fagord="titrering">titrering</span>.</p>
 <div class="kort-sagt callout callout-style-default callout-note no-icon callout-titled" title="Kort sagt">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
