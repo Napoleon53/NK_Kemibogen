@@ -48,7 +48,10 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-fd238ad6bd628f570df01e4876bef690.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-05b560943dd0c794f32bcb00fe8bf9a7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -1247,6 +1250,12 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../oevelser/b2-6-oploeselighed-af-bly-ii-iodid.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Øvelse B2.6: Opløselighed af bly(II)iodid</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../oevelser/kapitel-b4.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Øvelser til kapitel B4</span></a>
   </div>
@@ -1440,51 +1449,114 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Du skal bestemme koncentrationen af en EDTA-opløsning med calciumcarbonat og bruge opløsningen til at bestemme indholdet af calcium- og magnesiumioner i vand fra vandhanen.</p>
+<p>Du skal bestemme, hvor hårdt vandet fra vandhanen er, og sammenligne med tallet fra dit vandværk.</p>
 </div>
 </div>
-<p>EDTA skrives H<sub>2</sub>Y<sup>2−</sup> i opløsningen og binder Ca<sup>2+</sup> og Mg<sup>2+</sup> i forholdet 1&nbsp;:&nbsp;1. Indikatoren eriochromsort T er vinrød, når den er bundet til magnesiumioner, og blå, når den er fri ved pH 10. EDTA-opløsningen indeholder lidt magnesium, så omslaget også er skarpt, når prøven kun indeholder calcium.</p>
+<div class="proev-selv">
+<p><strong>Det virtuelle laboratorium:</strong> <a href="https://kemiformler.dk/laboratorium/#haardhed">Vandets hårdhed</a>: Udfør forsøget på skærmen.</p>
+</div>
+<p>Hårdt vand indeholder mange calciumioner og magnesiumioner. De kan titreres med EDTA, som danner et kompleks med metalionerne (se <a href="../temaer/t8-7-titrering-med-edta.html">Titrering med EDTA</a> og <a href="../temaer/t8-6-haardt-vand.html">Hårdt vand</a>). Én EDTA-ion binder altid én metalion. EDTA skrives H<sub>2</sub>Y<sup>2−</sup>, hvor Y står for EDTA uden de fire sure hydrogenatomer:</p>
 <div class="reaktion">
-<p>Ca<sup>2+</sup>(aq) + H<sub>2</sub>Y<sup>2−</sup>(aq) → CaY<sup>2−</sup>(aq) + 2 H<sup>+</sup>(aq)</p>
+<p>Ca<sup>2+</sup>(aq) + H<sub>2</sub>Y<sup>2−</sup>(aq) → [CaY]<sup>2−</sup>(aq) + 2 H<sup>+</sup>(aq)</p>
 </div>
-<p><span id="ord-apparatur-og-kemikalier" class="fagord-anker"><strong>Apparatur og kemikalier:</strong></span> analysevægt med 3 decimaler, vejebåd, bægerglas på 100&nbsp;mL, plastpipette, lille tragt, målekolbe på 250&nbsp;mL, fuldpipette på 25&nbsp;mL med pipettebold, måleglas på 10&nbsp;mL, burette på 50&nbsp;mL i et stativ, tre koniske kolber på 250&nbsp;mL, spatel, calciumcarbonat (tørret), 2&nbsp;M saltsyre, EDTA (omkring 0,01&nbsp;M), ammoniakbuffer pH 10, eriochromsort T blandet med natriumchlorid, demineraliseret vand og vand fra vandhanen.</p>
+<div class="reaktion">
+<p>Mg<sup>2+</sup>(aq) + H<sub>2</sub>Y<sup>2−</sup>(aq) → [MgY]<sup>2−</sup>(aq) + 2 H<sup>+</sup>(aq)</p>
+</div>
+<p><span id="ord-pufferen-holder-ph-paa-10" class="fagord-anker"><strong>Pufferen holder pH på 10.</strong></span> Reaktionen danner H<sup>+</sup>, og uden en puffer ville pH falde, så EDTA bandt metalionerne dårligere. Du bruger en ammoniakbuffer, som er en blanding af ammoniumioner, NH<sub>4</sub><sup>+</sup>, og ammoniak, NH<sub>3</sub>. Ammoniakken optager de hydroner, der dannes.</p>
+<p><span id="ord-indikatoren-er-eriochromsort-t" class="fagord-anker"><strong>Indikatoren er eriochromsort T.</strong></span> Den er vinrød, når den er bundet til magnesiumioner, og blå, når den er fri. Til sidst i titreringen tager EDTA magnesiumionerne fra indikatoren, og opløsningen bliver blå. Der er tilsat lidt magnesium til EDTA-opløsningen, så omslaget også er tydeligt, når prøven kun indeholder calcium.</p>
+<p>Først bestemmer du den præcise koncentration af EDTA med en afvejet mængde calciumcarbonat. Derefter titrerer du vandet.</p>
+<div id="fig-b9-oevelse-edta" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-b9-oevelse-edta-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../figurer/b9-oevelse-edta.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figur&nbsp;1: Titreringen er færdig, når det sidste røde skær er væk."><img src="../figurer/b9-oevelse-edta.svg" class="img-fluid figure-img"></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-b9-oevelse-edta-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figur&nbsp;1: Titreringen er færdig, når det sidste røde skær er væk.
+</figcaption>
+</figure>
+</div>
+<p><span id="ord-apparatur-og-kemikalier" class="fagord-anker"><strong>Apparatur og kemikalier:</strong></span> analysevægt med 3 decimaler, vejebåd, to bægerglas på 100&nbsp;mL, plastpipette, lille tragt, målekolbe på 250&nbsp;mL, fuldpipette på 25&nbsp;mL med pipettebold, måleglas på 10&nbsp;mL, burette på 50&nbsp;mL i et stativ, to koniske kolber på 250&nbsp;mL, spatel, calciumcarbonat (tørret), 2&nbsp;M saltsyre, EDTA (omkring 0,01&nbsp;M), ammoniakbuffer med pH 10, eriochromsort T blandet med natriumchlorid, demineraliseret vand og vand fra vandhanen.</p>
 <p><span id="ord-sikkerhed" class="fagord-anker"><strong>Sikkerhed:</strong></span> Brug briller. Ammoniakbufferen er ætsende og lugter stærkt, så brug den i stinkskabet.</p>
-<section id="fremgangsmåde" class="level2">
-<h2 class="anchored" data-anchor-id="fremgangsmåde">Fremgangsmåde</h2>
-<section id="del-1-koncentrationen-af-edta" class="level3">
-<h3 class="anchored" data-anchor-id="del-1-koncentrationen-af-edta">Del 1: Koncentrationen af EDTA</h3>
-<ol type="1">
-<li>Afvej mellem 0,230 og 0,270&nbsp;g calciumcarbonat med 3 decimaler, og hæld det i bægerglasset. Tilsæt omkring 20&nbsp;mL demineraliseret vand og derefter saltsyre dråbevis med plastpipetten, til alt er opløst, og det ikke bruser mere.</li>
-<li>Hæld opløsningen gennem tragten i målekolben på 250&nbsp;mL. Skyl bægerglasset og tragten tre gange med demineraliseret vand ned i kolben. Fyld op til mærket, sæt proppen i, og vend kolben 10 gange.</li>
-<li>Skyl buretten med lidt EDTA-opløsning, og fyld den. Lad lidt opløsning løbe ud, så spidsen under hanen er fyldt.</li>
-<li>Pipettér 25,00&nbsp;mL calciumopløsning over i en konisk kolbe. Tilsæt 5&nbsp;mL ammoniakbuffer i stinkskabet og så meget indikator, at opløsningen er tydeligt vinrød (en lille spatelspids).</li>
-<li>Aflæs buretten, og titrér med det samme. Farven skifter fra vinrød over violet til ren blå. Luk hanen, når det sidste rødlige skær forsvinder. Aflæs buretten. Gentag trin 4 og 5, til du har tre titreringer.</li>
-</ol>
-</section>
-<section id="del-2-vand-fra-vandhanen" class="level3">
-<h3 class="anchored" data-anchor-id="del-2-vand-fra-vandhanen">Del 2: Vand fra vandhanen</h3>
-<ol start="6" type="1">
-<li>Lad vandhanen løbe et minut, og tap vand i et rent bægerglas. Pipettér to gange 25,00&nbsp;mL vand over i en konisk kolbe, så der er 50,00&nbsp;mL i alt, og titrér som i trin 4 og 5. Gentag, til du har tre titreringer.</li>
-<li>Hæld opløsningerne i den beholder, din lærer viser dig, og skyl glasudstyret.</li>
-</ol>
 <div class="sideskift">
 
 </div>
+<section id="fremgangsmåde" class="level2">
+<h2 class="anchored" data-anchor-id="fremgangsmåde">Fremgangsmåde</h2>
+<section id="koncentrationen-af-edta-bestemt-med-calciumcarbonat" class="level3">
+<h3 class="anchored" data-anchor-id="koncentrationen-af-edta-bestemt-med-calciumcarbonat">Koncentrationen af EDTA, bestemt med calciumcarbonat</h3>
+<ol type="1">
+<li>Afvej ca. 0,200&nbsp;g calciumcarbonat (mellem 0,180 og 0,220&nbsp;g) med 3 decimaler, og hæld det i et bægerglas. Tilsæt omkring 20&nbsp;mL demineraliseret vand og derefter saltsyre dråbevis med plastpipetten, til alt er opløst, og det ikke bruser mere.</li>
+<li>Hæld opløsningen gennem tragten i målekolben på 250&nbsp;mL. Skyl bægerglasset og tragten tre gange med demineraliseret vand ned i kolben. Fyld op til mærket, sæt proppen i, og vend kolben 10 gange.</li>
+<li>Skyl buretten med lidt EDTA-opløsning, og fyld den. Lad lidt opløsning løbe ud, så spidsen under hanen er fyldt.</li>
+<li>Pipettér 25,00&nbsp;mL calciumopløsning over i en konisk kolbe. Tilsæt 5&nbsp;mL ammoniakbuffer i stinkskabet og så meget indikator, at opløsningen er tydeligt vinrød (en lille spatelspids).</li>
+<li>Aflæs buretten, og titrér med det samme. Farven skifter fra vinrød over violet til ren blå. Luk hanen, når det sidste rødlige skær forsvinder. Aflæs buretten.</li>
+<li>Gentag trin 4 og 5, så du har to titreringer.</li>
+</ol>
+</section>
+<section id="calcium-og-magnesium-i-vandet-fra-vandhanen" class="level3">
+<h3 class="anchored" data-anchor-id="calcium-og-magnesium-i-vandet-fra-vandhanen">Calcium og magnesium i vandet fra vandhanen</h3>
+<ol start="7" type="1">
+<li>Lad vandhanen løbe et minut, og tap vand i et rent bægerglas. Pipettér to gange 25,00&nbsp;mL vand over i en ren konisk kolbe, så der er 50,00&nbsp;mL i alt. Tilsæt ammoniakbuffer og indikator, og titrér som i trin 4 og 5. Gentag, så du har to titreringer.</li>
+<li>Hæld opløsningerne i den beholder, din lærer viser dig, og skyl glasudstyret.</li>
+</ol>
 </section>
 </section>
 <section id="resultater" class="level2">
 <h2 class="anchored" data-anchor-id="resultater">Resultater</h2>
-<div class="udfyld" data-raekke="1.3">
+<div class="udfyld">
 <table class="tekst-tabel caption-top table">
+<colgroup>
+<col style="width: 41%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+</colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: left;"></th>
+<th style="text-align: center;">Calciumopløsning, titrering 1</th>
+<th style="text-align: center;">Calciumopløsning, titrering 2</th>
+<th style="text-align: center;">Vand, titrering 1</th>
+<th style="text-align: center;">Vand, titrering 2</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Buretten ved start (mL)</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Buretten ved omslaget (mL)</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Forbrug af EDTA (mL)</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="udfyld">
+<table class="tekst-tabel caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Andre målinger</th>
 <th style="text-align: left;">Resultat</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">Masse af calciumcarbonat (g)</td>
+<td style="text-align: left;">Masse af calciumcarbonat i målekolben (g)</td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
@@ -1494,95 +1566,17 @@ ul.task-list li input[type="checkbox"] {
 </tbody>
 </table>
 </div>
-<p><span id="ord-del-1" class="fagord-anker"><strong>Del 1</strong></span></p>
-<div class="udfyld" data-raekke="1.3">
-<table class="tekst-tabel caption-top table">
-<colgroup>
-<col style="width: 48%">
-<col style="width: 17%">
-<col style="width: 17%">
-<col style="width: 17%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;"></th>
-<th style="text-align: center;">Titrering 1</th>
-<th style="text-align: center;">Titrering 2</th>
-<th style="text-align: center;">Titrering 3</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">Buretten ved start (mL)</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Buretten ved omslaget (mL)</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Forbrug af EDTA (mL)</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-</tr>
-</tbody>
-</table>
-</div>
-<p><span id="ord-del-2" class="fagord-anker"><strong>Del 2</strong></span></p>
-<div class="udfyld" data-raekke="1.3">
-<table class="tekst-tabel caption-top table">
-<colgroup>
-<col style="width: 48%">
-<col style="width: 17%">
-<col style="width: 17%">
-<col style="width: 17%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;"></th>
-<th style="text-align: center;">Titrering 1</th>
-<th style="text-align: center;">Titrering 2</th>
-<th style="text-align: center;">Titrering 3</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">Buretten ved start (mL)</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Buretten ved omslaget (mL)</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Forbrug af EDTA (mL)</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-</tr>
-</tbody>
-</table>
-</div>
 </section>
 <section id="efterbehandling" class="level2">
 <h2 class="anchored" data-anchor-id="efterbehandling">Efterbehandling</h2>
 <ol type="1">
-<li>Skriv reaktionsskemaet for calciumcarbonat og saltsyre, og beregn koncentrationen af Ca<sup>2+</sup> i målekolben. <span class="svar" data-linjer="5" data-streger="nej"></span></li>
-<li>Beregn koncentrationen af EDTA i hver titrering i del 1 og gennemsnittet. <span class="svar" data-linjer="6" data-streger="nej"></span></li>
+<li>Beregn stofmængden af Ca<sup>2+</sup> i de 25,00&nbsp;mL, der blev titreret. Ét CaCO<sub>3</sub> giver én Ca<sup>2+</sup>, og der er taget 25&nbsp;mL ud af 250&nbsp;mL. <span class="svar" data-linjer="5" data-streger="nej"></span></li>
+<li>EDTA og Ca<sup>2+</sup> reagerer 1:1. Beregn koncentrationen af EDTA i hver af de to titreringer af calciumopløsningen, og beregn gennemsnittet. <span class="svar" data-linjer="6" data-streger="nej"></span></li>
 <li>Beregn den samlede koncentration af Ca<sup>2+</sup> og Mg<sup>2+</sup> i vandet fra vandhanen i mmol/L. <span class="svar" data-linjer="5" data-streger="nej"></span></li>
 <li>Vandets hårdhed angives i tyske hårdhedsgrader, °dH. 1&nbsp;°dH svarer til 10&nbsp;mg CaO pr. liter, og Mg<sup>2+</sup> regnes, som om det var Ca<sup>2+</sup>. Beregn vandets hårdhed i °dH, og sammenlign med tallet fra dit vandværk. <span class="svar" data-linjer="5" data-streger="nej"></span></li>
-<li>EDTA er en forkortelse af ethylendiamintetraeddikesyre. Tegn strukturformlen for ionen Y<sup>4−</sup>, og sæt ring om de seks atomer, der binder til metalionen i komplekset. <span class="svar" data-linjer="7" data-streger="nej"></span></li>
+<li>EDTA er en forkortelse af ethylendiamintetraeddikesyre. Tegn strukturformlen for EDTA-ionen Y<sup>4−</sup>, og sæt ring om de seks atomer, der binder til metalionen i komplekset. <span class="svar" data-linjer="7" data-streger="nej"></span></li>
 <li>Forklar, hvorfor titreringen skal foregå ved pH 10. Tænk både på EDTA som syre og på indikatoren. <span class="svar" data-linjer="5" data-streger="nej"></span></li>
-<li>Forklar, hvorfor magnesiumionerne i EDTA-opløsningen ikke ændrer resultatet, når opløsningen er indstillet med calciumcarbonat. <span class="svar" data-linjer="5" data-streger="nej"></span></li>
+<li>Forklar, hvorfor magnesiumionerne i EDTA-opløsningen ikke ændrer resultatet, når koncentrationen af EDTA er bestemt med calciumcarbonat. <span class="svar" data-linjer="5" data-streger="nej"></span></li>
 </ol>
 
 
@@ -5096,6 +5090,38 @@ mark.kb-mark.kb-blink { animation: kb-blink 1.6s ease-out; }
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

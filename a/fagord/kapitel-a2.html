@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-30d40c1ae1c966e6ef1c7db766a35394.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-94900f68ade92fad37c51c1bca7fad69.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -3966,6 +3966,38 @@ document.addEventListener("DOMContentLoaded", function () {
         "De valgte fagord er fra afsnit " + remse(med.map(function (b) { return b.nr; })) + ". Figuren tager alle afsnittets fagord med." :
         "Den svære udgave med alle fagord på én gang slås til i figurens panel.";
     };
+  }
+
+  // Sig ikke det samme (Niels 21. dec. 2026): en leg for hele klassen, hvor man skal nævne fx et salt, som ingen
+  // andre nævner. Den træner eksempler på begreberne og ikke selve fagordene, så den har sine egne spørgsmål og kan
+  // åbnes uden valgte fagord. Kemi C og Kemi B er ét spil hver, hvor kapitlerne kan blandes frit. Flisen vælger sidens
+  // kapitel og de foregående kapitler i samme række på forhånd. Kapitel 8 i C er ikke med. Spillene bygges af
+  // NK_Undervisning/Selskabsleg/kilde/byg.py og ligger i fagord/sig-ikke-det-samme/.
+  var SIG_IKKE = {
+    "1": ["1", "Nævn et metal"], "2": ["1-2", "Nævn et salt"],
+    "3": ["3", "Nævn et molekyle"], "4": ["3-4", "Nævn en alkohol"],
+    "5": ["5", "Nævn en enhed"], "6": ["5-6", "Nævn en opløsning"], "7": ["5-6-7", "Nævn en syre"],
+    "b1": ["b1", "Nævn en reaktion, der går langsomt"], "b2": ["b1-b2", "Nævn en farvet væske"],
+    "b3": ["b1-b2-b3", "Nævn noget, der er hydrofobt"],
+    "b4": ["b4", "Nævn noget med en god duft"], "b5": ["b4-b5", "Nævn noget, der laver pletter på tøjet"],
+    "b6": ["b4-b5-b6", "Nævn en væske i kroppen"],
+    "b7": ["b7", "Nævn en fødevare med stivelse i"], "b8": ["b7-b8", "Nævn en bivirkning"]
+  }[bygKapitel];
+  if (SIG_IKKE) {
+    var sigAkt = aktivitet("Sig ikke det samme", "sigikke", "Find et rigtigt svar, som ingen andre har.", "Bedst med 6 til 12 deltagere",
+      "Skærmen viser et spørgsmål, for eksempel \"" + SIG_IKKE[1] +
+      "\". Alle skriver et svar på papir og viser det på samme tid. Har to eller flere skrevet det samme, får de en streg hver, " +
+      "og et forkert svar giver to streger. Den, der har færrest streger til sidst, vinder. " +
+      "Er I flere end 12, så del jer i hold. Legen har sine egne spørgsmål og bruger ikke de valgte fagord. Fra start er kapitel " +
+      remse(SIG_IKKE[0].toUpperCase().split("-")) + " valgt, og I kan selv vælge flere kapitler.", { udenValg: true });
+    sigAkt.flise.classList.add("fe-alle");
+    var sigHandling = el("div", "fe-handling");
+    var sigKnap = el("a", "fe-knap fe-fyldt fe-stor", "Åbn Sig ikke det samme");
+    sigKnap.href = "sig-ikke-det-samme/index.html#" + SIG_IKKE[0];
+    sigKnap.target = "_blank";
+    sigKnap.rel = "noopener";
+    sigHandling.appendChild(sigKnap);
+    sigAkt.panel.appendChild(sigHandling);
   }
 
   // Syntesemester havde en flise på B4 fra 30. nov.; Niels 2. dec. 2026: "Syntesemester skal udgå fra
