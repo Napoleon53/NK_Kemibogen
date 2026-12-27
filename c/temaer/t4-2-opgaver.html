@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-57aee949837ea766aac591d078503f7c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-ba7493321df87764ff72a8327eee019b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -1469,6 +1469,12 @@ window.MathJax = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../oevelser/2-3b-aluminium-og-diiod.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Demoforsøg 2.3b: Aluminium og diiod</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../oevelser/2-4a-find-det-ukendte-salt.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Øvelse 2.4a: Find det ukendte salt</span></a>
   </div>
@@ -1483,12 +1489,6 @@ window.MathJax = {
   <div class="sidebar-item-container"> 
   <a href="../oevelser/2-4c-rens-det-blaa-vand.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Øvelse 2.4c: Rens det blå vand</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../oevelser/2-4d-kobber-og-dibrom.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Demoforsøg 2.4d: Kobber og dibrom</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -1693,6 +1693,12 @@ window.MathJax = {
   <div class="sidebar-item-container"> 
   <a href="../oevelser/kapitel-8.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Øvelser til kapitel 8</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../oevelser/8-1-kobber-og-dibrom.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Øvelse 8.1: Kobber og dibrom</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -3667,6 +3673,333 @@ document.addEventListener("DOMContentLoaded", function () {
     new MutationObserver(opdater).observe(document.body, { attributes: true, attributeFilter: ["class"] });
   }
 });
+</script>
+<script>
+// Skrivefelter i øvelserne (Niels 27. dec. 2026: "er det så muligt, at man kan indtaste i sin HTML-udgave, og downloade
+// sine noter?" og "Du må gerne lave den feature med html-udgaven"). Se noter/skrivefelter.md.
+//
+// På en øvelses side bliver de tomme felter til at skrive i: tomme celler i skemaer (.udfyld), felter med tekst under
+// (.regnefelt), linjer (.hul), koefficienter (.felt) og rammer (.tegnefelter og nederste række i .udfyld.mikro, hvor
+// eleven også kan sætte et billede ind). Et spørgsmål uden felter får et tekstfelt under sig. Scriptet læser siden, som
+// den er, så .qmd-filerne skal ikke ændres.
+//
+// Svarene gemmes kun i elevens egen browser (localStorage, én nøgle pr. side) og sendes ingen steder hen. Rækken over
+// Resultater kan gemme dem som PDF (browserens udskrift, uden fremgangsmåden), hente dem som en Word-fil og slette dem.
+// Et felt huskes på sin type og teksten foran det, så svarene findes igen, når siden er bygget på ny.
+(function () {
+  "use strict";
+  if (!document.body.classList.contains("oevelse")) return;
+  var main = document.getElementById("quarto-document-content") || document.querySelector("main");
+  if (!main || !main.querySelector("#efterbehandling, #resultater, .udfyld")) return;
+
+  var NOEGLE = "kemibogen-oevelse:" + location.pathname.replace(/^.*\/([abc]\/)/, "$1");
+  var kanGemme = true, data = {};
+  try { data = JSON.parse(localStorage.getItem(NOEGLE)) || {}; } catch (e) { data = {}; }
+  function gem() {
+    try {
+      if (Object.keys(data).length) localStorage.setItem(NOEGLE, JSON.stringify(data));
+      else localStorage.removeItem(NOEGLE);
+      kanGemme = true;
+    } catch (e) { kanGemme = false; }
+    visStatus();
+  }
+  function el(navn, klasse, tekst) {
+    var e = document.createElement(navn);
+    if (klasse) e.className = klasse;
+    if (tekst) e.textContent = tekst;
+    return e;
+  }
+  function ren(t) { return (t || "").replace(/\s+/g, " ").trim(); }
+
+  // ----- Nøgler: feltets type, teksten foran det og et løbenummer, hvis teksten går igen ------------------------
+  var brugt = {}, felter = [];
+  function noegle(type, tekst) {
+    var k = type + "|" + ren(tekst).slice(-60);
+    brugt[k] = (brugt[k] || 0) + 1;
+    return brugt[k] > 1 ? k + "|" + brugt[k] : k;
+  }
+  function tekstFoer(node, op) {
+    // Teksten foran node inde i det nærmeste stykke (p, li eller td)
+    var r = document.createRange();
+    r.setStart(op, 0);
+    r.setEndBefore(node);
+    return r.toString();
+  }
+  function voks(f) {
+    if (f.tagName !== "TEXTAREA") return;
+    f.style.height = "auto";
+    if (f.scrollHeight) f.style.height = f.scrollHeight + 2 + "px";
+  }
+  function tilslut(f, k, navn) {
+    f.dataset.noegle = k;
+    f.setAttribute("aria-label", ren(navn) || "Skriv dit svar");
+    f.autocomplete = "off";
+    f.spellcheck = false;
+    if (typeof data[k] === "string") f.value = data[k];
+    f.addEventListener("input", function () {
+      if (f.value) data[k] = f.value; else delete data[k];
+      voks(f);
+      gem();
+    });
+    f.addEventListener("focus", function () { sidste = f; tegn.hidden = false; });
+    felter.push(f);
+    return f;
+  }
+
+  // ----- Tegnerækken: tegn, der er svære at finde på tastaturet --------------------------------------------------
+  var sidste = null;
+  var tegn = el("div", "skriv-tegn");
+  tegn.hidden = true;
+  tegn.setAttribute("role", "toolbar");
+  tegn.setAttribute("aria-label", "Indsæt tegn");
+  ["₂", "₃", "₄", "⁺", "⁻", "²⁺", "³⁺", "²⁻", "→", "⇌", "·", "½", "°"].forEach(function (t) {
+    var b = el("button", "", t);
+    b.type = "button";
+    b.title = "Indsæt " + t;
+    b.addEventListener("mousedown", function (e) { e.preventDefault(); });
+    b.addEventListener("click", function () {
+      if (!sidste) return;
+      var a = sidste.selectionStart, z = sidste.selectionEnd;
+      sidste.value = sidste.value.slice(0, a) + t + sidste.value.slice(z);
+      sidste.focus();
+      sidste.setSelectionRange(a + t.length, a + t.length);
+      sidste.dispatchEvent(new Event("input"));
+    });
+    tegn.appendChild(b);
+  });
+  var luk = el("button", "skriv-luk", "Luk");
+  luk.type = "button";
+  luk.addEventListener("click", function () { tegn.hidden = true; });
+  tegn.appendChild(luk);
+
+  // ----- Billeder i rammerne ------------------------------------------------------------------------------------
+  function billedfelt(ramme, k, navn) {
+    ramme.classList.add("skriv-ramme");
+    var vaelger = el("input");
+    vaelger.type = "file";
+    vaelger.accept = "image/*";
+    vaelger.hidden = true;
+    var knap = el("button", "skriv-billedknap", "Indsæt billede");
+    knap.type = "button";
+    knap.setAttribute("aria-label", "Indsæt billede: " + ren(navn));
+    var billede = null;
+    function vis() {
+      if (billede) { billede.remove(); billede = null; }
+      if (data[k]) {
+        billede = el("img");
+        billede.src = data[k];
+        billede.alt = ren(navn);
+        ramme.insertBefore(billede, knap);
+      }
+      knap.textContent = data[k] ? "Fjern billede" : "Indsæt billede";
+    }
+    knap.addEventListener("click", function () {
+      if (data[k]) { delete data[k]; vis(); gem(); } else vaelger.click();
+    });
+    vaelger.addEventListener("change", function () {
+      var fil = vaelger.files && vaelger.files[0];
+      vaelger.value = "";
+      if (!fil) return;
+      var url = URL.createObjectURL(fil), b = new Image();
+      b.onload = function () {
+        // Gøres lille, så der er plads til flere billeder i browserens lager
+        var s = Math.min(1, 900 / Math.max(b.naturalWidth, b.naturalHeight));
+        var c = document.createElement("canvas");
+        c.width = Math.round(b.naturalWidth * s);
+        c.height = Math.round(b.naturalHeight * s);
+        var x = c.getContext("2d");
+        x.fillStyle = "#fff";
+        x.fillRect(0, 0, c.width, c.height);
+        x.drawImage(b, 0, 0, c.width, c.height);
+        URL.revokeObjectURL(url);
+        data[k] = c.toDataURL("image/jpeg", 0.8);
+        vis();
+        gem();
+      };
+      b.onerror = function () { URL.revokeObjectURL(url); status.textContent = "Filen kunne ikke læses som et billede."; };
+      b.src = url;
+    });
+    ramme.appendChild(knap);
+    ramme.appendChild(vaelger);
+    vis();
+  }
+
+  // ----- Felterne på siden --------------------------------------------------------------------------------------
+  // Regnestykker med de gamle tomme bokse (\boxed) kan ikke skrives i, så de får et tekstfelt under sig. Formlerne
+  // er endnu ikke sat, når scriptet kører, så de kan kendes på teksten.
+  function harBokse(p) { return /\\boxed\s*\{\s*\\phantom/.test(p.textContent); }
+  Array.prototype.filter.call(main.querySelectorAll("p"), harBokse).forEach(function (p) {
+    var n = p.nextElementSibling;
+    if (n && n.tagName === "P" && harBokse(n)) return;     // kun under det sidste i en række
+    var t = el("textarea", "skriv-tekst");
+    t.rows = 2;
+    t.placeholder = "Skriv beregningen her";
+    p.parentNode.insertBefore(tilslut(t, noegle("regn", p.textContent), "Skriv beregningen her"), p.nextSibling);
+  });
+
+  main.querySelectorAll("span.hul, span.regnefelt, span.felt").forEach(function (s) {
+    var stykke = s.closest("p, li, td, th") || s.parentNode;
+    var foer = tekstFoer(s, stykke), under = s.getAttribute("data-t") || "";
+    // En linje, der fylder resten af bredden, vokser med teksten. Er den alene på linjen under en anden, er den kun
+    // ekstra plads på papiret og skjules her.
+    var rest = s.classList.contains("rest");
+    if (rest && !ren(stykke.textContent) && stykke.previousElementSibling && stykke.previousElementSibling.querySelector(".hul.rest")) {
+      stykke.hidden = true;
+      return;
+    }
+    var i = el(rest ? "textarea" : "input");
+    if (rest) i.rows = 1; else i.type = "text";
+    var type = s.classList.contains("regnefelt") ? "regnefelt" : s.classList.contains("felt") ? "felt" : "hul";
+    var celle = s.closest("td");
+    tilslut(i, noegle(type, (celle ? ren(celle.parentNode.cells[0].textContent).slice(0, 12) + " " : "") + foer + " " + under), foer + " " + under);
+    if (type === "regnefelt" && s.dataset.cm) s.style.width = "min(" + (parseFloat(s.dataset.cm) * 1.12).toFixed(1) + "cm, 100%)";
+    s.classList.add("skriv");
+    s.appendChild(i);
+    if (rest && stykke.tagName === "P" && stykke.lastElementChild === s && !stykke.querySelector(".regnefelt")) {
+      var tekst = el("span");
+      while (stykke.firstChild !== s) tekst.appendChild(stykke.firstChild);
+      stykke.insertBefore(tekst, s);
+      stykke.classList.add("skriv-linje");
+    }
+  });
+
+  main.querySelectorAll(".udfyld table").forEach(function (tabel) {
+    var hoved = tabel.tHead && tabel.tHead.rows[0], mikro = tabel.closest(".mikro");
+    Array.prototype.forEach.call(tabel.tBodies, function (krop) {
+      Array.prototype.forEach.call(krop.rows, function (r, ri) {
+        var heleRaekken = !ren(r.textContent);                                   // også den første celle skal udfyldes
+        Array.prototype.forEach.call(r.cells, function (c, ci) {
+          if (ci === 0 && r.cells.length > 1 && !heleRaekken || ren(c.textContent) || c.querySelector("img, svg, input, span")) return;
+          var navn = ren(r.cells[0].textContent) + ", " + (hoved && hoved.cells[ci] ? ren(hoved.cells[ci].textContent) : "");
+          var k = noegle("celle", navn);
+          c.classList.add("skriv-celle");
+          if (mikro && ri === krop.rows.length - 1) { billedfelt(c, k + "|billede", navn); return; }
+          var t = el("textarea");
+          t.rows = 1;
+          c.appendChild(tilslut(t, k, navn));
+        });
+      });
+    });
+  });
+
+  main.querySelectorAll(".tegnefelter p").forEach(function (p) {
+    var navn = p.textContent, ramme = el("span", "skriv-tegneramme");
+    p.classList.add("skriv-tegnefelt");
+    p.insertBefore(ramme, p.firstChild);
+    billedfelt(ramme, noegle("ramme", navn) + "|billede", navn);
+  });
+
+  main.querySelectorAll("div.linjer").forEach(function (d) {
+    var t = el("textarea", "skriv-tekst"), foer = d.previousElementSibling;
+    t.rows = Math.max(2, parseInt(d.dataset.antal, 10) || 2);
+    d.appendChild(tilslut(t, noegle("linjer", foer ? foer.textContent : ""), foer ? foer.textContent : ""));
+  });
+
+  // Spørgsmålene i efterbehandlingen: har spørgsmålet ingen felter, og står der ikke 0 linjer, får det et tekstfelt.
+  var efter = document.getElementById("efterbehandling");
+  if (efter) {
+    efter.querySelectorAll("ol > li").forEach(function (li) {
+      if (li.closest(".udgave.video:not(.lukket)")) return;                     // trinnene i en videoaflevering
+      if (li.querySelector("li, input, textarea, .skriv-ramme, h3")) return;
+      var hele = li, svar = null;
+      while (hele && !svar) { svar = hele.querySelector("span.svar"); hele = hele.parentNode.closest("li"); }
+      if (svar && svar.dataset.linjer === "0") return;
+      var ol = li.parentNode, n = ol.nextElementSibling;
+      if (li === ol.lastElementChild && n && n.matches(".udfyld, .tegnefelter, .regnestykke") && n.querySelector("input, textarea, .skriv-ramme")) return;
+      var t = el("textarea", "skriv-tekst");
+      t.rows = 3;
+      t.placeholder = "Skriv dit svar her";
+      var spm = li.textContent;
+      li.appendChild(tilslut(t, noegle("svar", spm), spm));
+    });
+  }
+  if (!felter.length && !main.querySelector(".skriv-ramme")) return;
+
+  // ----- Rækken med knapperne -----------------------------------------------------------------------------------
+  var bar = el("div", "skriv-bar");
+  bar.appendChild(el("span", "skriv-info", "Du kan skrive i felterne på siden. Svarene gemmes kun i denne browser."));
+  var pdf = el("button", "", "Gem mine svar som PDF"), word = el("button", "", "Hent mine svar til Word"), slet = el("button", "skriv-slet", "Slet mine svar");
+  [pdf, word, slet].forEach(function (b) { b.type = "button"; bar.appendChild(b); });
+  var status = el("span", "skriv-status");
+  status.setAttribute("aria-live", "polite");
+  bar.appendChild(status);
+  function visStatus() {
+    status.textContent = kanGemme ? "" : "Browseren kan ikke gemme mere. Hent dine svar, før du lukker siden.";
+  }
+  var foerste = document.getElementById("resultater") || efter || main.querySelector(".udfyld");
+  foerste.parentNode.insertBefore(bar, foerste);
+  document.body.appendChild(tegn);
+  function voksAlle() { felter.forEach(voks); }
+  voksAlle();
+  window.addEventListener("load", voksAlle);
+  document.addEventListener("click", function (e) { if (e.target.closest && e.target.closest(".udgavevalg button")) setTimeout(voksAlle, 0); });
+
+  // PDF: browserens udskrift med overskriften, resultaterne og efterbehandlingen
+  function dele() {
+    return ["resultater", "efterbehandling"].map(function (i) { return document.getElementById(i); }).filter(Boolean);
+  }
+  pdf.addEventListener("click", function () {
+    document.body.classList.add("skriv-udskrift");
+    voksAlle();
+    status.textContent = "Vælg Gem som PDF som printer.";
+    window.print();
+  });
+  window.addEventListener("afterprint", function () { document.body.classList.remove("skriv-udskrift"); visStatus(); });
+
+  // Word: resultater og efterbehandling i den valgte udgave som et HTML-dokument, Word kan åbne. Svarene står som tekst.
+  function tilWord() {
+    var ud = "";
+    dele().forEach(function (d) {
+      var k = d.cloneNode(true);
+      var fra = d.querySelectorAll("input, textarea"), til = k.querySelectorAll("input, textarea");
+      Array.prototype.forEach.call(til, function (f, i) {
+        var kilde = fra[i];
+        if (kilde.type === "file") { f.remove(); return; }
+        var s = document.createElement(f.tagName === "TEXTAREA" && !f.closest("td, .hul") ? "p" : "span");
+        var v = kilde.value;
+        s.style.color = "#0b5394";
+        (v || (f.closest("td") ? "" : "________")).split("\n").forEach(function (linje, n) {
+          if (n) s.appendChild(document.createElement("br"));
+          s.appendChild(document.createTextNode(linje));
+        });
+        f.replaceWith(s);
+      });
+      k.querySelectorAll(".udgave-skjult, button, script, svg, mjx-assistive-mml, .kb-kort, .skriv-bar, .anchorjs-link").forEach(function (x) { x.remove(); });
+      k.querySelectorAll("img").forEach(function (b) {
+        b.replaceWith(document.createTextNode(b.closest(".skriv-ramme") ? "[billede: se PDF'en]" : ""));
+      });
+      k.querySelectorAll("table").forEach(function (t) { t.setAttribute("border", "1"); t.setAttribute("cellpadding", "5"); t.style.borderCollapse = "collapse"; });
+      k.querySelectorAll("a").forEach(function (a) { a.replaceWith(document.createTextNode(a.textContent)); });
+      // Regnefelternes tekst ligger i CSS og kommer ikke med
+      ud += k.innerHTML;
+    });
+    return ud;
+  }
+  var h1 = document.querySelector("#title-block-header h1, h1.title, main h1");
+  var titel = ren(h1 ? h1.textContent : document.title);
+  word.addEventListener("click", function () {
+    var html = "<html xmlns:w=\"urn:schemas-microsoft-com:office:word\"><head><meta charset=\"utf-8\"><title>" + titel.replace(/[<&]/g, "") +
+      "</title><style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt}table{border-collapse:collapse}td,th{border:1px solid #888;padding:4pt;vertical-align:top}</style></head><body><h1>" +
+      titel.replace(/&/g, "&amp;").replace(/</g, "&lt;") + "</h1>" + tilWord() + "</body></html>";
+    var url = URL.createObjectURL(new Blob(["\ufeff", html], { type: "application/msword" }));
+    var a = el("a");
+    a.href = url;
+    a.download = titel.replace(/[\\/:*?"<>|]+/g, "") + " - mine svar.doc";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
+    status.textContent = "Filen ligger i din mappe Overførsler.";
+  });
+
+  slet.addEventListener("click", function () {
+    if (!Object.keys(data).length) { status.textContent = "Der er ingen svar endnu."; return; }
+    if (!window.confirm("Vil du slette alle dine svar i denne øvelse?")) return;
+    data = {};
+    gem();
+    location.reload();
+  });
+})();
 </script>
 <script>
 // Linkikonet ved en overskrift kopierer adressen til afsnittet.

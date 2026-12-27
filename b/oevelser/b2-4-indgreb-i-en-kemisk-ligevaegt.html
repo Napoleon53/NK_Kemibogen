@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-05b560943dd0c794f32bcb00fe8bf9a7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-d367899366659a0c67ce2dfdb97ae08e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -85,35 +85,6 @@ ul.task-list li input[type="checkbox"] {
 <script>window.goatcounter = {path: function (p) { return location.host + p; }};</script>
 <script data-goatcounter="https://napoleon53.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 <meta property="og:title" content="Øvelse B2.4: Indgreb i en kemisk ligevægt – Kemibogen B">
 <meta property="og:description" content="Gratis lærebog til kemi på B-niveau med korte forklaringer, figurer og opgaver med hjælp og facit.">
@@ -1491,18 +1462,33 @@ window.Quarto = {
 <div class="reaktion">
 <p>Fe<sup>3+</sup>(aq) + SCN<sup>−</sup>(aq) ⇌ FeSCN<sup>2+</sup>(aq)</p>
 </div>
-<p>Stamopløsningen er lavet af 20&nbsp;mL 0,10&nbsp;M jern(III)nitrat, 20&nbsp;mL 0,10&nbsp;M kaliumthiocyanat og 800&nbsp;mL vand.</p>
+<p>Jo flere FeSCN<sup>2+</sup>-ioner der er i glasset, desto mørkere rød er opløsningen. Læreren har lavet stamopløsningen af 20&nbsp;mL 0,10&nbsp;M jern(III)nitrat, 20&nbsp;mL 0,10&nbsp;M kaliumthiocyanat og 800&nbsp;mL vand.</p>
 <p><span id="ord-apparatur-og-kemikalier" class="fagord-anker"><strong>Apparatur og kemikalier:</strong></span> otte reagensglas i stativ, tusch, spatler, tre bægerglas på 100&nbsp;mL, to på 250&nbsp;mL, måleglas, elkedel, is, termometer, hvidt papir, stamopløsning, frugtfarveopløsning, fast jern(III)nitrat, fast ascorbinsyre, fast kaliumthiocyanat, 0,10&nbsp;M kaliumthiocyanat og 0,10&nbsp;M sølvnitrat.</p>
 <p><span id="ord-sikkerhed" class="fagord-anker"><strong>Sikkerhed:</strong></span> Brug briller og handsker. Sølvnitrat giver mørke pletter på hud og tøj.</p>
 <section id="fremgangsmåde" class="level2">
 <h2 class="anchored" data-anchor-id="fremgangsmåde">Fremgangsmåde</h2>
 <section id="del-1-de-syv-glas" class="level3">
 <h3 class="anchored" data-anchor-id="del-1-de-syv-glas">Del 1: De syv glas</h3>
+<div id="fig-b2-oevelse-indgreb" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-b2-oevelse-indgreb-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../figurer/b2-oevelse-indgreb.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figur&nbsp;1: Glas 1 til 6 får hvert sit indgreb. Glas 7 er til sammenligning."><img src="../figurer/b2-oevelse-indgreb.svg" class="img-fluid figure-img"></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-b2-oevelse-indgreb-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figur&nbsp;1: Glas 1 til 6 får hvert sit indgreb. Glas 7 er til sammenligning.
+</figcaption>
+</figure>
+</div>
 <ol type="1">
-<li>Skriv 1 til 8 på otte reagensglas. Hent omkring 30&nbsp;mL stamopløsning i et bægerglas, og hæld lige meget i glas 1 til 7, omkring 3&nbsp;mL. Glas 7 får intet indgreb, så du kan sammenligne de andre glas med det.</li>
-<li>Tilsæt en lille spatelspids fast jern(III)nitrat, Fe(NO<sub>3</sub>)<sub>3</sub>, til glas 1, nogle få korn ascorbinsyre (C-vitamin) til glas 2 og en lille spatelspids fast kaliumthiocyanat, KSCN, til glas 3. Brug en ren spatel hver gang, og rør rundt (figur 1).</li>
-<li>Hæld et par milliliter 0,10&nbsp;M kaliumthiocyanat i glas 8, og tilsæt et par dråber 0,10&nbsp;M sølvnitrat, AgNO<sub>3</sub>. Skriv, hvad du ser.</li>
-<li>Tilsæt et par dråber sølvnitrat til glas 4.</li>
+<li>Skriv 1 til 8 på otte reagensglas. Hent omkring 30&nbsp;mL stamopløsning i et bægerglas, og hæld omkring 3&nbsp;mL i hvert af glassene 1 til 7.</li>
+<li>Tilsæt de tre faste stoffer (figur 1). Brug en ren spatel til hvert stof, og rør rundt.
+<ol type="a">
+<li>Glas 1: en lille spatelspids jern(III)nitrat, Fe(NO<sub>3</sub>)<sub>3</sub>.</li>
+<li>Glas 2: nogle få korn ascorbinsyre (C-vitamin), C<sub>6</sub>H<sub>8</sub>O<sub>6</sub>.</li>
+<li>Glas 3: en lille spatelspids kaliumthiocyanat, KSCN.</li>
+</ol></li>
+<li>Glas 8 skal vise, hvad sølvnitrat reagerer med. Hæld et par milliliter 0,10&nbsp;M kaliumthiocyanat i glasset, og tilsæt et par dråber 0,10&nbsp;M sølvnitrat, AgNO<sub>3</sub>. Skriv under Resultater, hvad du ser.</li>
+<li>Tilsæt også et par dråber sølvnitrat til glas 4.</li>
 <li>Fyld et stort bægerglas halvt med varmt vand fra elkedlen og et andet halvt med is og vand. Sæt glas 5 i varmebadet og glas 6 i isbadet i 5 minutter. Mål temperaturen i de to bade og i glas 7.</li>
 <li>Stil straks glas 1 til 7 ved siden af hinanden foran et hvidt papir, og tag et billede. Sammenlign farven med glas 7, og udfyld skemaet.</li>
 </ol>
@@ -1510,27 +1496,18 @@ window.Quarto = {
 <section id="del-2-fortynding" class="level3">
 <h3 class="anchored" data-anchor-id="del-2-fortynding">Del 2: Fortynding</h3>
 <ol start="7" type="1">
-<li>Stil to bægerglas på hvidt papir, og hæld 30&nbsp;mL frugtfarveopløsning i hvert. Tag et billede ovenfra. Hæld så 30&nbsp;mL vand i det ene glas, og tag et billede ovenfra igen (figur 2).</li>
-<li>Skyl bægerglassene, og gentag trin 7 med stamopløsning.</li>
-<li>Hæld indholdet af alle glas i den beholder, din lærer viser dig. Skyl glassene, og fjern tuschen med sprit.</li>
+<li>Stil to bægerglas på hvidt papir. Hæld 30&nbsp;mL frugtfarveopløsning i hvert glas (figur 2). Tag et billede ovenfra.</li>
+<li>Hæld 30&nbsp;mL vand i glas B. Tag et billede ovenfra igen.</li>
+<li>Skyl bægerglassene, og gentag trin 7 og 8 med stamopløsning i stedet for frugtfarve.</li>
+<li>Hæld alt i den beholder, din lærer viser dig. Skyl glassene, og fjern tuschen med sprit.</li>
 </ol>
-<div id="fig-b2-oevelse-indgreb" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-b2-oevelse-indgreb-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../figurer/b2-oevelse-indgreb.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figur&nbsp;1: Glas 1 til 4 får hvert sit stof, og glas 5 og 6 sættes i varmebadet og isbadet."><img src="../figurer/b2-oevelse-indgreb.svg" class="img-fluid figure-img"></a>
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-b2-oevelse-indgreb-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figur&nbsp;1: Glas 1 til 4 får hvert sit stof, og glas 5 og 6 sættes i varmebadet og isbadet.
-</figcaption>
-</figure>
-</div>
 <div id="fig-b2-oevelse-fortynding" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-b2-oevelse-fortynding-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="../figurer/b2-oevelse-fortynding.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figur&nbsp;2: De to bægerglas sammenlignes ovenfra før og efter fortyndingen."><img src="../figurer/b2-oevelse-fortynding.svg" class="img-fluid figure-img"></a>
+<a href="../figurer/b2-oevelse-fortynding.svg" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figur&nbsp;2: Glas A og glas B set fra siden. Billederne tages ovenfra."><img src="../figurer/b2-oevelse-fortynding.svg" class="img-fluid figure-img"></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-b2-oevelse-fortynding-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figur&nbsp;2: De to bægerglas sammenlignes ovenfra før og efter fortyndingen.
+Figur&nbsp;2: Glas A og glas B set fra siden. Billederne tages ovenfra.
 </figcaption>
 </figure>
 </div>
@@ -1538,92 +1515,74 @@ Figur&nbsp;2: De to bægerglas sammenlignes ovenfra før og efter fortyndingen.
 </section>
 <section id="resultater" class="level2">
 <h2 class="anchored" data-anchor-id="resultater">Resultater</h2>
-<div class="udfyld" data-raekke="0.8" data-bredder="0,2,1.5,1.5">
+<div class="udfyld" data-raekke="0.72" data-bredder="0,1.6,2.6">
 <table class="caption-top table">
-<colgroup>
-<col style="width: 6%">
-<col style="width: 39%">
-<col style="width: 28%">
-<col style="width: 25%">
-</colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: center;">Glas</th>
-<th style="text-align: center;">Indgreb</th>
-<th style="text-align: center;">Farve sammenlignet med glas 7</th>
-<th style="text-align: center;">Forskydning (←&nbsp;eller&nbsp;→)</th>
+<th style="text-align: left;">Indgreb</th>
+<th style="text-align: left;">Er farven lysere eller mørkere end i glas 7?</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td style="text-align: center;">1</td>
-<td style="text-align: center;">Fe(NO<sub>3</sub>)<sub>3</sub>(s)</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
+<td style="text-align: left;">Fe(NO<sub>3</sub>)<sub>3</sub>(s)</td>
+<td style="text-align: left;"></td>
 </tr>
 <tr class="even">
 <td style="text-align: center;">2</td>
-<td style="text-align: center;">ascorbinsyre(s)</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
+<td style="text-align: left;">ascorbinsyre(s)</td>
+<td style="text-align: left;"></td>
 </tr>
 <tr class="odd">
 <td style="text-align: center;">3</td>
-<td style="text-align: center;">KSCN(s)</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
+<td style="text-align: left;">KSCN(s)</td>
+<td style="text-align: left;"></td>
 </tr>
 <tr class="even">
 <td style="text-align: center;">4</td>
-<td style="text-align: center;">AgNO<sub>3</sub>(aq)</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
+<td style="text-align: left;">AgNO<sub>3</sub>(aq)</td>
+<td style="text-align: left;"></td>
 </tr>
 <tr class="odd">
 <td style="text-align: center;">5</td>
-<td style="text-align: center;">varmebad: <span class="hul smal" data-cm="1.2"></span> °C</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
+<td style="text-align: left;">varmebad: <span class="hul smal" data-cm="1.4" data-hoejde="0.36"></span> °C</td>
+<td style="text-align: left;"></td>
 </tr>
 <tr class="even">
 <td style="text-align: center;">6</td>
-<td style="text-align: center;">isbad: <span class="hul smal" data-cm="1.2"></span> °C</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
+<td style="text-align: left;">isbad: <span class="hul smal" data-cm="1.4" data-hoejde="0.36"></span> °C</td>
+<td style="text-align: left;"></td>
 </tr>
 <tr class="odd">
 <td style="text-align: center;">7</td>
-<td style="text-align: center;">intet: <span class="hul smal" data-cm="1.2"></span> °C</td>
-<td style="text-align: center;">–</td>
-<td style="text-align: center;">–</td>
+<td style="text-align: left;">intet: <span class="hul smal" data-cm="1.4" data-hoejde="0.36"></span> °C</td>
+<td style="text-align: left;">–</td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>Glas 8 med KSCN(aq) og AgNO<sub>3</sub>(aq): <span class="hul" data-cm="9"></span></p>
-<div class="udfyld" data-raekke="0.8" data-bredder="1,1.2,1.2">
+<p>Beskriv, hvad du så i glas 8, da sølvnitrat blev tilsat: <span class="hul rest"></span></p>
+<div class="udfyld" data-raekke="0.72" data-bredder="1.1,2">
 <table class="caption-top table">
 <colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
+<col style="width: 50%">
+<col style="width: 50%">
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: left;">Farven set ovenfra</th>
-<th style="text-align: left;">Før fortyndingen</th>
-<th style="text-align: left;">Efter fortyndingen</th>
+<th style="text-align: left;">Efter fortyndingen, set ovenfra</th>
+<th style="text-align: left;">Farven i glas B sammenlignet med glas A</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">Frugtfarve</td>
 <td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Stamopløsning</td>
-<td style="text-align: left;"></td>
 <td style="text-align: left;"></td>
 </tr>
 </tbody>
@@ -1633,137 +1592,253 @@ Figur&nbsp;2: De to bægerglas sammenlignes ovenfra før og efter fortyndingen.
 <section id="efterbehandling" class="level2">
 <h2 class="anchored" data-anchor-id="efterbehandling">Efterbehandling</h2>
 <div class="udgave lukket video" data-navn="Trin for trin">
-<ol type="1">
-<li><p>Skriv ligevægtsloven for reaktionen. <span class="svar" data-linjer="0"></span></p>
-<p><span class="math display">\[
-K = \boxed{\phantom{\dfrac{000000000000000}{000000000000000}}}
-\]</span></p>
-<p>Hvad gælder med <em>Y</em> i forhold til <em>K</em> ved ligevægt? <span class="hul smal" data-cm="4"></span></p></li>
-<li><p>Forklar glas 1 og 2 med Le Chateliers princip. Skriv ionerne, og sæt ringe om de rigtige ord. <span class="svar" data-linjer="0"></span></p></li>
-</ol>
-<div class="udfyld" data-bredder="0,1.1,1.1,1.5,1.3">
+<section id="del-1-hvad-skete-der-i-glassene" class="level3">
+<h3 class="anchored" data-anchor-id="del-1-hvad-skete-der-i-glassene">Del 1: Hvad skete der i glassene?</h3>
+<p>Skriv ligevægtsloven for reaktionen. Brøken er reaktionsbrøken, <em>Y</em>, som er lig med <em>K</em> ved ligevægt.</p>
+<div class="regnestykke">
+<p><em>K</em> = <span class="regnefelt hoej" data-t="brøk med de tre koncentrationer" data-cm="8" data-hoej="ja"></span></p>
+</div>
+<p><span id="ord-glas-1-og-2" class="fagord-anker"><strong>Glas 1 og 2</strong></span> forklares med Le Chateliers princip: Bliver en ligevægt udsat for et indgreb, forskydes den i den retning, der modvirker indgrebet.</p>
+<div class="udfyld" data-raekke="0.84" data-bredder="1,1.08">
 <table class="tekst-tabel caption-top table">
 <colgroup>
-<col style="width: 7%">
-<col style="width: 21%">
-<col style="width: 22%">
-<col style="width: 27%">
-<col style="width: 22%">
+<col style="width: 52%">
+<col style="width: 47%">
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: center;">Glas</th>
-<th style="text-align: left;">Ion, som indgrebet ændrer</th>
-<th style="text-align: center;">Koncentrationen bliver</th>
-<th style="text-align: center;">Reaktionen modvirker det ved at</th>
-<th style="text-align: center;">Reaktionen forløber mod</th>
+<th style="text-align: left;">Glas 1: fast jern(III)nitrat</th>
+<th style="text-align: left;">Dit svar</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: center;">1</td>
+<td style="text-align: left;">Hvilken af ligevægtens ioner kom der mere af, da stoffet blev opløst?</td>
 <td style="text-align: left;"></td>
-<td style="text-align: center;"><span id="ord-stoerre" class="fagord-anker"><strong>større</strong></span> / <span id="ord-mindre" class="fagord-anker"><strong>mindre</strong></span></td>
-<td style="text-align: center;"><span id="ord-danne" class="fagord-anker"><strong>danne</strong></span> / <span id="ord-forbruge" class="fagord-anker"><strong>forbruge</strong></span> ionen</td>
-<td style="text-align: center;"><span id="ord-venstre" class="fagord-anker"><strong>venstre</strong></span> / <span id="ord-hoejre" class="fagord-anker"><strong>højre</strong></span></td>
 </tr>
 <tr class="even">
-<td style="text-align: center;">2</td>
+<td style="text-align: left;">Ligevægten modvirker indgrebet, så noget af ionen bliver brugt. Hvilken vej forløb reaktionen?</td>
 <td style="text-align: left;"></td>
-<td style="text-align: center;"><strong>større</strong> / <strong>mindre</strong></td>
-<td style="text-align: center;"><strong>danne</strong> / <strong>forbruge</strong> ionen</td>
-<td style="text-align: center;"><strong>venstre</strong> / <strong>højre</strong></td>
 </tr>
-</tbody>
-</table>
-</div>
-<ol start="3" type="1">
-<li><p>I glas 2 reagerer ascorbinsyre, C<sub>6</sub>H<sub>8</sub>O<sub>6</sub>, med jern(III)ionerne. Hvordan kan du se på reaktionsskemaet, at jern bliver reduceret? <span class="svar" data-linjer="0"></span></p>
-<div class="reaktion">
-<p>2 Fe<sup>3+</sup> + C<sub>6</sub>H<sub>8</sub>O<sub>6</sub> → 2 Fe<sup>2+</sup> + C<sub>6</sub>H<sub>6</sub>O<sub>6</sub> + 2 H<sup>+</sup></p>
-</div>
-<p>Oxidationstallet for jern er <span class="hul smal" data-cm="2.6"></span> før reaktionen og <span class="hul smal" data-cm="2.6"></span> efter. Hver jern(III)ion har <span class="hul" data-cm="7"></span>.</p></li>
-<li><p>I glas 8 blev der dannet et bundfald. Skriv fældningsreaktionen uden tilskuerioner. Forklar derefter glas 3 og 4 med <em>Y</em> og <em>K</em> i skemaet. <span class="svar" data-linjer="0"></span></p>
-<p><span class="hul smal" data-cm="2.4"></span> + <span class="hul smal" data-cm="2.4"></span> → <span class="hul smal" data-cm="2.8"></span></p></li>
-</ol>
-<div class="udfyld" data-raekke="1" data-bredder="0,1.1,1.1,1.6,1.1">
-<table class="caption-top table">
-<colgroup>
-<col style="width: 6%">
-<col style="width: 20%">
-<col style="width: 22%">
-<col style="width: 27%">
-<col style="width: 22%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: center;">Glas</th>
-<th style="text-align: left;">Ion, som indgrebet ændrer</th>
-<th style="text-align: center;">Nævneren i <em>Y</em> bliver</th>
-<th style="text-align: center;">Indgrebet medfører følgende med <em>Y</em> i forhold til <em>K</em>:</th>
-<th style="text-align: center;">Reaktionen forløber mod</th>
-</tr>
-</thead>
-<tbody>
 <tr class="odd">
-<td style="text-align: center;">3</td>
+<td style="text-align: left;">Medfører indgrebet flere eller færre røde FeSCN<sup>2+</sup>-ioner? Passer det med din observation?</td>
 <td style="text-align: left;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
 </tr>
 <tr class="even">
-<td style="text-align: center;">4</td>
+<td style="text-align: left;">En opløsning indeholder også vand, som fortynder. Hvorfor er fast stof bedre her?</td>
 <td style="text-align: left;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
 </tr>
 </tbody>
 </table>
 </div>
-<ol start="5" type="1">
-<li><p>Udfyld hullerne. Opvarmningen i glas 5 forskød ligevægten mod <span class="hul smal" data-cm="3"></span>, så reaktionen mod højre er <span class="hul smal" data-cm="3.4"></span>. Da glas 6 blev afkølet, blev <em>K</em> <span class="hul smal" data-cm="3"></span>. Det medførte følgende med <em>Y</em> i forhold til <em>K</em>: <span class="hul smal" data-cm="3"></span>, så reaktionen forløb mod <span class="hul smal" data-cm="3"></span>. <span class="svar" data-linjer="0"></span></p></li>
-<li><p>Ved fortyndingen blev alle tre koncentrationer halvt så store. Skriv brøken for <em>Y</em><sub>efter</sub> med ½ foran hver koncentration, og find ud af, hvad <em>Y</em><sub>før</sub> bliver ganget med. <span class="svar" data-linjer="0"></span></p>
-<p><span class="math display">\[
-Y_{\text{efter}} = \boxed{\phantom{\dfrac{0000000000000000000}{0000000000000000000}}} = \boxed{\phantom{000}} \cdot Y_{\text{før}}
-\]</span></p>
-<p>Lige efter fortyndingen gjaldt følgende med <em>Y</em> i forhold til <em>K</em>: <span class="hul smal" data-cm="3"></span>. Reaktionen forløb derfor mod <span class="hul smal" data-cm="3"></span>, og set ovenfra blev farven <span class="hul smal" data-cm="3"></span>. Frugtfarven så sådan ud ovenfra, fordi <span class="hul" data-cm="10"></span>.</p></li>
-<li><p>Hvorfor tilsatte I fast jern(III)nitrat til glas 1 og ikke en opløsning af jern(III)nitrat? Brug ordet fortynding. <span class="svar" data-linjer="2"></span></p></li>
-<li><p>Gør konklusionen færdig. En konklusion er en opsummering af hele forsøget, så den må ikke indeholde noget nyt. <span class="svar" data-linjer="0"></span></p></li>
-</ol>
-<div class="udfyld" data-bredder="0.9,5">
+<p>I glas 2 reagerer ascorbinsyren med jern(III)ionerne: 2 Fe<sup>3+</sup> + C<sub>6</sub>H<sub>8</sub>O<sub>6</sub> → 2 Fe<sup>2+</sup> + C<sub>6</sub>H<sub>6</sub>O<sub>6</sub> + 2 H<sup>+</sup></p>
+<div class="udfyld" data-raekke="0.82" data-bredder="1,1.08">
 <table class="tekst-tabel caption-top table">
 <colgroup>
-<col style="width: 14%">
-<col style="width: 85%">
+<col style="width: 52%">
+<col style="width: 47%">
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: left;">Del</th>
-<th style="text-align: left;">Konklusion</th>
+<th style="text-align: left;">Glas 2: fast ascorbinsyre</th>
+<th style="text-align: left;">Dit svar</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">Formålet</td>
-<td style="text-align: left;">Formålet var at lave indgreb i en ligevægt og bruge farven til at afgøre <span class="hul" data-cm="8"></span>.</td>
+<td style="text-align: left;">Hvad skete der med koncentrationen af Fe<sup>3+</sup>, da ascorbinsyren reagerede?</td>
+<td style="text-align: left;"></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Metoden</td>
-<td style="text-align: left;">Vi hældte stamopløsning i syv glas, lavede et indgreb i glas 1 til 6 og sammenlignede farven med <span class="hul smal" data-cm="5"></span>. Til sidst undersøgte vi, hvad der skete, når stamopløsningen blev <span class="hul smal" data-cm="4"></span>.</td>
+<td style="text-align: left;">Hvordan ændrede oxidationstallet for jern sig, og hvordan viser det, at jern blev reduceret?</td>
+<td style="text-align: left;"></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Det, vi så</td>
-<td style="text-align: left;">Farven blev mørkere i glas <span class="hul smal" data-cm="3"></span> og lysere i glas <span class="hul smal" data-cm="3"></span>. Set ovenfra blev den fortyndede stamopløsning <span class="hul smal" data-cm="3.4"></span>.</td>
+<td style="text-align: left;">Ligevægten modvirker indgrebet, så der bliver dannet nye Fe<sup>3+</sup>. Hvilken vej forløb reaktionen?</td>
+<td style="text-align: left;"></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Det viser forsøget</td>
-<td style="text-align: left;">Ligevægten blev forskudt mod højre, når <span class="hul" data-cm="6.2"></span>, og mod venstre, når <span class="hul" data-cm="6.2"></span>. Reaktionen mod højre er <span class="hul smal" data-cm="3.4"></span>. Det passer med Le Chateliers princip, for ligevægten blev hver gang forskudt i den retning, der <span class="hul" data-cm="5"></span>.</td>
+<td style="text-align: left;">Medfører indgrebet flere eller færre røde FeSCN<sup>2+</sup>-ioner? Passer det med din observation?</td>
+<td style="text-align: left;"></td>
 </tr>
 </tbody>
 </table>
 </div>
+<p><span id="ord-glas-3-og-4" class="fagord-anker"><strong>Glas 3 og 4</strong></span> forklares med <em>Y</em> og <em>K</em>. Er <em>Y</em> mindre end <em>K</em>, forløber reaktionen mod højre. Er <em>Y</em> større end <em>K</em>, forløber den mod venstre. Reaktionen fortsætter, indtil <em>Y</em> igen er lig med <em>K</em>.</p>
+<div class="udfyld" data-raekke="0.82" data-bredder="1,1.08">
+<table class="tekst-tabel caption-top table">
+<colgroup>
+<col style="width: 52%">
+<col style="width: 47%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Glas 3: fast kaliumthiocyanat</th>
+<th style="text-align: left;">Dit svar</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Hvilken ion kom der mere af? Står den i brøkens tæller eller nævner?</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Blev <em>Y</em> større eller mindre end <em>K</em> lige efter indgrebet?</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Hvilken vej forløb reaktionen, indtil <em>Y</em> igen var lig med <em>K</em>? Passer det med din observation?</td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="udfyld" data-raekke="0.82" data-bredder="1,1.08">
+<table class="tekst-tabel caption-top table">
+<colgroup>
+<col style="width: 52%">
+<col style="width: 47%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Glas 4: sølvnitrat</th>
+<th style="text-align: left;">Dit svar</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Skriv reaktionen fra glas 8 mellem sølvioner og thiocyanationer.</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Den samme reaktion sker i glas 4. Hvad skete der derfor med koncentrationen af SCN<sup>−</sup>?</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Blev <em>Y</em> større eller mindre end <em>K</em> lige efter indgrebet?</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Hvilken vej forløb reaktionen, indtil <em>Y</em> igen var lig med <em>K</em>? Passer det med din observation?</td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><span id="ord-i-glas-5-og-6" class="fagord-anker"><strong>I glas 5 og 6</strong></span> ændrer temperaturen værdien af <em>K</em>. Opvarmning forskyder ligevægten i den endoterme retning.</p>
+<div class="udfyld" data-raekke="0.82" data-bredder="1,1.08">
+<table class="tekst-tabel caption-top table">
+<colgroup>
+<col style="width: 52%">
+<col style="width: 47%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Glas 5 og 6: varmebad og isbad</th>
+<th style="text-align: left;">Dit svar</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Sammenlign farven i varmebadet med glas 7. Hvilken vej blev ligevægten forskudt?</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Er reaktionen mod højre så endoterm eller exoterm? Begrund svaret.</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Blev værdien af <em>K</em> større eller mindre, da glas 6 blev kølet ned?</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Lige efter afkølingen har <em>Y</em> stadig sin gamle værdi. Er <em>Y</em> så større eller mindre end den nye <em>K</em>?</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Hvilken vej forløb reaktionen i glas 6? Passer det med din observation?</td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="del-2-hvorfor-blev-farverne-forskellige" class="level3">
+<h3 class="anchored" data-anchor-id="del-2-hvorfor-blev-farverne-forskellige">Del 2: Hvorfor blev farverne forskellige?</h3>
+<p>I glas B blev rumfanget af stamopløsningen fordoblet. Lige efter fortyndingen var alle tre koncentrationer derfor halvt så store som før. Skriv reaktionsbrøken igen, men sæt ½ foran hver af de tre koncentrationer.</p>
+<div class="regnestykke">
+<p><em>Y</em><sub>efter</sub> = <span class="regnefelt hoej" data-t="brøk med ½ foran hver koncentration" data-cm="8" data-hoej="ja"></span></p>
+</div>
+<div class="udfyld" data-raekke="1.2" data-bredder="1,1.08">
+<table class="tekst-tabel caption-top table">
+<colgroup>
+<col style="width: 52%">
+<col style="width: 47%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Stamopløsningen i glas B</th>
+<th style="text-align: left;">Dit svar</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">I nævneren står ½ to gange. Hvilket tal er hele nævneren derfor ganget med?</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Tælleren er kun ganget med ½. Hvor mange gange større er <em>Y</em> så blevet?</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Før fortyndingen var <em>Y</em> lig med <em>K</em>. Er <em>Y</em> nu større eller mindre end <em>K</em>, og hvilken vej forløb reaktionen derfor?</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Er der til sidst flere eller færre FeSCN<sup>2+</sup>-ioner i glas B end i glas A? Passer det med din observation?</td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Ovenfra ser du gennem hele opløsningen, så farven afhænger af antallet af farvede partikler i glasset.</p>
+<div class="udfyld" data-raekke="1.2" data-bredder="1,1.08">
+<table class="tekst-tabel caption-top table">
+<colgroup>
+<col style="width: 52%">
+<col style="width: 47%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Frugtfarven i glas B</th>
+<th style="text-align: left;">Dit svar</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Farvestoffet er ikke med i en ligevægt. Blev antallet af farvemolekyler ændret, da du hældte vand i?</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Hvordan så glas B ud ovenfra i forhold til glas A? Forklar hvorfor.</td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="konklusion" class="level3">
+<h3 class="anchored" data-anchor-id="konklusion">Konklusion</h3>
+<p>Konklusionen opsummerer hele forsøget og indeholder ikke noget nyt. Gør sætningerne færdige.</p>
+<p>Formålet med forsøget var: <span class="hul rest"></span></p>
+<p><span class="hul rest"></span></p>
+<p>Ligevægten blev forskudt mod højre i glas nummer: <span class="hul rest"></span></p>
+<p>Ligevægten blev forskudt mod venstre i glas nummer: <span class="hul rest"></span></p>
+<p>Når der bliver mere af en reaktant, forskydes ligevægten: <span class="hul rest"></span></p>
+<p>Når der bliver mindre af en reaktant, forskydes ligevægten: <span class="hul rest"></span></p>
+<p>Det passer med Le Chateliers princip, fordi: <span class="hul rest"></span></p>
+<p><span class="hul rest"></span></p>
+</section>
 </div>
 <section id="videoaflevering" class="level3 udgave video" data-navn="Trin for trin + video">
 <h3 class="anchored" data-anchor-id="videoaflevering">Videoaflevering</h3>
@@ -1789,49 +1864,57 @@ Y_{\text{efter}} = \boxed{\phantom{\dfrac{0000000000000000000}{00000000000000000
 </section>
 <div class="udgave aaben">
 <ol type="1">
-<li><p>Skriv ligevægtsloven for reaktionen, og skriv, hvad der gælder for <em>Y</em> og <em>K</em> ved ligevægt. <span class="svar" data-linjer="7" data-streger="nej"></span></p></li>
-<li><p>Forklar farveskiftet i glas 1 og 2 med Le Chateliers princip. Skriv for hvert glas, hvilken koncentration indgrebet ændrer, hvordan reaktionen modvirker indgrebet, og hvordan det passer med farven. <span class="svar" data-linjer="17" data-streger="nej"></span></p></li>
-<li><p>I glas 2 reagerer ascorbinsyre, C<sub>6</sub>H<sub>8</sub>O<sub>6</sub>, med jern(III)ionerne. Hvordan kan man se på reaktionsskemaet, at jern bliver reduceret? <span class="svar" data-linjer="8" data-streger="nej"></span></p>
-<div class="reaktion">
-<p>2 Fe<sup>3+</sup> + C<sub>6</sub>H<sub>8</sub>O<sub>6</sub> → 2 Fe<sup>2+</sup> + C<sub>6</sub>H<sub>6</sub>O<sub>6</sub> + 2 H<sup>+</sup></p>
-</div></li>
-<li><p>Skriv fældningsreaktionen i glas 8 uden tilskuerioner. Forklar derefter farveskiftet i glas 3 og 4 med <em>Y</em> og <em>K</em>. <span class="svar" data-linjer="21" data-streger="nej"></span></p></li>
-<li><p>Brug glas 5 til at afgøre, om reaktionen mod højre er exoterm eller endoterm. Forklar derefter, hvad der skete med <em>Y</em> og <em>K</em> i glas 6. <span class="svar" data-linjer="20" data-streger="nej"></span></p></li>
-<li><p>Vis med <em>Y</em> og <em>K</em>, hvad der sker, når stamopløsningen fortyndes til det dobbelte rumfang, og forklar, hvorfor stamopløsningen og frugtfarven ikke opfører sig ens set ovenfra. Forklar også, hvorfor I tilsatte fast jern(III)nitrat til glas 1 og ikke en opløsning. <span class="svar" data-linjer="19" data-streger="nej"></span></p></li>
-<li><p>Gør konklusionen færdig. En konklusion er en opsummering af hele forsøget, så den må ikke indeholde noget nyt. <span class="svar" data-linjer="0"></span></p></li>
+<li>Skriv ligevægtsloven for reaktionen, og skriv, hvad der gælder for <em>Y</em> og <em>K</em> ved ligevægt.</li>
+<li>Lav et skema som det nedenfor på computeren. Klip glassene ud af jeres billede, og sæt dem ind. Skriv en sammenhængende forklaring til hvert glas, og kobl farveskiftet til ionernes farver.</li>
 </ol>
-<div class="udfyld" data-bredder="0.9,5">
+<div class="udfyld fast" data-raekke="1.5" data-bredder="1.1,1.3,1.3,5.6">
 <table class="tekst-tabel caption-top table">
 <colgroup>
-<col style="width: 14%">
-<col style="width: 85%">
+<col style="width: 12%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 68%">
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: left;">Del</th>
-<th style="text-align: left;">Konklusion</th>
+<th style="text-align: left;">Glas</th>
+<th style="text-align: left;">Billede</th>
+<th style="text-align: left;">Retning</th>
+<th style="text-align: left;">Forklaring</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">Formålet</td>
-<td style="text-align: left;">Formålet med forsøget var at <span class="hul" data-cm="8.5"></span> <span class="hul" data-cm="13"></span>.</td>
+<td style="text-align: left;">1 og 2</td>
+<td style="text-align: left;">glas 1, 2 og 7</td>
+<td style="text-align: left;">mod højre eller venstre</td>
+<td style="text-align: left;">Forklar med Le Chateliers princip. Skriv, hvilken koncentration indgrebet ændrer, og hvordan reaktionen modvirker indgrebet.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Metoden</td>
-<td style="text-align: left;">Vi undersøgte det ved at <span class="hul" data-cm="9"></span> og sammenlignede farven med <span class="hul smal" data-cm="5"></span>.</td>
+<td style="text-align: left;">3 og 4</td>
+<td style="text-align: left;">glas 3, 4 og 7</td>
+<td style="text-align: left;">mod højre eller venstre</td>
+<td style="text-align: left;">Forklar med <em>Y</em> og <em>K</em>. Skriv, om indgrebet gør <em>Y</em> større eller mindre, og hvordan <em>Y</em> igen bliver lig med <em>K</em>.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Det, vi så</td>
-<td style="text-align: left;">Farven blev mørkere i glas <span class="hul smal" data-cm="3"></span> og lysere i glas <span class="hul smal" data-cm="3"></span>. Da stamopløsningen blev fortyndet, <span class="hul" data-cm="7.5"></span>.</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Det viser forsøget</td>
-<td style="text-align: left;">Ligevægten blev forskudt mod højre, når <span class="hul" data-cm="6.5"></span>, og mod venstre, når <span class="hul" data-cm="6.5"></span>. Det passer med Le Chateliers princip, fordi <span class="hul" data-cm="13"></span>.</td>
+<td style="text-align: left;">5 og 6</td>
+<td style="text-align: left;">glas 5, 6 og 7</td>
+<td style="text-align: left;">mod højre eller venstre</td>
+<td style="text-align: left;">Brug glas 5 til at afgøre, om reaktionen mod højre er exoterm eller endoterm. Forklar, hvad der skete med <em>Y</em> og <em>K</em> i glas 6.</td>
 </tr>
 </tbody>
 </table>
 </div>
+<ol start="3" type="1">
+<li><p>I glas 2 reagerer ascorbinsyre, C<sub>6</sub>H<sub>8</sub>O<sub>6</sub>, med jern(III)ionerne. Hvordan kan man se på reaktionsskemaet, at jern bliver reduceret?</p>
+<div class="reaktion">
+<p>2 Fe<sup>3+</sup> + C<sub>6</sub>H<sub>8</sub>O<sub>6</sub> → 2 Fe<sup>2+</sup> + C<sub>6</sub>H<sub>6</sub>O<sub>6</sub> + 2 H<sup>+</sup></p>
+</div></li>
+<li><p>Skriv fældningsreaktionen i glas 8 uden tilskuerioner, og forklar, hvad den har at gøre med glas 4.</p></li>
+<li><p>Indsæt jeres billeder af fortyndingen. Vis med <em>Y</em> og <em>K</em>, hvad der sker, når rumfanget af stamopløsningen fordobles, og forklar, hvorfor stamopløsningen og frugtfarven ikke opfører sig ens set ovenfra.</p></li>
+<li><p>Forklar, hvorfor I tilsatte fast jern(III)nitrat til glas 1 og ikke en opløsning.</p></li>
+<li><p>Skriv en konklusion på omkring seks linjer med formålet, metoden, det, I så, og det, forsøget viser. Konklusionen opsummerer hele forsøget og indeholder ikke noget nyt.</p></li>
+</ol>
 </div>
 
 
@@ -2950,6 +3033,333 @@ document.addEventListener("DOMContentLoaded", function () {
     new MutationObserver(opdater).observe(document.body, { attributes: true, attributeFilter: ["class"] });
   }
 });
+</script>
+<script>
+// Skrivefelter i øvelserne (Niels 27. dec. 2026: "er det så muligt, at man kan indtaste i sin HTML-udgave, og downloade
+// sine noter?" og "Du må gerne lave den feature med html-udgaven"). Se noter/skrivefelter.md.
+//
+// På en øvelses side bliver de tomme felter til at skrive i: tomme celler i skemaer (.udfyld), felter med tekst under
+// (.regnefelt), linjer (.hul), koefficienter (.felt) og rammer (.tegnefelter og nederste række i .udfyld.mikro, hvor
+// eleven også kan sætte et billede ind). Et spørgsmål uden felter får et tekstfelt under sig. Scriptet læser siden, som
+// den er, så .qmd-filerne skal ikke ændres.
+//
+// Svarene gemmes kun i elevens egen browser (localStorage, én nøgle pr. side) og sendes ingen steder hen. Rækken over
+// Resultater kan gemme dem som PDF (browserens udskrift, uden fremgangsmåden), hente dem som en Word-fil og slette dem.
+// Et felt huskes på sin type og teksten foran det, så svarene findes igen, når siden er bygget på ny.
+(function () {
+  "use strict";
+  if (!document.body.classList.contains("oevelse")) return;
+  var main = document.getElementById("quarto-document-content") || document.querySelector("main");
+  if (!main || !main.querySelector("#efterbehandling, #resultater, .udfyld")) return;
+
+  var NOEGLE = "kemibogen-oevelse:" + location.pathname.replace(/^.*\/([abc]\/)/, "$1");
+  var kanGemme = true, data = {};
+  try { data = JSON.parse(localStorage.getItem(NOEGLE)) || {}; } catch (e) { data = {}; }
+  function gem() {
+    try {
+      if (Object.keys(data).length) localStorage.setItem(NOEGLE, JSON.stringify(data));
+      else localStorage.removeItem(NOEGLE);
+      kanGemme = true;
+    } catch (e) { kanGemme = false; }
+    visStatus();
+  }
+  function el(navn, klasse, tekst) {
+    var e = document.createElement(navn);
+    if (klasse) e.className = klasse;
+    if (tekst) e.textContent = tekst;
+    return e;
+  }
+  function ren(t) { return (t || "").replace(/\s+/g, " ").trim(); }
+
+  // ----- Nøgler: feltets type, teksten foran det og et løbenummer, hvis teksten går igen ------------------------
+  var brugt = {}, felter = [];
+  function noegle(type, tekst) {
+    var k = type + "|" + ren(tekst).slice(-60);
+    brugt[k] = (brugt[k] || 0) + 1;
+    return brugt[k] > 1 ? k + "|" + brugt[k] : k;
+  }
+  function tekstFoer(node, op) {
+    // Teksten foran node inde i det nærmeste stykke (p, li eller td)
+    var r = document.createRange();
+    r.setStart(op, 0);
+    r.setEndBefore(node);
+    return r.toString();
+  }
+  function voks(f) {
+    if (f.tagName !== "TEXTAREA") return;
+    f.style.height = "auto";
+    if (f.scrollHeight) f.style.height = f.scrollHeight + 2 + "px";
+  }
+  function tilslut(f, k, navn) {
+    f.dataset.noegle = k;
+    f.setAttribute("aria-label", ren(navn) || "Skriv dit svar");
+    f.autocomplete = "off";
+    f.spellcheck = false;
+    if (typeof data[k] === "string") f.value = data[k];
+    f.addEventListener("input", function () {
+      if (f.value) data[k] = f.value; else delete data[k];
+      voks(f);
+      gem();
+    });
+    f.addEventListener("focus", function () { sidste = f; tegn.hidden = false; });
+    felter.push(f);
+    return f;
+  }
+
+  // ----- Tegnerækken: tegn, der er svære at finde på tastaturet --------------------------------------------------
+  var sidste = null;
+  var tegn = el("div", "skriv-tegn");
+  tegn.hidden = true;
+  tegn.setAttribute("role", "toolbar");
+  tegn.setAttribute("aria-label", "Indsæt tegn");
+  ["₂", "₃", "₄", "⁺", "⁻", "²⁺", "³⁺", "²⁻", "→", "⇌", "·", "½", "°"].forEach(function (t) {
+    var b = el("button", "", t);
+    b.type = "button";
+    b.title = "Indsæt " + t;
+    b.addEventListener("mousedown", function (e) { e.preventDefault(); });
+    b.addEventListener("click", function () {
+      if (!sidste) return;
+      var a = sidste.selectionStart, z = sidste.selectionEnd;
+      sidste.value = sidste.value.slice(0, a) + t + sidste.value.slice(z);
+      sidste.focus();
+      sidste.setSelectionRange(a + t.length, a + t.length);
+      sidste.dispatchEvent(new Event("input"));
+    });
+    tegn.appendChild(b);
+  });
+  var luk = el("button", "skriv-luk", "Luk");
+  luk.type = "button";
+  luk.addEventListener("click", function () { tegn.hidden = true; });
+  tegn.appendChild(luk);
+
+  // ----- Billeder i rammerne ------------------------------------------------------------------------------------
+  function billedfelt(ramme, k, navn) {
+    ramme.classList.add("skriv-ramme");
+    var vaelger = el("input");
+    vaelger.type = "file";
+    vaelger.accept = "image/*";
+    vaelger.hidden = true;
+    var knap = el("button", "skriv-billedknap", "Indsæt billede");
+    knap.type = "button";
+    knap.setAttribute("aria-label", "Indsæt billede: " + ren(navn));
+    var billede = null;
+    function vis() {
+      if (billede) { billede.remove(); billede = null; }
+      if (data[k]) {
+        billede = el("img");
+        billede.src = data[k];
+        billede.alt = ren(navn);
+        ramme.insertBefore(billede, knap);
+      }
+      knap.textContent = data[k] ? "Fjern billede" : "Indsæt billede";
+    }
+    knap.addEventListener("click", function () {
+      if (data[k]) { delete data[k]; vis(); gem(); } else vaelger.click();
+    });
+    vaelger.addEventListener("change", function () {
+      var fil = vaelger.files && vaelger.files[0];
+      vaelger.value = "";
+      if (!fil) return;
+      var url = URL.createObjectURL(fil), b = new Image();
+      b.onload = function () {
+        // Gøres lille, så der er plads til flere billeder i browserens lager
+        var s = Math.min(1, 900 / Math.max(b.naturalWidth, b.naturalHeight));
+        var c = document.createElement("canvas");
+        c.width = Math.round(b.naturalWidth * s);
+        c.height = Math.round(b.naturalHeight * s);
+        var x = c.getContext("2d");
+        x.fillStyle = "#fff";
+        x.fillRect(0, 0, c.width, c.height);
+        x.drawImage(b, 0, 0, c.width, c.height);
+        URL.revokeObjectURL(url);
+        data[k] = c.toDataURL("image/jpeg", 0.8);
+        vis();
+        gem();
+      };
+      b.onerror = function () { URL.revokeObjectURL(url); status.textContent = "Filen kunne ikke læses som et billede."; };
+      b.src = url;
+    });
+    ramme.appendChild(knap);
+    ramme.appendChild(vaelger);
+    vis();
+  }
+
+  // ----- Felterne på siden --------------------------------------------------------------------------------------
+  // Regnestykker med de gamle tomme bokse (\boxed) kan ikke skrives i, så de får et tekstfelt under sig. Formlerne
+  // er endnu ikke sat, når scriptet kører, så de kan kendes på teksten.
+  function harBokse(p) { return /\\boxed\s*\{\s*\\phantom/.test(p.textContent); }
+  Array.prototype.filter.call(main.querySelectorAll("p"), harBokse).forEach(function (p) {
+    var n = p.nextElementSibling;
+    if (n && n.tagName === "P" && harBokse(n)) return;     // kun under det sidste i en række
+    var t = el("textarea", "skriv-tekst");
+    t.rows = 2;
+    t.placeholder = "Skriv beregningen her";
+    p.parentNode.insertBefore(tilslut(t, noegle("regn", p.textContent), "Skriv beregningen her"), p.nextSibling);
+  });
+
+  main.querySelectorAll("span.hul, span.regnefelt, span.felt").forEach(function (s) {
+    var stykke = s.closest("p, li, td, th") || s.parentNode;
+    var foer = tekstFoer(s, stykke), under = s.getAttribute("data-t") || "";
+    // En linje, der fylder resten af bredden, vokser med teksten. Er den alene på linjen under en anden, er den kun
+    // ekstra plads på papiret og skjules her.
+    var rest = s.classList.contains("rest");
+    if (rest && !ren(stykke.textContent) && stykke.previousElementSibling && stykke.previousElementSibling.querySelector(".hul.rest")) {
+      stykke.hidden = true;
+      return;
+    }
+    var i = el(rest ? "textarea" : "input");
+    if (rest) i.rows = 1; else i.type = "text";
+    var type = s.classList.contains("regnefelt") ? "regnefelt" : s.classList.contains("felt") ? "felt" : "hul";
+    var celle = s.closest("td");
+    tilslut(i, noegle(type, (celle ? ren(celle.parentNode.cells[0].textContent).slice(0, 12) + " " : "") + foer + " " + under), foer + " " + under);
+    if (type === "regnefelt" && s.dataset.cm) s.style.width = "min(" + (parseFloat(s.dataset.cm) * 1.12).toFixed(1) + "cm, 100%)";
+    s.classList.add("skriv");
+    s.appendChild(i);
+    if (rest && stykke.tagName === "P" && stykke.lastElementChild === s && !stykke.querySelector(".regnefelt")) {
+      var tekst = el("span");
+      while (stykke.firstChild !== s) tekst.appendChild(stykke.firstChild);
+      stykke.insertBefore(tekst, s);
+      stykke.classList.add("skriv-linje");
+    }
+  });
+
+  main.querySelectorAll(".udfyld table").forEach(function (tabel) {
+    var hoved = tabel.tHead && tabel.tHead.rows[0], mikro = tabel.closest(".mikro");
+    Array.prototype.forEach.call(tabel.tBodies, function (krop) {
+      Array.prototype.forEach.call(krop.rows, function (r, ri) {
+        var heleRaekken = !ren(r.textContent);                                   // også den første celle skal udfyldes
+        Array.prototype.forEach.call(r.cells, function (c, ci) {
+          if (ci === 0 && r.cells.length > 1 && !heleRaekken || ren(c.textContent) || c.querySelector("img, svg, input, span")) return;
+          var navn = ren(r.cells[0].textContent) + ", " + (hoved && hoved.cells[ci] ? ren(hoved.cells[ci].textContent) : "");
+          var k = noegle("celle", navn);
+          c.classList.add("skriv-celle");
+          if (mikro && ri === krop.rows.length - 1) { billedfelt(c, k + "|billede", navn); return; }
+          var t = el("textarea");
+          t.rows = 1;
+          c.appendChild(tilslut(t, k, navn));
+        });
+      });
+    });
+  });
+
+  main.querySelectorAll(".tegnefelter p").forEach(function (p) {
+    var navn = p.textContent, ramme = el("span", "skriv-tegneramme");
+    p.classList.add("skriv-tegnefelt");
+    p.insertBefore(ramme, p.firstChild);
+    billedfelt(ramme, noegle("ramme", navn) + "|billede", navn);
+  });
+
+  main.querySelectorAll("div.linjer").forEach(function (d) {
+    var t = el("textarea", "skriv-tekst"), foer = d.previousElementSibling;
+    t.rows = Math.max(2, parseInt(d.dataset.antal, 10) || 2);
+    d.appendChild(tilslut(t, noegle("linjer", foer ? foer.textContent : ""), foer ? foer.textContent : ""));
+  });
+
+  // Spørgsmålene i efterbehandlingen: har spørgsmålet ingen felter, og står der ikke 0 linjer, får det et tekstfelt.
+  var efter = document.getElementById("efterbehandling");
+  if (efter) {
+    efter.querySelectorAll("ol > li").forEach(function (li) {
+      if (li.closest(".udgave.video:not(.lukket)")) return;                     // trinnene i en videoaflevering
+      if (li.querySelector("li, input, textarea, .skriv-ramme, h3")) return;
+      var hele = li, svar = null;
+      while (hele && !svar) { svar = hele.querySelector("span.svar"); hele = hele.parentNode.closest("li"); }
+      if (svar && svar.dataset.linjer === "0") return;
+      var ol = li.parentNode, n = ol.nextElementSibling;
+      if (li === ol.lastElementChild && n && n.matches(".udfyld, .tegnefelter, .regnestykke") && n.querySelector("input, textarea, .skriv-ramme")) return;
+      var t = el("textarea", "skriv-tekst");
+      t.rows = 3;
+      t.placeholder = "Skriv dit svar her";
+      var spm = li.textContent;
+      li.appendChild(tilslut(t, noegle("svar", spm), spm));
+    });
+  }
+  if (!felter.length && !main.querySelector(".skriv-ramme")) return;
+
+  // ----- Rækken med knapperne -----------------------------------------------------------------------------------
+  var bar = el("div", "skriv-bar");
+  bar.appendChild(el("span", "skriv-info", "Du kan skrive i felterne på siden. Svarene gemmes kun i denne browser."));
+  var pdf = el("button", "", "Gem mine svar som PDF"), word = el("button", "", "Hent mine svar til Word"), slet = el("button", "skriv-slet", "Slet mine svar");
+  [pdf, word, slet].forEach(function (b) { b.type = "button"; bar.appendChild(b); });
+  var status = el("span", "skriv-status");
+  status.setAttribute("aria-live", "polite");
+  bar.appendChild(status);
+  function visStatus() {
+    status.textContent = kanGemme ? "" : "Browseren kan ikke gemme mere. Hent dine svar, før du lukker siden.";
+  }
+  var foerste = document.getElementById("resultater") || efter || main.querySelector(".udfyld");
+  foerste.parentNode.insertBefore(bar, foerste);
+  document.body.appendChild(tegn);
+  function voksAlle() { felter.forEach(voks); }
+  voksAlle();
+  window.addEventListener("load", voksAlle);
+  document.addEventListener("click", function (e) { if (e.target.closest && e.target.closest(".udgavevalg button")) setTimeout(voksAlle, 0); });
+
+  // PDF: browserens udskrift med overskriften, resultaterne og efterbehandlingen
+  function dele() {
+    return ["resultater", "efterbehandling"].map(function (i) { return document.getElementById(i); }).filter(Boolean);
+  }
+  pdf.addEventListener("click", function () {
+    document.body.classList.add("skriv-udskrift");
+    voksAlle();
+    status.textContent = "Vælg Gem som PDF som printer.";
+    window.print();
+  });
+  window.addEventListener("afterprint", function () { document.body.classList.remove("skriv-udskrift"); visStatus(); });
+
+  // Word: resultater og efterbehandling i den valgte udgave som et HTML-dokument, Word kan åbne. Svarene står som tekst.
+  function tilWord() {
+    var ud = "";
+    dele().forEach(function (d) {
+      var k = d.cloneNode(true);
+      var fra = d.querySelectorAll("input, textarea"), til = k.querySelectorAll("input, textarea");
+      Array.prototype.forEach.call(til, function (f, i) {
+        var kilde = fra[i];
+        if (kilde.type === "file") { f.remove(); return; }
+        var s = document.createElement(f.tagName === "TEXTAREA" && !f.closest("td, .hul") ? "p" : "span");
+        var v = kilde.value;
+        s.style.color = "#0b5394";
+        (v || (f.closest("td") ? "" : "________")).split("\n").forEach(function (linje, n) {
+          if (n) s.appendChild(document.createElement("br"));
+          s.appendChild(document.createTextNode(linje));
+        });
+        f.replaceWith(s);
+      });
+      k.querySelectorAll(".udgave-skjult, button, script, svg, mjx-assistive-mml, .kb-kort, .skriv-bar, .anchorjs-link").forEach(function (x) { x.remove(); });
+      k.querySelectorAll("img").forEach(function (b) {
+        b.replaceWith(document.createTextNode(b.closest(".skriv-ramme") ? "[billede: se PDF'en]" : ""));
+      });
+      k.querySelectorAll("table").forEach(function (t) { t.setAttribute("border", "1"); t.setAttribute("cellpadding", "5"); t.style.borderCollapse = "collapse"; });
+      k.querySelectorAll("a").forEach(function (a) { a.replaceWith(document.createTextNode(a.textContent)); });
+      // Regnefelternes tekst ligger i CSS og kommer ikke med
+      ud += k.innerHTML;
+    });
+    return ud;
+  }
+  var h1 = document.querySelector("#title-block-header h1, h1.title, main h1");
+  var titel = ren(h1 ? h1.textContent : document.title);
+  word.addEventListener("click", function () {
+    var html = "<html xmlns:w=\"urn:schemas-microsoft-com:office:word\"><head><meta charset=\"utf-8\"><title>" + titel.replace(/[<&]/g, "") +
+      "</title><style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt}table{border-collapse:collapse}td,th{border:1px solid #888;padding:4pt;vertical-align:top}</style></head><body><h1>" +
+      titel.replace(/&/g, "&amp;").replace(/</g, "&lt;") + "</h1>" + tilWord() + "</body></html>";
+    var url = URL.createObjectURL(new Blob(["\ufeff", html], { type: "application/msword" }));
+    var a = el("a");
+    a.href = url;
+    a.download = titel.replace(/[\\/:*?"<>|]+/g, "") + " - mine svar.doc";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
+    status.textContent = "Filen ligger i din mappe Overførsler.";
+  });
+
+  slet.addEventListener("click", function () {
+    if (!Object.keys(data).length) { status.textContent = "Der er ingen svar endnu."; return; }
+    if (!window.confirm("Vil du slette alle dine svar i denne øvelse?")) return;
+    data = {};
+    gem();
+    location.reload();
+  });
+})();
 </script>
 <script>
 // Linkikonet ved en overskrift kopierer adressen til afsnittet.
