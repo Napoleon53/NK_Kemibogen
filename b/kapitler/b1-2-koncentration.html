@@ -85,35 +85,6 @@ ul.task-list li input[type="checkbox"] {
 <script>window.goatcounter = {path: function (p) { return location.host + p; }};</script>
 <script data-goatcounter="https://napoleon53.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 <meta property="og:title" content="B1.2 Koncentration og sammenstød – Kemibogen B">
 <meta property="og:description" content="Gratis lærebog til kemi på B-niveau med korte forklaringer, figurer og opgaver med hjælp og facit.">
@@ -1442,8 +1413,6 @@ window.Quarto = {
   <ul class="collapse">
   <li><a href="#flere-sammenstød-giver-en-større-hastighed" id="toc-flere-sammenstød-giver-en-større-hastighed" class="nav-link active" data-scroll-target="#flere-sammenstød-giver-en-større-hastighed">Flere sammenstød giver en større hastighed</a></li>
   <li><a href="#et-forsøg-med-thiosulfat-og-syre" id="toc-et-forsøg-med-thiosulfat-og-syre" class="nav-link" data-scroll-target="#et-forsøg-med-thiosulfat-og-syre">Et forsøg med thiosulfat og syre</a></li>
-  <li><a href="#hastighedsudtrykket" id="toc-hastighedsudtrykket" class="nav-link" data-scroll-target="#hastighedsudtrykket">Hastighedsudtrykket</a></li>
-  <li><a href="#hastighedsudtryk-findes-ved-forsøg" id="toc-hastighedsudtryk-findes-ved-forsøg" class="nav-link" data-scroll-target="#hastighedsudtryk-findes-ved-forsøg">Hastighedsudtryk findes ved forsøg</a></li>
   </ul>
 </nav>
     </div>
@@ -1547,11 +1516,7 @@ Figur&nbsp;B1.6: Uret stoppes, når der er dannet så meget fast svovl, at kryds
 </tr>
 </tbody>
 </table>
-<p>Hver gang koncentrationen af thiosulfat fordobles, bliver tiden næsten halveret, og reaktionshastigheden bliver næsten fordoblet.</p>
-</section>
-<section id="hastighedsudtrykket" class="level2">
-<h2 class="anchored" data-anchor-id="hastighedsudtrykket">Hastighedsudtrykket</h2>
-<p>Resultaterne fra forsøget med thiosulfat og syre kan vises i en graf, hvor reaktionshastigheden er afbildet som funktion af [S<sub>2</sub>O<sub>3</sub><sup>2−</sup>].</p>
+<p>Hver gang koncentrationen af thiosulfat fordobles, bliver tiden næsten halveret, og reaktionshastigheden bliver næsten fordoblet. Resultaterne kan også vises i en graf, hvor reaktionshastigheden er afbildet som funktion af [S<sub>2</sub>O<sub>3</sub><sup>2−</sup>].</p>
 <div id="fig-thiosulfat-graf" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-thiosulfat-graf-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1562,52 +1527,9 @@ Figur&nbsp;B1.7: Målepunkterne ligger tæt på en ret linje gennem (0, 0).
 </figcaption>
 </figure>
 </div>
-<p>Sammenhængen er tæt på lineær, så reaktionshastigheden stiger næsten i samme forhold som [S<sub>2</sub>O<sub>3</sub><sup>2−</sup>], når koncentrationen af syre holdes konstant. Derfor gælder med god tilnærmelse</p>
-<p><span class="math display">\[
-v = k \cdot [\mathrm{S_2O_3^{2-}}]
-\]</span></p>
-<p>En formel, der viser, hvordan reaktionshastigheden afhænger af koncentrationen, kaldes et <span id="ord-hastighedsudtryk" class="fagord-anker"><strong>hastighedsudtryk</strong></span>. Konstanten <em>k</em> er <span id="ord-hastighedskonstanten" class="fagord-anker"><strong>hastighedskonstanten</strong></span>, som har en fast værdi, så længe temperaturen og koncentrationen af syre ikke ændres. Når <em>k</em> er kendt, kan hastigheden beregnes ved andre koncentrationer af thiosulfat.</p>
-<div id="eksempel-B1.2.1" class="eksempelboks callout callout-style-default callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Eksempel 1: Hastigheden ved en ny koncentration <a href="#eksempel-B1.2.1" class="eks-nr" title="Link til eksemplet">B1.2.1</a>
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<div class="opgavetekst">
-<p>Forsøget med thiosulfat gentages med samme koncentration af syre, men nu er [S<sub>2</sub>O<sub>3</sub><sup>2−</sup>] = 0,25 M. Hvor stor er hastighedskonstanten <em>k</em>, og hvor stor bliver reaktionshastigheden i det nye forsøg?</p>
-</div>
-<p><span id="ord-kendte-stoerrelser" class="fagord-anker"><strong>Kendte størrelser</strong></span></p>
-<p><em>v</em> = 0,10 mM/s ved [S<sub>2</sub>O<sub>3</sub><sup>2−</sup>] = 0,10 M i det første forsøg</p>
-<p>[S<sub>2</sub>O<sub>3</sub><sup>2−</sup>] = 0,25 M i det nye forsøg</p>
-<p><span id="ord-formel" class="fagord-anker"><strong>Formel</strong></span></p>
-<p><span class="math display">\[
-v = k \cdot [\mathrm{S_2O_3^{2-}}]
-\]</span></p>
-<p><span id="ord-beregning" class="fagord-anker"><strong>Beregning</strong></span></p>
-<p>Hastighedskonstanten findes ved at isolere <em>k</em> i formlen og sætte tallene fra det første forsøg ind. Hastigheden er opgivet i mM/s, så koncentrationen regnes også om til mM, nemlig 0,10 M = 100 mM.</p>
-<p><span class="math display">\[
-k = \frac{v}{[\mathrm{S_2O_3^{2-}}]} = \frac{0{,}10\ \dfrac{\mathrm{mM}}{\mathrm{s}}}{100\ \mathrm{mM}} = 0{,}0010\ \frac{1}{\mathrm{s}}
-\]</span></p>
-<p>Enheden mM står både over og under brøkstregen og forkortes bort, så <em>k</em> får enheden 1/⁠s. Koncentrationen af syre er uændret, så <em>k</em> har samme værdi i det nye forsøg, hvor [S<sub>2</sub>O<sub>3</sub><sup>2−</sup>] = 0,25 M = 250 mM.</p>
-<p><span class="math display">\[
-v = k \cdot [\mathrm{S_2O_3^{2-}}] = 0{,}0010\ \frac{1}{\mathrm{s}} \cdot 250\ \mathrm{mM} = 0{,}25\ \frac{\mathrm{mM}}{\mathrm{s}}
-\]</span></p>
-<p><span id="ord-konklusion" class="fagord-anker"><strong>Konklusion</strong></span></p>
-<p>Hastighedskonstanten er <em>k</em> = 0,0010 s<sup>−1</sup>, og reaktionshastigheden i det nye forsøg bliver ca. 0,25 mM/s.</p>
-<div class="traen-opgave i-boksen">
-<p><span id="ord-traen-med-en-tilsvarende-opgave" class="fagord-anker"><strong>Træn med en tilsvarende opgave:</strong></span> <a href="../opgaver/b1-2-opgaver.html#B1.2.5">Opgave B1.2.5 Brilliant blue og klorin</a></p>
-</div>
-</div>
-</div>
-</section>
-<section id="hastighedsudtryk-findes-ved-forsøg" class="level2">
-<h2 class="anchored" data-anchor-id="hastighedsudtryk-findes-ved-forsøg">Hastighedsudtryk findes ved forsøg</h2>
-<p>Reaktionsskemaet viser ikke, hvordan reaktionshastigheden afhænger af koncentrationen. Mange reaktioner forløber nemlig i flere trin, og reaktionsskemaet viser kun den samlede reaktion. Et hastighedsudtryk kan derfor kun bestemmes ud fra måledata. I forsøgene ændres kun én koncentration ad gangen, mens temperaturen og de andre koncentrationer holdes konstante. Så skyldes en ændret hastighed kun den ene koncentration.</p>
-<p>Når hastigheden stiger i samme forhold som koncentrationen af en reaktant, kaldes det en reaktion af første orden. Mange lægemidler nedbrydes i kroppen på den måde. Når koncentrationen er halveret, er hastigheden også halveret, så den næste halvering tager lige så lang tid som den første. Tiden kaldes halveringstiden. For det smertestillende stof ibuprofen er den omkring 2 timer, så efter 4 timer er omkring en fjerdedel tilbage. I kemi A undersøges også andre ordener.</p>
+<p>Sammenhængen er tæt på lineær, så reaktionshastigheden stiger næsten i samme forhold som [S<sub>2</sub>O<sub>3</sub><sup>2−</sup>], når temperaturen og koncentrationen af syre holdes konstant.</p>
+<p>Når reaktionshastigheden stiger i samme forhold som koncentrationen af en reaktant, kaldes det en reaktion af første orden. Mange lægemidler nedbrydes i kroppen på den måde. Nedbrydningen er hurtigst, når koncentrationen i blodet er høj, og bliver langsommere, efterhånden som koncentrationen falder. Når koncentrationen er halveret, er hastigheden også halveret, så den næste halvering tager lige så lang tid som den første.</p>
+<p>Tiden for én halvering kaldes halveringstiden. Det smertestillende stof ibuprofen har en halveringstid på omkring 2 timer. Efter 2 timer er halvdelen af stoffet tilbage i blodet, efter 4 timer en fjerdedel og efter 6 timer en ottendedel. Derfor virker en tablet med ibuprofen kun i nogle timer.</p>
 <div class="kort-sagt callout callout-style-default callout-note no-icon callout-titled" title="Kort sagt">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -1621,9 +1543,8 @@ v = k \cdot [\mathrm{S_2O_3^{2-}}] = 0{,}0010\ \frac{1}{\mathrm{s}} \cdot 250\ \
 <ul>
 <li>En højere koncentration giver flere sammenstød og derfor en større hastighed.</li>
 <li>Et fint pulver reagerer hurtigere end en klump, fordi overfladen er større.</li>
-<li>Et hastighedsudtryk viser, hvordan hastigheden afhænger af koncentrationen.</li>
-<li>For thiosulfat gælder <em>v</em> = <em>k</em> · [S<sub>2</sub>O<sub>3</sub><sup>2−</sup>], hvor <em>k</em> er hastighedskonstanten.</li>
-<li>Hastighedsudtryk findes ved forsøg og kan ikke ses i reaktionsskemaet.</li>
+<li>For thiosulfat stiger hastigheden næsten i samme forhold som koncentrationen.</li>
+<li>Halveringstiden er den tid, det tager at halvere koncentrationen af et stof.</li>
 </ul>
 </div>
 </div>
@@ -1632,8 +1553,8 @@ v = k \cdot [\mathrm{S_2O_3^{2-}}] = 0{,}0010\ \frac{1}{\mathrm{s}} \cdot 250\ \
 <li>Hvorfor skal partikler støde sammen for at reagere, og hvorfor giver en højere koncentration en større reaktionshastighed?</li>
 <li>Hvorfor reagerer et fint pulver hurtigere end en klump af samme stof?</li>
 <li>Hvordan måler du reaktionshastigheden i forsøget med thiosulfat og syre?</li>
-<li>Hvad viser et hastighedsudtryk, og hvad er hastighedskonstanten?</li>
-<li>Hvordan finder du et hastighedsudtryk, og hvorfor kan det ikke ses i reaktionsskemaet?</li>
+<li>Hvad sker der med reaktionshastigheden, når koncentrationen af thiosulfat bliver dobbelt så stor?</li>
+<li>Hvad er halveringstiden for et lægemiddel, og hvorfor virker en tablet kun i nogle timer?</li>
 </ol>
 </div>
 <div class="proev-selv">
